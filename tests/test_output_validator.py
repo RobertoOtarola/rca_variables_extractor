@@ -109,3 +109,14 @@ class TestValidateOutput:
         result = validate_output(data)
         assert result["potencia_pico_mwp"] == 150
 
+    def test_v3_common_keys_preserved_and_defaulted(self):
+        data = {
+            "tipo_de_generacion": "Fotovoltaica",
+            "generacion_anual_estimada_gwh_ano_1": "24.5",
+            "consumo_agua_operacion_m3_ano_1": "1200",
+        }
+        result = validate_output(data)
+        assert result["generacion_anual_estimada_gwh_ano_1"] == "24.5"
+        assert result["consumo_agua_operacion_m3_ano_1"] == "1200"
+        assert result["consumo_agua_construccion_m3_ano_1"] == "N/A"
+

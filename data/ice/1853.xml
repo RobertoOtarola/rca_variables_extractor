@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?><?xml-stylesheet type="text/xml" href="http://seia.sea.gob.cl/externos/generaXsl.php?idDocumento=2129571321"?><Document xmlns="http://www.e-seia.cl/seia/" Domain="Conama" Type="DIA"><Signers><Signer><PI Type="Rut">12806681-0</PI></Signer></Signers><Issuer><PI Type="Rut">77009110-1</PI></Issuer><Attributes><Attribute Type="NOMBREFIRMANTE">Karina Fuentes Santander</Attribute><Attribute Type="RUTFIRMANTE">12806681-0</Attribute></Attributes><Date>201406201146</Date><Content><Documento ID="dia" tipo="xml"><![CDATA[
+<p>
+<center>
+<h2>Informe Consolidado de la Evaluación<br /> 
+   Declaración de Impacto Ambiental del Proyecto 
+   "Planta Solar Fotovoltaica Caracas"
+   </h2>
+</center>
+</p>
+
+<p>
+<div style="text-align: justify;"><strong>CAP&Iacute;TULO I. ANTECEDENTES GENERALES DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div><strong>1.1. ANTECEDENTES DEL TITULAR.</strong></div>
+<div>&nbsp;</div>
+<div><strong>Titular: </strong>Generadora Sol Soliv SpA.</div>
+<div>&nbsp;</div>
+<div><strong>Rut: </strong>76.350.015-2</div>
+<div>&nbsp;</div>
+<div><strong>Direcci&oacute;n:</strong> La Concepci&oacute;n N&deg;141, Oficina N&deg;705, Comuna de Providencia, Regi&oacute;n Metropolitana.</div>
+<div>&nbsp;</div>
+<div><strong>Representante Legal: </strong>Cristian Gonzalo Aguayo Sanhueza.</div>
+<div>&nbsp;</div>
+<div><strong>Rut:</strong> 9.886.363-k</div>
+<div>&nbsp;</div>
+<div><strong>Domicilio:</strong> La Concepci&oacute;n N&deg;141, Oficina N&deg;705, Comuna de Providencia, Regi&oacute;n Metropolitana.</div>
+<div>&nbsp;</div>
+<div><strong>1.2. UBICACI&Oacute;N DEL PROYECTO Y SUPERFICIE.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La Planta Solar Fotovoltaica Caracas se ubica en el Fundo Caracas, pr&oacute;ximo a la ciudad de Los Vilos, Comuna de Los Vilos, Provincia del Choapa, Regi&oacute;n de Coquimbo. En las Tablas 2.1 y 2.2 de la Declaraci&oacute;n de Impacto Ambiental, en adelante DIA, se presentan las coordenadas georeferenciadas que definen la localizaci&oacute;n del proyecto. Para mayor detalle de la localizaci&oacute;n del proyecto, ver Figura 2.1 y 2.2, numeral 2.4 y Anexo N&deg;2, todos de la DIA.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La superficie predial del Fundo Caracas es de 5.000 hect&aacute;reas (h&aacute;) aproximadamente y la superficie a intervenir por el proyecto ser&aacute; de 33,4 h&aacute; aproximadamente.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de las superficies involucradas en el proyecto ver numeral 2.7, Tabla 2.3 de la DIA y Anexo N&deg;2, todos de la DIA; y Anexo B del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.3. MONTO DE INVERSI&Oacute;N.</strong></div>
+<div>&nbsp;</div>
+<div>La inversi&oacute;n estimada para la ejecuci&oacute;n del proyecto es de MUS $ 49,3.</div>
+<div>&nbsp;</div>
+<div><strong>1.4. VIDA &Uacute;TIL Y CRONOGRAMA DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La vida &uacute;til del proyecto ser&aacute; de 40 a&ntilde;os. Para mayor detalle de la duraci&oacute;n de las etapas y actividades del proyecto ver cronograma presentados en los numerales 2.9 de la DIA y numeral 1.9 del Adenda N&deg;1 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div><strong>1.5. MANO DE OBRA.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto contempla para la etapa de construcci&oacute;n un promedio de 75 trabajadores. Para la etapa de operaci&oacute;n se contempla una dotaci&oacute;n de 6 trabajadores y para la etapa de cierre se contempla 20 trabajadores. Para mayor detalle, ver Tabla 2.4 de la DIA.</div></p>
+   
+   <p>
+      <div><strong>1.6. DESCRIPCI&Oacute;N GENERAL DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">El proyecto consiste en la construcci&oacute;n, montaje, operaci&oacute;n y mantenimiento de una planta solar fotovoltaica, que se construir&aacute; en dos fases (Primera Fase y Segunda Fase), cada una de 10 MW. Dicha planta contempla la instalaci&oacute;n de 79.200 m&oacute;dulos fotovoltaicos con una potencia m&aacute;xima de 300 Watt cada uno, del tipo policristalino montados en estructura fija, resultando una potencia instalada aproximada total de 20 MW.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Adem&aacute;s el proyecto contempla la construcci&oacute;n y operaci&oacute;n de una l&iacute;nea de transmisi&oacute;n el&eacute;ctrica de 23 kV que transmitir&aacute; la energ&iacute;a generada y la inyectar&aacute; al Sistema Interconectado Central (SIC) en las subestaciones de Los Vilos y Quereo, desde la primera y segunda fase respectivamente.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1. DESCRIPCI&Oacute;N DE LAS PARTES, OBRAS Y ACCIONES DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">En t&eacute;rminos generales el proyecto contempla el funcionamiento del parque solar, la operaci&oacute;n de la l&iacute;nea de transmisi&oacute;n el&eacute;ctrica, y la entrega de la energ&iacute;a al Sistema Interconectado Central (SIC) a trav&eacute;s de subestaciones pre existentes de Los Vilos y Quereo. Para mayor detalle, ver numeral 3.1 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La actividad o faena m&iacute;nima que dar&aacute; inicio a la ejecuci&oacute;n del proyecto, corresponder&aacute; a la instalaci&oacute;n de faena. El per&iacute;odo de construcci&oacute;n de la instalaci&oacute;n de faena se estima ser&aacute; no m&aacute;s de un mes, en el cual se materializar&aacute;n las obras necesarias para el personal de esta etapa, tales como oficinas, servicios sanitarios y &aacute;reas de almacenamiento de residuos. Para mayor detalle, ver numeral 2.9 de la DIA y numeral 1.9 del Adenda N&deg;1 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div>Las principales obras y/o instalaciones f&iacute;sicas del proyecto ser&aacute;n las siguientes:</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.1. Instalaci&oacute;n de Faena</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La instalaci&oacute;n de faena estar&aacute; destinada a albergar trabajadores y actividades principalmente en la etapa de construcci&oacute;n del proyecto. Dicha instalaci&oacute;n contar&aacute; entre otros componentes con oficinas, servicios sanitarios, duchas y &aacute;rea de almacenamiento de residuos.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver Figura 3 y Anexo N&deg;2 de la DIA; numeral 1.1 y Anexo A, ambos del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.2. Planta fotovoltaica</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La planta fotovoltaica estar&aacute; compuesta por 79.200 m&oacute;dulos fotovoltaicos con una potencia m&aacute;xima de 300 Watt y con una eficiencia estimada de 0,825, lo que representar&aacute; una potencia instalada de 20 MW. Dichos m&oacute;dulos ser&aacute;n instalados en una estructura fija con una inclinaci&oacute;n de 25&deg;. Para mayor detalle de planta fotovoltaica, ver numeral 1.1.3 del Cap&iacute;tulo 3 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.3. Sistema el&eacute;ctrico</strong></div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.3.1. Canalizaciones de cables</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Existir&aacute;n canales de hormig&oacute;n con tapas y accesorios que aseguren el correcto tendido de los cables de control y los correspondientes a circuitos secundarios. Para mayor detalle, ver numeral 1.1.4.1 del Cap&iacute;tulo 3 y Anexo 2, ambos de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.3.2. Edificios de inversores y transformadores de estaciones centrales</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Se contar&aacute; con edificios prefabricados modulares de hormig&oacute;n armado, apoyados sobre 15 cm de arena de nivelaci&oacute;n, sus dimensiones ser&aacute;n 8,88x2,00x2,36 m, donde se ubicar&aacute;n los inversores y transformadores.&nbsp;Cada estaci&oacute;n central, estar&aacute; constituida por 2 inversores fotovoltaicos y 1 transformador elevador.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Otros componentes que existir&aacute;n en estos edificios ser&aacute;n: sistema de alumbrado interior normal y emergencia; sistema de tomas de corriente; ventilaci&oacute;n/ climatizaci&oacute;n; sistema de seguridad reglamentario; y, extintores de incendios.</div>
+<div>&nbsp;</div>
+<div>Para mayor detalle ver numeral 1.1.4.2 del Cap&iacute;tulo 3 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.3.3. Edificios para celdas de evacuaci&oacute;n de energ&iacute;a</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Se contar&aacute; con edificios prefabricados de hormig&oacute;n armado, apoyados sobre una cama de arena convenientemente dispuesta sobre el terreno para el asiento de los elementos prefabricados. Los edificios contendr&aacute;n un conjunto de celdas de media tensi&oacute;n de 36 kV y los sistemas de control asociados.</div>
+<div>&nbsp;</div>
+<div>Para mayor detalle, ver numeral 1.1.4.3 del Cap&iacute;tulo 3 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.4. L&iacute;nea el&eacute;ctrica de 23 kV</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Para la evacuaci&oacute;n de energ&iacute;a, se construir&aacute; una l&iacute;nea de 23 kV de doble circuito. La energ&iacute;a generada en la primera fase (10 MW) ser&aacute; evacuada a la Subestaci&oacute;n Los Vilos y la generada en la segunda fase (10 MW), se evacuar&aacute; a la Subestaci&oacute;n Quereo. Dicha l&iacute;nea tendr&aacute; una longitud aproximada de 8 Km.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.1.5. Instalaciones auxiliares</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Adem&aacute;s, se habilitar&aacute;n otras instalaciones necesarias para la ejecuci&oacute;n del proyecto tales como: cerco perimetral, garita de acceso, oficinas, vestuarios, comedor, caminos y una red de drenaje. &nbsp;Para mayor detalle de las instalaciones auxiliares, ver numeral 1.1.6 del Cap&iacute;tulo 3 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">A objeto de obstaculizar el acceso a personas ajenas al recinto, se dispondr&aacute; de un cerco perimetral en la totalidad de las instalaciones. El cerco est&aacute; constituido por una malla cinerg&eacute;tica galvanizada de 2 metros de altura con tres puertas de acceso.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.2. Etapa de construcci&oacute;n</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La construcci&oacute;n del proyecto se realizar&aacute; aproximadamente en 12 meses, y contempla &nbsp;actividades propias de la construcci&oacute;n del proyecto, tales como: habilitaci&oacute;n del terreno, instalaci&oacute;n de faenas, obras civiles e instalaciones. Para mayor detalle, ver numeral 2.9 del Cap&iacute;tulo 2 de la DIA y numeral 1.9 del Adenda N&deg;1 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div>A continuaci&oacute;n se describen las principales actividades que se desarrollar&aacute;n en esta etapa:</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>a) Movimiento de tierra:</strong> considerando que la cimentaci&oacute;n de las estructuras no es muy profunda producto de la zona en la cual se emplazan y de la especificaci&oacute;n de los equipos, el movimiento de tierra s&oacute;lo contempla lo siguiente:</div>
+<ul>
+    <li>Limpieza y adecuaci&oacute;n del terreno.</li>
+    <li>Excavaci&oacute;n de zanjas y pozos, con medios mec&aacute;nicos y acopio de terreno propio, las cuales se utilizar&aacute;n para la extensi&oacute;n de los trazados de cables de control y cables de potencia.</li>
+    <li>Relleno y compactaci&oacute;n por capa a las zonas necesarias con material seleccionado de la propia excavaci&oacute;n.</li>
+</ul>
+<div style="text-align: justify;">Se estima que se despejar&aacute; un &aacute;rea de alrededor 32 h&aacute; de terreno, equivalente a 5.000 &nbsp;m<sup>3</sup> de material aproximadamente. Parte de dicho material se reutilizar&aacute; en rellenos y el resto ser&aacute; dispuesto en el botadero proyectado.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>b) Construcci&oacute;n de fundaciones:</strong> se utilizar&aacute; hormig&oacute;n armado en las instalaciones definitivas y de los equipos generadores de respaldo, celdas de media tensi&oacute;n, interruptores de baja tensi&oacute;n, medidores de energ&iacute;a, entre otros.&nbsp;</div>
+<div>&nbsp;</div>
+<div><strong>c) Construcci&oacute;n de edificios: </strong>todas las instalaciones definitivas estar&aacute;n compuestas de m&oacute;dulos prefabricados de hormig&oacute;n, los cuales ser&aacute;n montados sobre una cama de arena de 15 cm estabilizada y nivelada.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>d) Ejecuci&oacute;n de c&aacute;maras y trincheras de cables: l</strong>os cables ir&aacute;n en bandejas y tuber&iacute;as de canalizaci&oacute;n dispuestas en trincheras o canalizaciones subterr&aacute;neas. Las trincheras estar&aacute;n dotadas de tapas corrientes que permitir&aacute;n la circulaci&oacute;n peatonal y la eliminaci&oacute;n mediante c&aacute;maras de las aguas lluvia. Las trincheras estar&aacute;n revestidas de hormig&oacute;n tanto en sus paredes laterales como en el fondo, de tal modo de asegurar la estabilidad del terreno.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>e) Colocaci&oacute;n de estructuras: l</strong>as estructuras donde van sujetos los m&oacute;dulos, ser&aacute;n distribuidas directamente sobre la tierra, respetando las distancias m&iacute;nimas que eviten sombreado entre ellos.</div>
+<div>&nbsp;</div>
+<div>Los m&oacute;dulos ir&aacute;n dispuestos directamente sobre la estructura que tiene una orientaci&oacute;n de 0&ordm; respecto del norte.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>f) Conexi&oacute;n de m&oacute;dulos: l</strong>os m&oacute;dulos fotovoltaicos se conectan entre ellos. Se conectan 20 m&oacute;dulos en serie (string) y cada uno de los 3 strings que constituyen las bancadas, se conectan a una caja de conexiones (stringbox).</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">A cada inversor llegar&aacute;n 11 l&iacute;neas, las que permitir&aacute;n optimizar la producci&oacute;n a lo largo del d&iacute;a por unidad de superficie captadora y a su vez garantiza que la m&aacute;xima tensi&oacute;n en corriente continua no sea superior a la m&aacute;xima tensi&oacute;n que soporta el inversor.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>g) L&iacute;nea El&eacute;ctrica de 23 kV: l</strong>a l&iacute;nea de transmisi&oacute;n el&eacute;ctrica de 23 kV, parte desde el edificio evacuador (celdas) de la planta, extendi&eacute;ndose por alrededor de 8 Km, hasta la subestaci&oacute;n Los Vilos en la primera fase, y hasta la subestaci&oacute;n Quereo en la segunda fase. Para mayor detalle de las actividades asociadas a la implementaci&oacute;n de la l&iacute;nea de transmisi&oacute;n como a su trazado, ver Anexo 2 de la DIA y numeral 1.10 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.3. Etapa de operaci&oacute;n</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">El proyecto generar&aacute; 20 MW por medio de la operaci&oacute;n de 79.200 paneles solares durante un per&iacute;odo de 40 a&ntilde;os.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La corriente el&eacute;ctrica del tipo continua que generar&aacute;n los m&oacute;dulos fotovoltaicos ser&aacute; transformada en corriente alterna mediante un proceso electr&oacute;nico realizado por el inversor, que entregar&aacute; electricidad en 0,4 kV. Posteriormente, el transformador tiene la funci&oacute;n de aumentar la tensi&oacute;n de salida de los inversores antes de la conexi&oacute;n a la red interna de 23 kV, construida para evacuar la energ&iacute;a del proyecto hasta la subestaci&oacute;n de destino.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">La Figura 3.7 de la DIA, muestra una representaci&oacute;n gr&aacute;fica de la generaci&oacute;n de electricidad en la Planta Solar Fotovoltaica Caracas y la transmisi&oacute;n e inyecci&oacute;n de energ&iacute;a al Sistema Interconectado Central.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Adem&aacute;s la etapa de operaci&oacute;n involucrar&aacute; actividades como contrataci&oacute;n de mano de obra; operaci&oacute;n de equipos y labores de mantenimiento.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Las principales acciones de mantenimiento durante el funcionamiento del parque se detallan en el numeral 1.3 del Cap&iacute;tulo 3 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div><strong>1.6.4. Etapa de cierre y/o abandono</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Esta etapa tendr&aacute; una duraci&oacute;n de 9 meses aproximadamente, y considerar&aacute; el desmantelamiento de los paneles fotovoltaicos, inversores, estaciones de evacuaci&oacute;n y otras instalaciones del proyecto.</div>
+<div>&nbsp;</div>
+<div>Para mayor detalle de esta etapa ver numera l 1.4 del Cap&iacute;tulo 3 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.5. Insumos, maquinarias y servicios</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>a) Materiales de construcci&oacute;n:</strong> para la etapa de construcci&oacute;n se utilizar&aacute;n principalmente materiales tales como cemento, fierro y estructuras met&aacute;licas. Estos insumos se comprar&aacute;n a proveedores autorizados de la zona.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>b) Agua de uso industrial:</strong> se requerir&aacute; agua para la construcci&oacute;n de fundaciones, para el estabilizado de caminos y abatimiento de polvo. En la etapa de operaci&oacute;n se requerir&aacute; agua para el abatimiento de polvo y lavado de paneles. Dicho consumo ser&aacute; provisto por camiones cisterna contratados en la zona de Los Vilos.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>c) Energ&iacute;a el&eacute;ctrica: </strong>durante la etapa de construcci&oacute;n la electricidad se obtendr&aacute; desde un generador de electricidad de 5 kV de capacidad, hasta contar con los servicios contratados de la empresa distribuidora de la zona en la etapa de operaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>d) Combustible: </strong>en la etapa de construcci&oacute;n los veh&iacute;culos se abastecer&aacute;n desde estaciones de servicio existentes en la comuna de Los Vilos, mientras que los equipos generadores de electricidad o maquinaria necesaria ser&aacute;n abastecidos por un tercero autorizado. En la etapa de operaci&oacute;n para el combustible correspondiente a los generadores de respaldo se contar&aacute; con 1 estanque de almacenamiento con una capacidad aproximada de 32 m3 debidamente inscrito y autorizado por la Superintendencia de Electricidad y Combustibles.&nbsp;</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>e) Requerimientos de maquinaria y equipos: </strong>en la etapa de operaci&oacute;n se contar&aacute; con equipos generadores de respaldo diesel (3 de 1,5 MW).</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de todos los insumos, maquinarias y servicios a utilizar por el proyecto ver numerales 1.2.8 y 1.3.2, ambos del Cap&iacute;tulo 3 de la DIA, y numeral 2.3 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.6.6 PLAN DE PREVENCI&Oacute;N DE RIESGOS, CONTROL DE ACCIDENTES Y &nbsp;CONTINGENCIA</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">El proyecto considera un Plan de Contingencias que contemplar acciones espec&iacute;ficas a realizar en el marco de la implementaci&oacute;n del proyecto. Para mayor detalle, ver Anexo C del Adenda N&deg;1 de la DIA y Anexo 2 del Adenda N&deg;2 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.7. EMISIONES, DESCARGAS Y RESIDUOS DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div><strong>1.7.1. Emisiones atmosf&eacute;ricas</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Las principales emisiones a la atm&oacute;sfera provenientes de la construcci&oacute;n corresponder&aacute;n a material particulado por movimiento de tierra, circulaci&oacute;n de veh&iacute;culos por caminos no pavimentados, transporte de insumos y maquinarias.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Durante la etapa de construcci&oacute;n las emisiones de material particulado MP-10 alcanzar&aacute;n un total de 2,5 toneladas al a&ntilde;o (t/a&ntilde;o). Por otra parte la generaci&oacute;n de gases, emisiones de NOx y SOx, alcanzar&aacute;n un total de 28,5 t/a&ntilde;o.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Durante la etapa de operaci&oacute;n la generaci&oacute;n de emisiones atmosf&eacute;ricas estar&aacute; relacionada principalmente al tr&aacute;nsito de veh&iacute;culos livianos en caminos no pavimentados. Las emisiones de material particulado MP-10 en la etapa de operaci&oacute;n alcanzar&aacute;n 13,1 t/a&ntilde;o mientras que la emisi&oacute;n de NOx ser&aacute; de 19,8 t/a&ntilde;o.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Durante la etapa de cierre y/o abandono se proyectan emisiones atmosf&eacute;ricas similares a las de la etapa de construcci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Las medidas de control consideradas en la etapa de construcci&oacute;n ser&aacute;n riego de los caminos de acceso al proyecto y en caminos internos. La frecuencia de humectaci&oacute;n ser&aacute; diaria, estim&aacute;ndose un uso de 3 a 4 veces al d&iacute;a en aquellas zonas como v&iacute;as de acceso y &aacute;rea de trabajo. Por otra parte, &nbsp;el centro poblado m&aacute;s cercano, Los Vilos se encuentra aproximadamente a 6 Km.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de las emisiones atmosf&eacute;ricas ver numeral 5.1 del Cap&iacute;tulo 3 y Anexo N&deg;4, ambos de la DIA y numerales 2.4.4. y 2.4.6 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.7.2. Ruido</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">En la etapa de construcci&oacute;n las principales emisiones de ruido provendr&aacute;n de la maquinaria utilizada en excavaciones y movimiento de tierra, tr&aacute;nsito de camiones y montaje de m&oacute;dulos fotovoltaicos.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Se estima que las emisiones generadas en la zona del proyecto alcanzar&aacute;n como m&aacute;ximo los 45 dBA, por lo tanto, respecto a la poblaci&oacute;n m&aacute;s cercana alcanzar&aacute; como m&aacute;ximo los 30 dBA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Por la naturaleza del proyecto durante la etapa de operaci&oacute;n, no se generar&aacute;n emisiones de ruido. S&oacute;lo existir&aacute; ruido asociado a veh&iacute;culos menores de actividades de mantenci&oacute;n y vigilancia.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Durante la etapa de cierre y abandono las principales emisiones de ruido se deber&aacute;n al uso de maquinaria durante las labores de desmantelamiento, movimiento de tierra y el paso de camiones por los caminos de acceso, condici&oacute;n que podr&aacute; ser asimilada a la de la etapa de construcci&oacute;n.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de la generaci&oacute;n de ruido en las diferentes etapas del proyecto ver numeral 5.2 del Cap&iacute;tulo 5 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.7.3. Efluentes l&iacute;quidos&nbsp;</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Durante la etapa de construcci&oacute;n se generar&aacute;n aguas servidas producto del uso de los ba&ntilde;os, duchas y lavamanos para un m&aacute;ximo de 100 personas en dos turnos de 50, lo que generar&aacute; 10.000 litros de efluente diario con una dotaci&oacute;n de 100 L/persona/d&iacute;a. S<span style="font-size: 12px;">e contar&aacute; con una planta de tratamiento de aguas servidas modular la cual estar&aacute; dise&ntilde;ada para tratar un caudal de 10 m<sup>3</sup>/d&iacute;a, considerando una dotaci&oacute;n de 100 L/persona/d&iacute;a.&nbsp;</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no contempla la generaci&oacute;n de residuos industriales l&iacute;quidos durante esta etapa. El lavado y mantenci&oacute;n de la maquinaria, se realizar&aacute; en instalaciones autorizadas al exterior de la faena.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">En la etapa de operaci&oacute;n se contar&aacute; con instalaciones permanentes de servicios sanitarios destinados al uso del personal; dichas instalaciones estar&aacute;n compuestas por ba&ntilde;o, lavamanos y ducha, y estar&aacute;n ubicadas en la sala de control de la planta. Tambi&eacute;n en esta etapa se considerar&aacute; una planta de tratamiento de aguas servidas de similares caracter&iacute;sticas&nbsp;<span style="font-size: 12px;">a la de la etapa de construcci&oacute;n&nbsp;</span><span style="font-size: 12px;">y con una capacidad de tratamiento de 1 m</span><sup>3</sup><span style="font-size: 12px;">/d&iacute;a. Adem&aacute;s, en esta etapa &nbsp;se generar&aacute;n residuos l&iacute;quidos durante la mantenci&oacute;n de los paneles solares. El caudal para la limpieza de los paneles se estima en 15,9 m3/a&ntilde;o, considerando 3 limpiezas al a&ntilde;o. La limpieza consistir&aacute; en un proceso de aplicaci&oacute;n de aire a presi&oacute;n y luego vapor de agua desionizada sin detergentes ni aditivos, de modo de evitar la acumulaci&oacute;n de polvo y suciedad sobre los paneles y con ello optimizar su rendimiento. En consecuencia, este residuo l&iacute;quido no requerir&aacute; de tratamiento y escurrir&aacute; sobre los paneles para posteriormente caer sobre el suelo para su evaporaci&oacute;n.</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">De producirse el cierre y/o abandono del proyecto, se preveer&aacute;n los mismos efluentes indicados para la etapa de construcci&oacute;n del proyecto.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de la generaci&oacute;n de los efluentes l&iacute;quidos en las diferentes etapas del proyecto ver numeral 5.3 del Cap&iacute;tulo 5 de la DIA y numerales 3 y 2.4.3 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>1.7.4. Residuos s&oacute;lidos</strong></div>
+<div>&nbsp;</div>
+<div><strong>a) Etapa de Construcci&oacute;n:</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Residuos S&oacute;lidos Domiciliarios: </strong>corresponder&aacute;n a restos org&aacute;nicos de comida, papeles, pl&aacute;sticos, maderas, envases, etc. Se generar&aacute;n 1,7 t/mes de estos residuos, los que ser&aacute;n almacenados temporalmente en bolsas pl&aacute;sticas y en tambores cerrados en el patio de residuos y ser&aacute;n retirados tres veces por semana y dispuesto en un lugar autorizado.</li>
+    <li style="text-align: justify;"><strong>Residuos Industriales No Peligrosos:</strong> corresponder&aacute;n a restos de hormig&oacute;n, gomas, maderas, escombros, papeles y cartones, etc. En la Tabla 5.5 del Cap&iacute;tulo 5 de la DIA se presenta la tipificaci&oacute;n y cantidad de residuos a generar. Los residuos ser&aacute;n clasificados de acuerdo a su naturaleza y dispuestos en forma temporal en un sitio especialmente habilitado para este tipo de residuo en el sector de instalaci&oacute;n de faenas.Por otra parte, el material generado a partir del escarpe del terreno ser&aacute; derivado a un botadero cuya capacidad ser&aacute; de 4.460 m<sup>3.</sup> Se efectuar&aacute; el dise&ntilde;o del botadero, el cual contar&aacute; con las condiciones de estabilidad suficiente para resguardar la seguridad de su operaci&oacute;n.</li>
+    <li style="text-align: justify;"><strong>Residuos Peligrosos: </strong>corresponder&aacute;n a aquellos generados en las distintas labores de oficina y actividades de abastecimiento de combustible, entre otros, cartuchos de tinta de impresora, pa&ntilde;os y aserr&iacute;n con hidrocarburos. Se generar&aacute;n aproximadamente 7,7 Kg/mes de residuos peligrosos. En la Tabla I.1 del Adenda N&deg;1 de la DIA se presentan la tipificaci&oacute;n y cantidad de residuos peligrosos a generar en esta etapa.&nbsp;</li>
+</ul>
+<p style="text-align: justify;">Para mayor detalle de los residuos a generar en la etapa de construcci&oacute;n del proyecto ver numeral 5.4 del Cap&iacute;tulo 5 de la DIA y numerales 1.3 y 3.2.2.3, ambos del Adenda N&deg;1 de la DIA.</p>
+<div><strong>b) Etapa de Operaci&oacute;n:</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Residuos S&oacute;lidos Domiciliarios:</strong> corresponder&aacute;n a restos org&aacute;nicos de comida, papeles, pl&aacute;sticos, maderas, envases, etc. Se generar&aacute;n 0,171 t/mes. dichos residuos ser&aacute;n almacenados temporalmente en contenedores de 200 L, los cuales ser&aacute;n retirados por terceros autorizados que dispondr&aacute;n en sitio autorizado.&nbsp;</li>
+    <li style="text-align: justify;"><strong>Residuos Industriales No Peligrosos:</strong> ser&aacute;n originados por recambio de piezas, cables, entre otros, en cantidades peque&ntilde;as estimadas en 238 Kg/mes aproximadamente. En la Tabla 5.7 del Cap&iacute;tulo 5 de la DIA se presenta la tipificaci&oacute;n y cantidades de estos residuos a generar.</li>
+    <li style="text-align: justify;"><strong>Residuos Peligrosos:</strong> corresponder&aacute;n a aquellos provenientes de las actividades de oficina, recarga de combustible y recambio de aceite de generadores, entre otros, pa&ntilde;os con hidrocarburos, aceite usado, tubos fluorescentes y cartuchos de tinta de impresora. Se generar&aacute;n aproximadamente 91 Kg/mes de residuos peligrosos. En la Tabla I.2 del Adenda N&deg;1 de al DIA se presentan la tipificaci&oacute;n y cantidad de residuos peligrosos a generar en esta etapa.&nbsp;</li>
+</ul>
+<p>Para mayor detalle de los residuos a generar en la etapa de operaci&oacute;n del proyecto ver numeral 5.4.2 del Cap&iacute;tulo 5 de la DIA y numerales 1.3 y 3.2.2.3, ambos del Adenda N&deg;1 de la DIA.</p>
+<p><strong>c) Etapa de Cierre y/o abandono:</strong></p>
+<ul>
+    <li style="text-align: justify;"><strong>Residuos S&oacute;lidos Domiciliarios:</strong> se generar&aacute;n residuos s&oacute;lidos dom&eacute;sticos que ser&aacute;n almacenados temporalmente en bolsas pl&aacute;sticas dentro de contenedores cerrados. Se estima una producci&oacute;n de residuos dom&eacute;sticos de 0,570 kg/persona/d&iacute;a, es decir, 0,48 t/mes. El manejo de &eacute;stos, ser&aacute; similar al descrito para la etapa de construcci&oacute;n.&nbsp;</li>
+    <li style="text-align: justify;"><strong>Residuos Industriales No Peligrosos: </strong>se generar&aacute;n producto del desmantelamiento de los equipos. Dependiendo de las condiciones en que se encuentren &eacute;stos ser&aacute;n vendidos para ser reutilizados o reciclados. Todo el material de desecho ser&aacute; debidamente dispuesto en un sitio de disposici&oacute;n final, seg&uacute;n los cuerpos normativos a la fecha. En el caso &nbsp;particular de los paneles fotovoltaicos, ser&aacute; el mismo proveedor quien se encargar&aacute; al final de su vida &uacute;til de su retiro para posterior proceso de reciclaje.</li>
+    <li style="text-align: justify;"><strong>Residuos Peligrosos:</strong> se generar&aacute;n principalmente asociados a actividades de demolici&oacute;n o desmantelamiento, entre otros residuos met&aacute;licos y pl&aacute;sticos impregnados con hidrocarburos. Se generar&aacute;n aproximadamente 272 Kg/mes de residuos peligrosos en esta etapa. En la Tabla I.3 del Adenda N&deg;1 de la DIA se presentan la tipificaci&oacute;n y cantidad de residuos peligrosos a generar en esta etapa.&nbsp;</li>
+</ul>
+<p>Para mayor detalle de los residuos a generar en la etapa de cierre y/o abandono del proyecto ver numeral 5.4.3 del Cap&iacute;tulo 5 de la DIA y numerales 1.3 y 3.2.2.3, ambos del Adenda N&deg;1 de la DIA.</p>   </p>
+<p>
+<div><strong>CAP&Iacute;TULO II. ANTECEDENTES DEL PROCESO DE EVALUACI&Oacute;N DE IMPACTO AMBIENTAL.</strong></div>
+<div>&nbsp;</div>
+<div><strong>2.1. S&Iacute;NTESIS CRONOL&Oacute;GICA DE LAS ETAPAS DE LA EVALUACI&Oacute;N DE IMPACTO AMBIENTAL.</strong></div>
+<ul>
+    <li style="text-align: justify;">Declaraci&oacute;n de Impacto Ambiental, presentada por Generadora Sol Soliv SpA, de fecha 20/12/2013.</li>
+    <li style="text-align: justify;">Test de Admisi&oacute;n elaborado por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 27/12/2013.</li>
+    <li style="text-align: justify;">Oficios Solicitud de Evaluaci&oacute;n DIA N&deg;CE/0437, N&deg;CE/0438, N&deg;CE/0439 y N&deg;CE/0440, todos elaborados por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fechas 27/12/2013.</li>
+    <li style="text-align: justify;">Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones a la DIA (ICSARA N&ordm;1) N&ordm;CE/0029 elaborado por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 11/02/2014.</li>
+    <li style="text-align: justify;">Solicitud de Extensi&oacute;n de Plazo presentada por Generadora Sol Soliv SpA, de fecha 17/03/2014.</li>
+    <li style="text-align: justify;">Resoluci&oacute;n de Extensi&oacute;n de Suspensi&oacute;n de Plazo N&deg;CE/0043 elaborada por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 09/01/2014.</li>
+    <li style="text-align: justify;">Adenda N&deg;1 presentada por Generadora Sol Soliv SpA, de fecha 28/04/2014.</li>
+    <li style="text-align: justify;">Solicitud de Evaluaci&oacute;n de Adenda N&ordm;CE/0071 elaborado por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 28/04/2014.</li>
+    <li style="text-align: justify;">Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones a la DIA (ICSARA N&ordm;2) N&ordm;CE/0069 elaborado por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 15/05/2014.</li>
+    <li style="text-align: justify;">Adenda N&deg;2 presentada por Generadora Sol Soliv SpA, de fecha 06/06/2014.</li>
+    <li style="text-align: justify;">Solicitud de Evaluaci&oacute;n de Adenda N&ordm;CE/0099 elaborado por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, de fecha 06/06/2014.</li>
+</ul>
+<div style="text-align: justify;"><strong>2.2. REFERENCIA A LOS INFORMES DE LOS ORGANISMOS DE LA ADMINISTRACI&Oacute;N DEL ESTADO CON COMPETENCIA AMBIENTAL QUE PARTICIPARON DE LA EVALUACI&Oacute;N AMBIENTAL DEL PROYECTO.</strong></div>
+<div>&nbsp;</div>
+<div><strong>2.2.1. EN RELACI&Oacute;N CON LA DIA:</strong></div>
+<ul>
+    <li>Oficio N&ordm;16 de la SEREMI de Energ&iacute;a, Regi&oacute;n de Coquimbo, de fecha 15/01/2014;</li>
+    <li>Oficio N&deg;087 de la SEREMI de Obras P&uacute;blicas, Regi&oacute;n de Coquimbo, de fecha 16/01/2014;&nbsp;</li>
+    <li>Oficio N&deg;13-EA de la Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Coquimbo, de fecha 16/01/2014;</li>
+    <li>Oficio N&ordm;41 de la SEREMI de Medio Ambiente, Regi&oacute;n de Coquimbo, de fecha 17/01/2014;</li>
+    <li>Oficio N&ordm;029 de la SEREMI de Agricultura, Regi&oacute;n de Coquimbo, de fecha 20/01/2014;</li>
+    <li>Oficio N&deg;53 de la Ilustre Municipalidad de Los Vilos, de fecha 20/01/2014;&nbsp;</li>
+    <li>Oficio N&deg;31 de la Ilustre Municipalidad de Los Vilos, de fecha 10-01-2014.</li>
+    <li>Oficio N&ordm;49 de la Direcci&oacute;n General de Aguas, Regi&oacute;n de Coquimbo, de fecha 20/01/2014;</li>
+    <li>Oficio N&ordm;99 del Servicio Agr&iacute;cola y Ganadero, Regi&oacute;n de Coquimbo, de fecha 20/01/2014;</li>
+    <li>Oficio N&ordm;110 de la SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Coquimbo, de fecha 22/01/2014;</li>
+    <li>Oficio N&ordm;020 de la SEREMI de Salud, Regi&oacute;n de Coquimbo, de fecha 23/01/2014;</li>
+    <li>Oficio N&ordm;254 del Consejo de Monumentos Nacionales, Regi&oacute;n de Coquimbo, de fecha 24/01/2014;</li>
+    <li>Oficio N&deg;0160 de la SEREMI de Desarrollo Social Regi&oacute;n de Coquimbo, fecha 07/02/2014.&nbsp;</li>
+    <li>Oficio N&ordm;1459 del Gobierno Regional, Regi&oacute;n de Coquimbo, de fecha 10/04/2014.</li>
+</ul>
+<div><strong>2.2.2. EN RELACI&Oacute;N CON LA ADENDA N&deg;1 DE LA DIA:</strong></div>
+<ul>
+    <li>Oficio N&ordm;175 de la SEREMI de Medio Ambiente, Regi&oacute;n de Coquimbo, de fecha 09/05/2014;</li>
+    <li>Oficio N&ordm;382 de la Direcci&oacute;n General de Aguas, Regi&oacute;n de Coquimbo, de fecha 09/05/2014;</li>
+    <li>Oficio N&deg;689 del Servicio Agr&iacute;cola y Ganadero, Regi&oacute;n de Coquimbo, de fecha 13/05/2014;</li>
+    <li>Oficio N&deg;24-EA de la Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Coquimbo, de fecha 13/05/2014;</li>
+    <li>Oficio N&deg;655 de la Ilustre Municipalidad de Los Vilos, de fecha 13/05/2014;&nbsp;</li>
+    <li>Oficio N&ordm;051 de la SEREMI de Salud, Regi&oacute;n de Coquimbo, de fecha 13/05/2014.</li>
+</ul>
+<div><strong>2.2.3. EN RELACI&Oacute;N CON LA ADENDA N&deg;2 DE LA DIA:</strong></div>
+<ul>
+    <li>Oficio N&deg;862 del Servicio Agr&iacute;cola y Ganadero, Regi&oacute;n de Coquimbo, de fecha 11/06/2014;</li>
+    <li>Oficio N&deg;059 de la SEREMI de Salud, Regi&oacute;n de Coquimbo, de fecha 13/06/2014.</li>
+</ul>
+<div><strong>2.3. CONSTITUCI&Oacute;N Y FUNCIONAMIENTO DEL COMIT&Eacute; REVISOR.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">En la Evaluaci&oacute;n de la Declaraci&oacute;n de Impacto Ambiental del proyecto <strong>&ldquo;Planta Solar Fotovoltaica Caracas&quot;</strong>, han sido invitados a participar, coordinados por el Servicio de Evaluaci&oacute;n Ambiental, Regi&oacute;n de Coquimbo, los siguientes &Oacute;rganos de la Administraci&oacute;n del Estado con Competencia Ambiental:</div>
+<ul>
+    <li>Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Coquimbo.</li>
+    <li>Direcci&oacute;n General de Aguas, Regi&oacute;n de Coquimbo.</li>
+    <li>Gobierno Regional, Regi&oacute;n de Coquimbo.</li>
+    <li>Ilustre Municipalidad de Los Vilos.</li>
+    <li>SEREMI de Agricultura, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Desarrollo Social, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Energ&iacute;a, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Salud, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Obras P&uacute;blicas, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI del Medio Ambiente, Regi&oacute;n de Coquimbo.</li>
+    <li>Servicio Agr&iacute;cola y Ganadero, Regi&oacute;n de Coquimbo.</li>
+    <li>Servicio Nacional de Turismo, Regi&oacute;n de Coquimbo.</li>
+    <li>Superintendencia de Electricidad y Combustibles, Regi&oacute;n de Coquimbo.</li>
+    <li>Consejo de Monumentos Nacionales.</li>
+</ul>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Se excluy&oacute; de participar en la evaluaci&oacute;n del proyecto <strong>&ldquo;Planta Solar Fotovoltaica Caracas&quot;</strong>, realizando un oficio de no participaci&oacute;n en la evaluaci&oacute;n, el siguiente servicio:</div>
+<ul>
+    <li>Oficio N&ordm;11/ACC.929046 de la Superintendencia de Electricidad y Combustibles, Regi&oacute;n de Coquimbo, de fecha 06/01/2014.</li>
+</ul>
+<div style="text-align: justify;">Se pronunciaron fuera de plazo a la Declaraci&oacute;n de Impacto Ambiental del proyecto <strong>&ldquo;Planta Solar Fotovoltaica Caracas&quot;</strong>, los siguientes servicios:</div>
+<ul>
+    <li>SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Salud, Regi&oacute;n de Coquimbo.</li>
+    <li>SEREMI de Desarrollo Social, Regi&oacute;n de Coquimbo.</li>
+    <li>Consejo de Monumentos Nacionales.</li>
+    <li>Gobierno Regional, Regi&oacute;n de Coquimbo.</li>
+</ul>
+<div style="text-align: justify;">No se pronunciaron durante la evaluaci&oacute;n del proyecto <strong>&ldquo;Planta Solar Fotovoltaica Caracas&quot;</strong>, los siguientes servicios:</div>
+<ul>
+    <li>Servicio Nacional de Turismo, Regi&oacute;n de Coquimbo.</li>
+</ul></p>
+   <p>
+      <div style="text-align: justify;"><strong>CAP&Iacute;TULO III. CONCLUSIONES RESPECTO DEL CUMPLIMIENTO DE LA NORMATIVA DE CAR&Aacute;CTER AMBIENTAL APLICABLE Y A LA PERTINENCIA DE REALIZAR UNA DECLARACI&Oacute;N DE IMPACTO AMBIENTAL DE ACUERDO A LO ESTABLECIDO EN EL ART&Iacute;CULO 11 DE LA LEY N&deg;19.300.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>3.1. CONCLUSIONES RESPECTO A LA NORMATIVA AMBIENTAL APLICABLE AL PROYECTO O ACTIVIDAD.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">A continuaci&oacute;n, se presentan los antecedentes para acreditar el cumplimiento de la normativa de car&aacute;cter ambiental aplicable de acuerdo a lo establecido en la letra c) del Art&iacute;culo 15 del Decreto Supremo N&ordm;95/2001 Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental, indic&aacute;ndose los antecedentes necesarios para acreditar que los impactos que generar&iacute;a o presentar&iacute;a el proyecto se ajustan a la normativa ambiental vigente.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.1. Control de Emisiones a la Atm&oacute;sfera</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;144/1961 del Ministerio de Salud. Establece Normas para Evitar Emanaciones o Contaminantes Atmosf&eacute;ricos de Cualquier Naturaleza.</strong></li>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;138/2005 del Ministerio de Salud. Establece Obligaci&oacute;n de Declarar Emisiones que Indica.</strong></li>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;47/1992 del Ministerio de Vivienda y Urbanismo. Ordenanza General de Urbanismo y Construcciones.</strong></li>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;75/1987 del Ministerio de Transportes y Telecomunicaciones. Establece Condiciones para el Transporte de Carga.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento: </strong>el proyecto generar&aacute; emisiones atmosf&eacute;ricas que se caracterizar&aacute;n por ser puntuales y/o difusas, vinculadas preferentemente en la etapa de construcci&oacute;n por el movimiento de tierra y transporte de materiales, insumos y trabajadores. En la etapa de operaci&oacute;n las principales fuentes se asocian al flujo de veh&iacute;culos para las labores de mantenimiento de la planta.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Durante la construcci&oacute;n del proyecto se implementar&aacute;n entre otras las siguientes medidas de control:</div>
+<ul>
+    <li style="text-align: justify;">Se mantendr&aacute;n humedecidas las superficies interiores de la obra, previo a faenas de excavaci&oacute;n, remoci&oacute;n de materiales, limpieza y cuando se produzca mayor desplazamiento interno de veh&iacute;culos y camiones. La frecuencia de humectaci&oacute;n ser&aacute; diaria, estim&aacute;ndose un uso de 3 a 4 veces al d&iacute;a en aquellas zonas como v&iacute;as de acceso y &aacute;reas de trabajo.</li>
+    <li style="text-align: justify;">Los equipos y maquinarias usados para las faenas de excavaci&oacute;n ser&aacute;n manejados con precauci&oacute;n y a velocidad moderada, con objeto de minimizar la emisi&oacute;n de material particulado.</li>
+    <li style="text-align: justify;">Se efectuar&aacute;n mantenciones preventivas a veh&iacute;culos y maquinarias.</li>
+    <li style="text-align: justify;">Se declarar&aacute; en forma anual, las emisiones generadas por un equipo electr&oacute;geno contemplado para la etapa de construcci&oacute;n de 5 kV. Durante la etapa de operaci&oacute;n, en caso de emergencia se utilizar&aacute;n 3 grupos electr&oacute;genos de respaldo de 1,5 MW cada uno. Las emisiones asociadas a estos equipos ser&aacute;n declaradas a trav&eacute;s del sitio web: www.declaracionemision.cl.</li>
+</ul>
+<div style="text-align: justify;">Para mayor detalle de la forma de cumplimiento ver numeral 1.7.1 del presente Informe Consolidado de Evaluaci&oacute;n y numerales 2.4.4 y 2.4.6, ambos del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.2. Ruido</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&deg;38/2011 del Ministerio del Medio Ambiente. Establece Norma de Emisi&oacute;n de Ruidos generados por fuentes que indica, elaborada a partir de la revisi&oacute;n del D.S. N&deg;146 de 1997, del Ministerio Secretar&iacute;a General de la Presidencia.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento:</strong> las emisiones generadas en la etapa de construcci&oacute;n y cierre, se estiman que alcanzar&aacute;n en la zona del proyecto como m&aacute;ximo los 45 dBA, en consecuencia, respecto a la poblaci&oacute;n m&aacute;s cercana alcanzar&aacute; como m&aacute;ximo los 30 dBA y para la zona industrial los niveles alcanzar&aacute;n como m&aacute;ximo los 35 dBA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Respecto al ruido en la etapa de operaci&oacute;n, el sistema de generaci&oacute;n de energ&iacute;a el&eacute;ctrica no generar&aacute; ruido.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de la forma de cumplimiento, ver numeral 1.7.2 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.3. Efluentes l&iacute;quidos&nbsp;</strong></div>
+<ul>
+    <li><strong>Decreto con Fuerza de Ley N&ordm;725/1967 del Ministerio de Salud. C&oacute;digo Sanitario.</strong></li>
+    <li><strong>Decreto Supremo N&ordm;594/1999 del Ministerio de Salud. Aprueba Reglamento sobre Condiciones Sanitarias y Ambientales B&aacute;sicas en los Lugares de Trabajo.</strong></li>
+    <li><strong>Decreto Supremo N&deg;04/2009 del Ministerio Secretar&iacute;a General de la Presidencia. Reglamento para el Manejo de Lodos Generados en Plantas de Tratamiento de Aguas Servidas.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento:</strong> en la etapa de construcci&oacute;n y operaci&oacute;n las aguas servidas generadas ser&aacute;n manejadas y/o tratadas mediante planta de tratamiento de aguas servidas.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">En la etapa de operaci&oacute;n tambi&eacute;n se generar&aacute;n residuos l&iacute;quidos durante la mantenci&oacute;n de los paneles solares. El caudal para la limpieza de los paneles se estima en 15,9 &nbsp;m<sup>3</sup>/a&ntilde;o, considerando 3 limpiezas al a&ntilde;o. La limpieza consistir&aacute; en un proceso de aplicaci&oacute;n de aire a presi&oacute;n y luego vapor de agua desionizada sin detergentes ni aditivos, de modo de evitar la acumulaci&oacute;n de polvo y suciedad sobre los paneles y con ello optimizar su rendimiento. En consecuencia, este residuo l&iacute;quido no requerir&aacute; de tratamiento y escurrir&aacute; sobre los paneles para posteriormente caer sobre el suelo para su evaporaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div>Para mayor detalle de la forma de cumplimiento, ver numeral 1.7.3 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.4. Residuos s&oacute;lidos</strong></div>
+<ul>
+    <li><strong>Decreto Supremo N&ordm;594/1999 del Ministerio de Salud. Aprueba Reglamento sobre Condiciones Sanitarias y Ambientales B&aacute;sicas en los Lugares de Trabajo.</strong></li>
+    <li><strong>Decreto Supremo N&ordm;148/2003 del Ministerio de Salud. Reglamento Sanitario sobre Manejo de Residuos Peligrosos.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento: </strong>en cada una de las etapas del proyecto se dispondr&aacute; de un recinto para guardar transitoriamente los residuos generados. Dichos residuos ser&aacute;n recolectados desde la faena por una empresa debidamente autorizada para ello y posteriormente llevados al sitio de disposici&oacute;n autorizado por la autoridad sanitaria.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle de las cantidades de residuos generadas, formas de manejo, almacenamiento, transporte y disposici&oacute;n final, ver numeral 1.7.4 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.5. Contaminaci&oacute;n lum&iacute;nica&nbsp;</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;686/1999 del Ministerio de Econom&iacute;a, Fomento y Turismo. Norma de Emisi&oacute;n para la Regulaci&oacute;n de la Contaminaci&oacute;n Lum&iacute;nica.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de cumplimiento:</strong> El proyecto incorporar&aacute; medidas dise&ntilde;adas a los sistemas de iluminaci&oacute;n que reducen la emisi&oacute;n de luz durante la noche. Adem&aacute;s la iluminaci&oacute;n nocturna para cada etapa del proyecto (construcci&oacute;n, operaci&oacute;n y cierre) ser&aacute; controlada o reducida con el fin de dar cumplimiento a los par&aacute;metros establecidos en esta norma de emisi&oacute;n. Para mayor detalle ver numeral 2.7 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.6. Recursos naturales</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Ley N&ordm;20.283 del Ministerio de Agricultura. Ley sobre Recuperaci&oacute;n del Bosque Nativo y Fomento Forestal.</strong></li>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;93/2008 del Ministerio de Agricultura. Reglamento General de la Ley sobre Recuperaci&oacute;n del Bosque Nativo y Fomento Forestal.</strong></li>
+    <li style="text-align: justify;"><strong>Ley N&deg;19.473 del Ministerio de Agricultura. Ley de Caza.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de cumplimiento:</strong> para la componente fauna en el &aacute;rea de intervenci&oacute;n del proyecto el titular detect&oacute; un total de 15 especies. Del total de especies encontradas 4 son end&eacute;micas, 5 son nativas y 6 son al&oacute;ctonas. Se detectaron cuatro especies en alguna categor&iacute;a de conservaci&oacute;n, tres de las cuales corresponden a reptiles: Liolaemusatacamensis, clasificada como Rara; Liolaemusplatei, clasificada como Rara; Callopistesmaculatus, clasificada como Vulnerable; y, Lycalopexculpaeus, clasificada como Preocupaci&oacute;n Menor. Por otra parte, se evidenci&oacute; en un punto del trazado el&eacute;ctrico una madriguera de cururos.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto considera la liberaci&oacute;n y/o captura de reptiles en las zonas de emplazamiento de los paneles fotovoltaicos. Respecto a las madrigueras de cururos identificadas en un punto del trazado el&eacute;ctrico, no ser&aacute;n afectados &nbsp;por las postaciones de la l&iacute;nea el&eacute;ctrica. Junto con lo anterior, se hace presente que se capacitar&aacute; al personal respecto a estas materias, para dar total cumplimiento a la normativa.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para la componente flora se registr&oacute; en el &aacute;rea del proyecto se registr&oacute; la presencia de 20 especies de flora, de las cuales 10 son end&eacute;micas, 9 nativas y 1 al&oacute;ctona.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no contempla la intervenci&oacute;n de bosque nativo ni de formaciones xerof&iacute;ticas, por lo cual no requerir&aacute; la presentaci&oacute;n de un plan de manejo ni de un plan de trabajo de conformidad a las disposiciones de esta ley y su reglamento.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver literal f) del art&iacute;culo 6, del Cap&iacute;tulo 6; Anexo N&deg;6, ambos de la DIA; y, numeral 2.6, Anexos D, H e I, todos del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.7. Almacenamiento de sustancias peligrosas</strong></div>
+<ul>
+    <li><strong>Decreto Supremo N&deg;78/2009 del Ministerio de Salud. Aprueba Reglamento de Almacenamiento de Sustancias Peligrosas.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento:</strong> en la etapa de construcci&oacute;n el proyecto no considera la utilizaci&oacute;n de sustancias peligrosas. Para la etapa de operaci&oacute;n en tanto se considera la utilizaci&oacute;n de 1 m<sup>3</sup>/a&ntilde;o de aceite lubricante el que ser&aacute; utilizado en los generadores de respaldo.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver Cap&iacute;tulo 7 de la DIA y numeral 2.2 del Adenda N&deg;1 de la DIA.&nbsp;</div>
+<div>&nbsp;</div>
+<div><strong>3.1.8. &nbsp; &nbsp; Combustibles l&iacute;quidos</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;160/2008 del Ministerio de Econom&iacute;a Fomento y Reconstrucci&oacute;n. Aprueba Reglamento de Seguridad para las Instalaciones y Operaciones de Producci&oacute;n y Refinaci&oacute;n, Transporte, Almacenamiento, Distribuci&oacute;n y Abastecimiento de Combustibles L&iacute;quidos.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento:&nbsp;</strong>el proyecto considera almacenamiento de combustible (petr&oacute;leo) s&oacute;lo en la etapa de operaci&oacute;n para los equipos de respaldo, el cual ser&aacute; almacenado en 1 estanque con una capacidad de 32 m<sup>3</sup> en total.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto considera un plan de emergencias, procedimientos de operaci&oacute;n, inspecciones peri&oacute;dicas y avisos a la Superintendencia de Electricidad y Combustibles en caso de cualquier accidente que guarde relaci&oacute;n con el almacenamiento de combustibles.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver Cap&iacute;tulo 7 de la DIA y numeral 2.1 del Adenda N&deg;1 de la DIA.</div>
+<div>&nbsp;</div>
+<div><strong>3.1.9. Patrimonio cultural</strong></div>
+<ul>
+    <li style="text-align: justify;"><strong>Ley N&ordm;17.288 del Ministerio de Educaci&oacute;n. Ley de Monumentos Nacionales.</strong></li>
+    <li style="text-align: justify;"><strong>Decreto Supremo N&ordm;484/1990 del Ministerio de Educaci&oacute;n. Reglamento de la Ley N&deg;17.288, sobre Excavaciones y/o Prospecciones Arqueol&oacute;gicas, Antropol&oacute;gicas y Paleontol&oacute;gicas.</strong></li>
+</ul>
+<div style="text-align: justify;"><strong>Forma de Cumplimiento: </strong>la prospecci&oacute;n arqueol&oacute;gica realizada en el &aacute;rea de emplazamiento del proyecto, identific&oacute; la presencia de 2 elementos de car&aacute;cter patrimonial cercanos al &aacute;rea del proyecto, espec&iacute;ficamente ubicados en el sector de la l&iacute;nea de transmisi&oacute;n el&eacute;ctrica, correspondientes a un tipo de sitio productivo hist&oacute;rico-subactual, y el otro de tipo habitacional de cronolog&iacute;a indeterminada. Ambos hallazgos no ser&aacute;n afectados por las actividades del proyecto, ya que se tomar&aacute;n las medidas necesarias para su protecci&oacute;n y exclusi&oacute;n, consistentes en&nbsp;cercar perimetralmente un &aacute;rea de protecci&oacute;n de al menos 5 m para cada uno de estos elementos, adem&aacute;s de la instalaci&oacute;n de se&ntilde;al&eacute;tica que haga alusi&oacute;n a su naturaleza de elemento patrimonial.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">No obstante lo anterior, en caso de cualquier hallazgo arqueol&oacute;gico o paleontol&oacute;gico, no previsto, que se pudiera realizar con ocasi&oacute;n de la ejecuci&oacute;n de las obras del proyecto, se proceder&aacute; seg&uacute;n lo establecido en los art&iacute;culos 26 y 27 de la Ley N&ordm;17.288 sobre Monumentos Nacionales y los art&iacute;culos 20 y 23 del Reglamento sobre Excavaciones y Prospecciones Arqueol&oacute;gicas, Antropol&oacute;gicas y Paleontol&oacute;gicas. De producirse lo anterior, el titular paralizar&aacute; las obras en el frente de trabajo del o de los hallazgos y notificar&aacute; de inmediato al Consejo de Monumentos Nacionales para que este organismo disponga los pasos a seguir.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver Anexo N&deg;6 de la DIA y numeral 2.5 del Adenda N&deg;1 de la DIA.</div>   </p>
+   <p>
+      <div style="text-align: justify;"><strong>3.2. CONCLUSIONES RESPECTO A LOS EFECTOS, CARACTER&Iacute;STICAS Y CIRCUNSTANCIAS ESTABLECIDOS EN EL ART&Iacute;CULO 11 DE LA LEY N&deg;19.300.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Seg&uacute;n el art&iacute;culo 4&ordm; del Reglamento del SEIA &ldquo;El titular de un proyecto o actividad de los comprendidos en el art&iacute;culo 3&ordm; de este Reglamento, o aquel que se acoja voluntariamente al SEIA, deber&aacute; presentar una Declaraci&oacute;n de Impacto Ambiental, salvo que dicho proyecto o actividad genere o presente alguno de los efectos, caracter&iacute;sticas o circunstancias contemplados en el art&iacute;culo 11&ordm; de la Ley y en los art&iacute;culos siguientes de este T&iacute;tulo, en cuyo caso deber&aacute; presentar un Estudio de Impacto Ambiental&rdquo;.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">A continuaci&oacute;n, se analiza el proyecto de acuerdo a los art&iacute;culos 5&ordm; al 11&ordm; del Reglamento (a excepci&oacute;n del art&iacute;culo 7&ordm;) que son los que permiten definir si el proyecto debe presentar una Declaraci&oacute;n de Impacto Ambiental o un Estudio de Impacto Ambiental.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 5: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA RIESGO PARA LA SALUD DE LA POBLACI&Oacute;N, DEBIDO A LA CANTIDAD Y CALIDAD DE LOS EFLUENTES, EMISIONES O RESIDUOS QUE GENERA O PRODUCE.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>a) Lo establecido en las normas primarias de calidad ambiental y de emisi&oacute;n vigentes. A falta de tales normas, se utilizar&aacute;n como referencia las vigentes en los Estados que se se&ntilde;alan en el art&iacute;culo 7 del presente Reglamento.</strong></div>
+<div style="text-align: justify;"><strong>b) La composici&oacute;n, peligrosidad, cantidad y concentraci&oacute;n de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</strong></div>
+<div style="text-align: justify;"><strong>c) La frecuencia, duraci&oacute;n y lugar de las descargas de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">De acuerdo a lo se&ntilde;alado en el Anexo N&deg;4 de la DIA y numeral 2.4 del Adenda N&deg;1 de la DIA, el proyecto cumple con lo establecido en las normas primarias de calidad ambiental y de emisi&oacute;n vigentes.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver numerales 1.7.1 y 1.7.3, del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>d) La composici&oacute;n, peligrosidad y cantidad de residuos s&oacute;lidos.</strong></div>
+<div style="text-align: justify;"><strong>e) La frecuencia, duraci&oacute;n y lugar del manejo de residuos s&oacute;lidos.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>Residuos S&oacute;lidos Domiciliarios:</strong> corresponder&aacute;n a restos org&aacute;nicos de comida, papeles, pl&aacute;sticos, maderas, envases, etc. Se generar&aacute;n 1,7 t/mes, 0171 t/mes y 0,48 t/mes de residuos domiciliarios en las etapas de construcci&oacute;n, operaci&oacute;n y cierre, respectivamente. Dichos residuos ser&aacute;n almacenados temporalmente en bolsas pl&aacute;sticas y en tambores cerrados, en el patio de residuos y ser&aacute;n retirados tres veces por semana y dispuesto en un lugar autorizado.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>Residuos Industriales No Peligrosos: </strong>corresponder&aacute;n a restos de hormig&oacute;n, gomas, maderas, escombros, cables, papeles y cartones, etc. En las Tablas 5.5 y 5.7 del Cap&iacute;tulo 5 de la DIA, se presenta la tipificaci&oacute;n y cantidad de residuos a generar. Los residuos ser&aacute;n clasificados de acuerdo a su naturaleza y dispuestos en forma temporal en un sitio especialmente habilitado para este tipo de residuo, en el sector de instalaci&oacute;n de faenas.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Por otra parte el material generado a partir del escarpe del terreno ser&aacute; derivado a un botadero cuya capacidad ser&aacute; de 4.460 m<sup>3</sup>. Se efectuar&aacute; el dise&ntilde;o del botadero, el cual contar&aacute; con las condiciones de estabilidad suficiente para resguardar la seguridad de su operaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>Residuos Peligrosos:</strong> corresponder&aacute;n a aquellos generados en las distintas labores o actividades de oficina, recarga de combustible, cambios de aceite y actividades de desmantelamiento. Para mayor detalle de la tipificaci&oacute;n de los residuos peligrosos a generar y sus cantidades ver Tablas I.1, I.2 y I.3, todas del Adenda N&deg;1 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver numeral 1.7.4 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>f) La diferencia entre los niveles estimados de ruido emitidos por el proyecto o actividad y el nivel de ruido de fondo representativo y caracter&iacute;stico del entorno donde exista poblaci&oacute;n humana permanente.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Las actividades del proyecto se desarrollar&aacute;n en un entorno en el cual no existe poblaci&oacute;n humana permanente, por lo cual la emisi&oacute;n de ruido que se genere no implica afecci&oacute;n sobre el componente humano. Cabe se&ntilde;alar que los receptores m&aacute;s cercanos se encuentran en la ciudad de Los Vilos distante a alrededor de 6 Km del proyecto.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle, ver numeral 1.7.2 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>g) Las formas de energ&iacute;a, radiaci&oacute;n o vibraciones generadas por el proyecto o actividad.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto &nbsp;no generar&aacute;, formas de energ&iacute;a, radiaci&oacute;n o vibraciones que puedan generar riesgo para la salud de la poblaci&oacute;n. Si bien el proyecto considera el funcionamiento de una l&iacute;nea de transmisi&oacute;n, las emisiones generadas ser&aacute;n del orden de &lt;1,5 kV/m, valor menor a los recomendados por la Organizaci&oacute;n Mundial de Salud (10kV/m). Adem&aacute;s los receptores m&aacute;s cercanos se encuentran a en la ciudad de Los Vilos distante a 6 Km aproximadamente.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>h) Los efectos de la combinaci&oacute;n y/o interacci&oacute;n conocida de los contaminantes emitidos o generados por el proyecto o actividad.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">No se prev&eacute; efectos ambientales producto de la combinaci&oacute;n y/o interacci&oacute;n de cualquiera de los efluentes o emisiones generados en el desarrollo del proyecto.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 6: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA EFECTOS ADVERSOS SIGNIFICATIVOS SOBRE LA CANTIDAD Y CALIDAD DE LOS RECURSOS NATURALES RENOVABLES, INCLUIDOS EL SUELO, AGUA Y AIRE.</strong></div>
+<div><strong><br type="_moz" />
+</strong></div>
+<div style="text-align: justify;"><strong>a) Lo establecido en las normas secundarias de calidad ambiental y de emisi&oacute;n vigentes. A falta de tales normas, se utilizar&aacute;n como referencia las vigentes en los Estados que se se&ntilde;alan en el art&iacute;culo 7 del Reglamento del SEIA.</strong></div>
+<div style="text-align: justify;"><strong>b) La composici&oacute;n, peligrosidad, cantidad y concentraci&oacute;n de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</strong></div>
+<div style="text-align: justify;"><strong>c) La frecuencia, duraci&oacute;n y lugar de las descargas de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Ver numeral 3.2 letras a), b) y c) del art&iacute;culo 5 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>d) La composici&oacute;n, peligrosidad y cantidad de residuos s&oacute;lidos.</strong></div>
+<div style="text-align: justify;"><strong>e) La frecuencia, duraci&oacute;n y lugar del manejo de residuos s&oacute;lidos.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Ver numeral 3.2 letras d) y e) del art&iacute;culo 5 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>f) La diferencia entre los niveles estimados de inmisi&oacute;n de ruido con proyecto o actividad y el nivel de ruido de fondo representativo y caracter&iacute;stico del entorno donde se concentre fauna nativa asociada a h&aacute;bitat de relevancia para su nidificaci&oacute;n.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto se emplaza en una zona en donde no existen h&aacute;bitats de relevancia para la nidificaci&oacute;n, reproducci&oacute;n o alimentaci&oacute;n de fauna nativa.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle, ver literal f) del art&iacute;culo 6, del Cap&iacute;tulo 6; Anexo N&deg;6, ambos de la DIA; Anexos H e I, ambos del Adenda N&deg;1 de la DIA; y, numeral 3.1.6 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>g) Las formas de energ&iacute;a, radiaci&oacute;n o vibraciones generadas por el proyecto o actividad.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no generar&aacute;, ninguna forma de energ&iacute;a o radiaci&oacute;n que afecte los recursos naturales renovables, incluidos el aire, el agua o el suelo. Para mayor detalle, ver literal g), del art&iacute;culo 5, del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>h) Los efectos de la combinaci&oacute;n y/o interacci&oacute;n conocida de los contaminantes emitidos y/o generados por el proyecto o actividad.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">No se generar&aacute;n residuos o efluentes cuya combinaci&oacute;n o interacci&oacute;n con otras sustancias o entre ellos puedan afectar la calidad o cantidad de los recursos naturales renovables dentro del &aacute;rea del proyecto.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>i) La relaci&oacute;n entre las emisiones de los contaminantes generados por el proyecto o actividad y la calidad ambiental de los recursos naturales renovables.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no generar&aacute; emisiones ni concentraciones atmosf&eacute;ricas significativas ni generar&aacute; residuos s&oacute;lidos que pudieran alterar la calidad ambiental de los recursos naturales presentes en el &aacute;rea.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>j) La capacidad de diluci&oacute;n, dispersi&oacute;n, autodepuraci&oacute;n, asimilaci&oacute;n y regeneraci&oacute;n de los recursos naturales renovables presentes en el &aacute;rea de influencia del proyecto o actividad.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no generar&aacute; emisiones de contaminantes que por su naturaleza y concentraci&oacute;n afecten la capacidad de diluci&oacute;n, dispersi&oacute;n, autodepuraci&oacute;n, asimilaci&oacute;n y regeneraci&oacute;n de los recursos suelo, agua y aire que podr&iacute;an verse afectados por su ejecuci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>k) La cantidad y superficie de vegetaci&oacute;n nativa intervenida y/o explotada, as&iacute; como su forma de intervenci&oacute;n y/o explotaci&oacute;n.</strong></div>
+<div style="text-align: justify;"><strong>l) La cantidad de fauna silvestre intervenida y/o explotada, as&iacute; como su forma de intervenci&oacute;n y/o explotaci&oacute;n.</strong></div>
+<div style="text-align: justify;"><strong>m) El estado de conservaci&oacute;n en que se encuentren especies de flora o de fauna a extraer, explotar, alterar o manejar, de acuerdo a lo indicado en los listados nacionales de especies en peligro de extinci&oacute;n, vulnerables, raras o insuficientemente conocidas.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Para la componente fauna en el &aacute;rea de intervenci&oacute;n del proyecto el titular detect&oacute; un total de 15 especies. Del total de especies encontradas 4 son end&eacute;micas, 5 son nativas y 6 son al&oacute;ctonas. Se detectaron cuatro especies en alguna categor&iacute;a de conservaci&oacute;n, tres de las cuales corresponden a reptiles: Liolaemusatacamensis, clasificada como Rara; Liolaemusplatei, clasificada como Rara; Callopistesmaculatus, clasificada como Vulnerable; y, Lycalopexculpaeus, clasificada como Preocupaci&oacute;n Menor. Por otra parte se evidenci&oacute; en un punto del trazado el&eacute;ctrico una madriguera de cururos.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto considera la liberaci&oacute;n y/o captura de reptiles en las zonas de emplazamiento de los paneles fotovoltaicos. Respecto a las madrigueras de cururos identificadas en un punto del trazado el&eacute;ctrico, se procurar&aacute; la no afectaci&oacute;n de &eacute;stos con las postaciones de la l&iacute;nea el&eacute;ctrica. Junto con lo anterior, se hace presente que se capacitar&aacute; al personal respecto a estas materias, para dar total cumplimiento a la normativa.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver numerales 4.1.1.1 y 4.1.1.2; Anexos H e I, todos del Adenda N&deg;1 de la DIA; y, numeral 2.1 del Adenda N&deg;2 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para la componente flora el proyecto no contempla la intervenci&oacute;n de bosque nativo ni de formaciones xerof&iacute;ticas, por lo cual no requerir&aacute; la presentaci&oacute;n de un plan de manejo ni de un plan de trabajo de conformidad a las disposiciones de esta ley y su reglamento. Para mayor detalle ver numeral 3.1.6 del presente Informe Consolidado de Evaluaci&oacute;n.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>n) El volumen, caudal y/o superficie, seg&uacute;n corresponda, de recursos h&iacute;dricos a intervenir y/o explotar.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no intervendr&aacute; ni explotar&aacute; recursos h&iacute;dricos. Para mayor detalle, ver literal n) del art&iacute;culo 6, del Cap&iacute;tulo 6 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>&ntilde;) Las alteraciones que pueda generar sobre otros elementos naturales y/o artificiales del medio ambiente la introducci&oacute;n al territorio nacional de alguna especie de flora o de fauna; as&iacute; como la introducci&oacute;n al territorio nacional, o uso, de organismos modificados gen&eacute;ticamente o mediante otras t&eacute;cnicas similares.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no considera introducir ninguna especie de flora, fauna u organismos modificados gen&eacute;ticamente al territorio nacional.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>o) La superficie de suelo susceptible de perderse o degradarse por erosi&oacute;n, compactaci&oacute;n o contaminaci&oacute;n.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">No existe suelo susceptible de perderse o degradarse por erosi&oacute;n, compactaci&oacute;n o contaminaci&oacute;n, derivado de la ejecuci&oacute;n del proyecto. Para mayor detalle, ver Anexo N&deg;6 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>p) La diversidad biol&oacute;gica presente en el &aacute;rea de influencia del proyecto o actividad y su capacidad de regeneraci&oacute;n.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no afectar&aacute; la diversidad biol&oacute;gica presente en el &aacute;rea de influencia, como tampoco su capacidad de regeneraci&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div><strong>q) La superficie o volumen de un glaciar susceptible de modificarse.</strong></div>
+<div>&nbsp;</div>
+<div>En el &aacute;rea del proyecto no se presentan glaciares susceptibles de modificarse.</div>
+<div>&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 8: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA REASENTAMIENTO DE COMUNIDADES HUMANAS O ALTERACI&Oacute;N SIGNIFICATIVA DE LOS SISTEMAS DE VIDA Y COSTUMBRES DE GRUPOS HUMANOS.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto de acuerdo a sus caracter&iacute;sticas y lugar de emplazamiento, no generar&aacute; reasentamiento de comunidades humanas o alteraci&oacute;n significativa de los sistemas de vida y costumbres de grupos humanos.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 9: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD SE LOCALIZA EN O PR&Oacute;XIMO A POBLACIONES, RECURSOS Y &Aacute;REAS PROTEGIDAS, SITIOS PRIORITARIOS PARA LA CONSERVACI&Oacute;N, HUMEDALES PROTEGIDOS Y GLACIARES, SUSCEPTIBLES DE SER AFECTADOS, AS&Iacute; COMO EL VALOR AMBIENTAL DEL TERRITORIO EN QUE SE PRETENDE EMPLAZAR.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto de acuerdo a su lugar de emplazamiento, no se localiza en o pr&oacute;ximo a poblaciones, recursos y &aacute;reas protegidas, sitios prioritarios para la conservaci&oacute;n, humedales protegidos y glaciares, susceptibles de ser afectados. Para mayor detalle, ver art&iacute;culo 9, del Cap&iacute;tulo 6 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 10: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA ALTERACI&Oacute;N SIGNIFICATIVA, EN T&Eacute;RMINOS DE MAGNITUD O DURACI&Oacute;N, DEL VALOR PAISAJ&Iacute;STICO O TUR&Iacute;STICO DE UNA ZONA.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">En el sector donde se emplazar&aacute; el proyecto no existe una Zona de Inter&eacute;s Tur&iacute;stico Nacional. Por lo tanto, el proyecto no generar&aacute; alteraci&oacute;n significativa del valor paisaj&iacute;stico o tur&iacute;stico en el &aacute;rea donde se desarrolla. Para mayor detalle, ver Anexo J del Adenda N&deg;1 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 11: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA ALTERACI&Oacute;N DE MONUMENTOS, SITIOS CON VALOR ANTROPOL&Oacute;GICO, ARQUEOL&Oacute;GICO, HIST&Oacute;RICO Y, EN GENERAL, LOS PERTENECIENTES AL PATRIMONIO CULTURAL.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La prospecci&oacute;n arqueol&oacute;gica realizada en el &aacute;rea de emplazamiento del proyecto, identific&oacute; la presencia de 2 hallazgos arqueol&oacute;gicos, espec&iacute;ficamente en lo que corresponde al trazado de la l&iacute;nea el&eacute;ctrica, los cuales no ser&aacute;n afectados por las actividades del proyecto, ya que se tomar&aacute;n las medidas necesarias para su protecci&oacute;n y exclusi&oacute;n.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Estos hallazgos son del per&iacute;odo hist&oacute;rico-subactual, y el otro entra en la categor&iacute;a de indeterminado por no presentar material en superficie que permita precisar su cronolog&iacute;a.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Para mayor detalle ver Anexo N&deg;6 de la DIA y numeral 3.1.9 del presente Informe Consolidado de Evaluaci&oacute;n.</div>   </p>
+<p>
+<div style="text-align: justify;"><strong>CAP&Iacute;TULO IV. INDICACI&Oacute;N DE LOS PERMISOS AMBIENTALES SECTORIALES ASOCIADOS AL PROYECTO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto requiere contar con los siguientes Permisos Ambientales Sectoriales de acuerdo a lo indicado en el T&iacute;tulo VII del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental:</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 91: PERMISO PARA LA CONSTRUCCI&Oacute;N, MODIFICACI&Oacute;N Y AMPLIACI&Oacute;N DE CUALQUIER OBRA P&Uacute;BLICA O PARTICULAR DESTINADA A LA EVACUACI&Oacute;N, TRATAMIENTO O DISPOSICI&Oacute;N FINAL DE DESAG&Uuml;ES Y AGUAS SERVIDAS DE CUALQUIER NATURALEZA, A QUE SE REFIERE EL ART&Iacute;CULO 71 LETRA B) DEL D.F.L. N&ordm; 725/67, C&Oacute;DIGO SANITARIO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto contempla plantas de tratamiento para todas las etapas del proyecto. Para mayor detalle, ver numeral 8.1 del Cap&iacute;tulo 8 de la DIA; numeral 3.1 del Adenda N&deg;1 de la DIA; y numeral 1.1 del Adenda N&deg;2 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La Secretar&iacute;a Regional Ministerial de Salud de la Regi&oacute;n de Coquimbo, mediante Ordinario N&deg;059 de fecha 13 de junio de 2014, se pronunci&oacute; conforme respecto de los requisitos para el otorgamiento del Permiso Ambiental Sectorial del art&iacute;culo 91 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 93: PERMISOS PARA LA CONSTRUCCI&Oacute;N, MODIFICACI&Oacute;N Y AMPLIACI&Oacute;N DE CUALQUIER PLANTA DE TRATAMIENTO DE BASURAS Y DESPERDICIOS DE CUALQUIER CLASE; O PARA LA INSTALACI&Oacute;N DE TODO LUGAR DESTINADO A LA ACUMULACI&Oacute;N, SELECCI&Oacute;N, INDUSTRIALIZACI&Oacute;N, COMERCIO O DISPOSICI&Oacute;N FINAL DE BASURAS Y DESPERDICIOS DE CUALQUIER CLASE, A QUE SE REFIEREN LOS ART&Iacute;CULOS 79 Y 80 DEL DECRETO CON FUERZA DE LEY N&ordm; 725/67, C&Oacute;DIGO SANITARIO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto contempla el almacenamiento temporal de residuos s&oacute;lidos para la etapa de construcci&oacute;n, operaci&oacute;n y cierre del proyecto. Los antecedentes respectivos se presentan en el numeral 8.2 del Cap&iacute;tulo 8 de la DIA; numeral 3.2 y Anexo E, ambos del Adenda N&deg;1 de la DIA; y numeral 1.2 y Anexo 1, ambos del Adenda N&deg;2 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La Secretar&iacute;a Regional Ministerial de Salud de la Regi&oacute;n de Coquimbo, mediante Ordinario N&deg;059 de fecha 13 de junio de 2014, se pronunci&oacute; conforme respecto de los requisitos para el otorgamiento del Permiso Ambiental Sectorial del art&iacute;culo 93 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 94: CALIFICACION DE LOS ESTABLECIMIENTOS INDUSTRIALES O DE BODEGAJE A QUE SE REFIERE EL ART&Iacute;CULO 4.14.2. DEL D.S. N&ordm; 47/92, DEL MINISTERIO DE VIVIENDA Y URBANISMO, ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto requiere la calificaci&oacute;n como establecimiento industrial, por cuanto contemplar&aacute; un proceso de transformaci&oacute;n. Los antecedentes para la calificaci&oacute;n del establecimiento industrial se presentan en el numeral 3.3, Anexo A y Anexo F, todos del Adenda N&deg;1 de la DIA; y numeral 1.3 del Adenda N&deg;2 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La Secretar&iacute;a Regional Ministerial de Salud de la Regi&oacute;n de Coquimbo, mediante Ordinario N&deg;059 de fecha 13 de junio de 2014, se pronunci&oacute; conforme respecto de los requisitos para el otorgamiento del Permiso Ambiental Sectorial del art&iacute;culo 94 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental, calificando la actividad como <strong>molesta</strong>.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><strong>ART&Iacute;CULO 96: PERMISO PARA SUBDIVIDIR Y URBANIZAR TERRENOS RURALES PARA COMPLEMENTAR ALGUNA ACTIVIDAD INDUSTRIAL CON VIVIENDAS, DOTAR DE EQUIPAMIENTO A ALG&Uacute;N SECTOR RURAL, O HABILITAR UN BALNEARIO O CAMPAMENTO TUR&Iacute;STICO; O PARA LAS CONSTRUCCIONES INDUSTRIALES, DE EQUIPAMIENTO, TURISMO Y POBLACIONES, FUERA DE LOS L&Iacute;MITES URBANOS, A QUE SE REFIEREN LOS INCISOS 3&ordm; Y 4&ordm; DEL ART&Iacute;CULO 55 DEL DFL N&ordm; 458/75 DEL MINISTERIO DE VIVIENDA Y URBANISMO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Este permiso le es aplicable al proyecto debido a que se implementar&aacute;n edificaciones o construcciones que requieren del permiso de edificaci&oacute;n aludido en el art&iacute;culo 116 de la Ley General de Urbanismo y Construcciones. Para mayor detalle ver numeral 8.3 del Cap&iacute;tulo 8 de la DIA.</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La Secretar&iacute;a Regional Ministerial de Agricultura de la Regi&oacute;n de Coquimbo, mediante Ordinario N&deg;029 de fecha 20 de enero de 2014, se pronunci&oacute; conforme respecto de los requisitos para el otorgamiento del Permiso Ambiental Sectorial del art&iacute;culo 96 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.</div></p>
+<p>
+<div><strong>CAP&Iacute;TULO V. COMPROMISOS AMBIENTALES VOLUNTARIOS.</strong></div>
+<div>&nbsp;</div>
+<div style="text-align: justify;">Previo al inicio de la etapa de construcci&oacute;n del proyecto, el titular informar&aacute; a la Superintendencia de Medio Ambiente y Direcci&oacute;n General de Aguas Regi&oacute;n de Coquimbo, del o los proveedores autorizados (empresas) que abastecer&aacute;n del recurso agua, indicando la procedencia (ubicaci&oacute;n) y los derechos legales sobre el recurso h&iacute;drico.&nbsp;</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">Finalmente el titular implementar&aacute; un plan de educaci&oacute;n ambiental para todo el personal involucrado en la construcci&oacute;n y operaci&oacute;n del proyecto, respecto de las especies de flora y fauna silvestres presentes en el &aacute;rea del proyecto. Para mayor detalle ver Cap&iacute;tulo 9 de la DIA.</div></p>
+   <p>
+      <div style="text-align: justify;"><strong>CAP&Iacute;TULO VI. OTRAS CONSIDERACIONES RELACIONADAS CON EL PROCESO DE EVALUACION DE IMPACTO AMBIENTAL DEL PROYECTO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">El proyecto no contempla otras consideraciones relacionadas al proceso de evaluaci&oacute;n de impacto ambiental.</div>
+<div style="text-align: justify;">&nbsp;</div>   </p>
+<p>
+<div style="text-align: justify;"><strong>CAP&Iacute;TULO VII. RELACION ENTRE EL PROYECTO Y POLITICAS, PLANES Y PROGRAMAS DE DESARROLLO REGIONAL.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La relaci&oacute;n entre el proyecto y pol&iacute;ticas, planes y programas de desarrollo regional se describe en el numeral 4 de la DIA.</div>
+<ul>
+    <li>El Gobierno Regional, Regi&oacute;n de Coquimbo, mediante Oficio N&ordm;1.459 de fecha 10 de abril de 2014, indica que el proyecto tiene coherencia con los lineamientos estrat&eacute;gicos establecidos.</li>
+</ul></p>
+
+<p>
+<div style="text-align: justify;"><strong>CAP&Iacute;TULO VIII. RELACION ENTRE EL PROYECTO Y PLANES DE DESARROLLO COMUNAL.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La relaci&oacute;n entre el proyecto y planes de desarrollo comunal se describe en el Cap&iacute;tulo 4 de la DIA.</div>
+<ul>
+    <li>La Ilustre Municipalidad de Los Vilos, mediante Oficio N&deg;31 de fecha 10 de enero de 2014, indica que el plan de desarrollo comunal no relaciona directamente ninguna de sus &aacute;reas con el desarrollo del presente proyecto.</li>
+</ul></p>
+
+<p>
+<div style="text-align: justify;"><strong>CAP&Iacute;TULO IX. COMPATIBILIDAD TERRITORIAL DEL PROYECTO.</strong></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">La compatibilidad territorial del proyecto se describe en el Cap&iacute;tulo 4 de la DIA.</div>
+<ul>
+    <li style="text-align: justify;">El Gobierno Regional, Regi&oacute;n de Coquimbo, mediante Oficio N&ordm;1.459 de fecha 10 de abril de 2014, indica que el proyecto es compatible con el Plan Regional de Desarrollo Urbano.</li>
+    <li style="text-align: justify;">La Ilustre Municipalidad de Los Vilos, mediante Oficio N&deg;31 de fecha 10 de enero de 2014, indica que el proyecto es compatible territorialmente.&nbsp;</li>
+</ul></p>
+<p class='texto'><b>CAPITULO X. RECOMENDACIÓN DE CALIFICACIÓN AMBIENTAL</b></p>        El Servicio de Evaluación Ambiental de la Región de Coquimbo,  recomienda Aprobar la Declaración de Impacto Ambiental, basándose en que:
+       <br /><ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;">El proyecto cumple con la Normativa Ambiental Aplicable.&nbsp;</span></li>
+    <li style="text-align: justify;">El titular del proyecto subsan&oacute; los errores, omisiones e inexactitudes durante el proceso de evaluaci&oacute;n.&nbsp;</li>
+    <li style="text-align: justify;">Ha identificado los permisos ambientales sectoriales aplicables al proyecto, y ha proporcionado satisfactoriamente los requisitos y contenidos t&eacute;cnicos de dichos permisos.</li>
+    <li style="text-align: justify;">No generar&iacute;a ninguno de los efectos, caracter&iacute;sticas y circunstancias establecidas en el art&iacute;culo 11 de la Ley N&ordm;19.300, por lo tanto, no requiere la presentaci&oacute;n de un Estudio de Impacto Ambiental.</li>
+</ul>
+<div>&nbsp;</div>
+</p>]]></Documento></Content><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" ID="FIRMA_SEA"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>IyPa+M+C5xkqsjospQDzFWAilJA=</DigestValue></Reference></SignedInfo><SignatureValue>Bm7N4+ztcBeydb397qXaGgZcBROAvs+T8ExhQ5wz9VCQjAeGESg16gE4K+T27GAr1TfHyUiTyRg5
+yCaenxBbmfZc80+B4h52D+kySjJJXv2O24zGp24onc0jwieTIBFRBEQ291ZxtDvWIY6JPV4NGr5K
+hHBOPxb0605t7z0RZN+MQzVuvn72iox5JaLDZ60rdeWzq6VyzGe38GzGtwm6LCfu+wi/bf9GgOMO
+lY17RzxnfBcDHkIMFdwO6rfpokT/Nt09cVsnr5vBZ6kkmQhqp5Hx48N/+CKH6LuOcGc/0vf1A2be
+CdzceCcyBdEoS5Oea+LB7iFW7V9ogCRrW7FOkQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIGWTCCBUGgAwIBAgIQAVt65cJBwacOfcWcniz5SDANBgkqhkiG9w0BAQUFADCBqDELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZTeW1hbnRlYyBUcnVzdCBOZXR3
+b3JrMUEwPwYDVQQDEzhFLVNpZ24gU0MgQ2xhc3MgMiBDb25zdW1lciBJbmRpdmlkdWFsIFN1YnNj
+cmliZXIgQ0EgLSBHMjEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAeFw0xNDAzMjAw
+MDAwMDBaFw0xNTAzMjAyMzU5NTlaMIIBIjEUMBIGA1UEChMLRS1TaWduIFMuQS4xLTArBgNVBAsT
+JFRlcm1pbm9zIGRlIHVzbyBlbiB3d3cuZS1zaWduLmNsL3JwYTElMCMGA1UECxMcQXV0aGVudGlj
+YXRlZCBieSBFLVNpZ24gUy5BLjEnMCUGA1UECxMeTWVtYmVyLCBTeW1hbnRlYyBUcnVzdCBOZXR3
+b3JrMRswGQYDVQQLExJEaWdpdGFsIElEIENsYXNzIDIxGDAWBgNVBAsUD1JVVCAtIDkyNTA1NDIt
+MTEqMCgGA1UEAwwhSm9yZ2UgR2lsYmVydG8gVHJvbmNvc28gQ29udHJlcmFzMSgwJgYJKoZIhvcN
+AQkBFhlqb3JnZS50cm9uY29zb0BzZWEuZ29iLmNsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEAiPL0TMExrFYoeayQ13hSxLmxQVXoJpCxoSJRxu3AXk6F1PoWwYcUWZ4af+z2nPwiT9ft
+Sle7HHje0GCCnCHMZ1qscW9k2fZVAxPd8GQhT929I+GSPmXbOwxHboviqBkxspsgYhIcxC60t1J+
+Zdp3LbHlM8i1qOgvkehpEwkFAewRLNjF+SgjqmKq/qANlf7jYmPNs9WdFXIYiC2Vm2sWyD9Bkue4
+LHw/rwN44L1StEDepEQKe1HVIXTdfgz2FYd+K6qWC8yrk+LlhuxFCONUF5U7PzBHUqvaPdEVHkG/
+2JW4oZMrglAx1KTdu1NR5TyrkrhyhO2uvAOrUgxHNHSGrwIDAQABo4ICADCCAfwwIgYDVR0RBBsw
+GaAXBggrBgEEAcEBAaALFgk5MjUwNTQyLTEwCQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwTwYDVR0f
+BEgwRjBEoEKgQIY+aHR0cDovL29uc2l0ZWNybC52ZXJpc2lnbi5jb20vRVNpZ25TQUNTQ0NsYXNz
+MkcyL0xhdGVzdENSTC5jcmwwHwYDVR0jBBgwFoAU2893YlgLODYlLRrSasRUAbJuTA4wHQYDVR0O
+BBYEFMZMDPKZj17JIWLSGePRLnz9yrxMMDsGCCsGAQUFBwEBBC8wLTArBggrBgEFBQcwAYYfaHR0
+cDovL29uc2l0ZS1vY3NwLnZlcmlzaWduLmNvbTCBmAYDVR0gBIGQMIGNMIGKBgtghkgBhvhFAQcX
+AjB7MDEGCCsGAQUFBwIBFiVodHRwczovL3d3dy5lLXNpZ24uY2wvcmVwb3NpdG9yaW8uaHRtMEYG
+CCsGAQUFBwICMDoaOENlcnRpZmljYWRvIHBhcmEgdXNvIFRyaWJ1dGFyaW8sIENvbWVyY2lvLCBQ
+YWdvcyB5IE90cm9zMBEGCWCGSAGG+EIBAQQEAwIHgDAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYB
+BQUHAwQwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5OTU1MTc0MC1LMA0GCSqGSIb3DQEBBQUA
+A4IBAQA8UW0JjcyWpOFcH1IISozMUYKCZcSt93eDRVhQeoUKUGNqESOLXtrKtVDi2EMGblYrbzLm
+48wjCckLsB8okIXVBXq8MFW5oKEHrxXqljSjMQ+2Qxi6aMcHXFmErVx6j/q3ODvxDQlFUeLGz6lw
+c7IqMFEZMs+yqXxxb9eQpiLyxV2ULGGVpgF9V0GBnKiefDdoZAybtRM3hQEmaGZQKL+NcF8YLW5T
+F24WY2xlAqohdvmBvNewwXHXyWKZwZLKgPe2fAWdoZ6m2TEZUowt4ga2kmipaXZ6CQTve9RFdtaV
+m5txOhY+nQIKPsI1rrOj5vdR9i2w5eAGaolaSsJnl3Rg</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>iPL0TMExrFYoeayQ13hSxLmxQVXoJpCxoSJRxu3AXk6F1PoWwYcUWZ4af+z2nPwiT9ftSle7HHje
+0GCCnCHMZ1qscW9k2fZVAxPd8GQhT929I+GSPmXbOwxHboviqBkxspsgYhIcxC60t1J+Zdp3LbHl
+M8i1qOgvkehpEwkFAewRLNjF+SgjqmKq/qANlf7jYmPNs9WdFXIYiC2Vm2sWyD9Bkue4LHw/rwN4
+4L1StEDepEQKe1HVIXTdfgz2FYd+K6qWC8yrk+LlhuxFCONUF5U7PzBHUqvaPdEVHkG/2JW4oZMr
+glAx1KTdu1NR5TyrkrhyhO2uvAOrUgxHNHSGrw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>IyPa+M+C5xkqsjospQDzFWAilJA=</DigestValue></Reference><Reference URI="#FIRMA_SEA"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>oW1Afn6it2/xa+yTuL7GJDZlx+A=</DigestValue></Reference></SignedInfo><SignatureValue>ENe/XumIdHYM2M9v4SdF0rUFiUuJaoaap/Limle1XPLKeITNj618IT73WGqlBcIGU87q32DCkJZ+
+Q2d2HKQDt2Qciyhfko/Dv4dHIyy119cabUJ992BexSppkQdwvsBLuDgo+Fga7TisFWWNkvVpqUkB
+mQI0XGdp9YTr2iQeH5MTR616wRaF0Fp30Y2FxvV/5Aau27AxwzwZjBKQMs7U2ZdR/bM6E+GR6/Lv
+gPUeCFitXLeNO74C1dQpLWiPJgSoFCz9FraoC8zXoWE4bMkRl2cz1cDsifdwj9Ia9LjlkRTRFoAd
+1ttWW+IyYRF6DFPHw9G89EOq8VRHp2DHVAlurg==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHHTCCBgWgAwIBAgIQYdhV9WMXxjRS0Uy0uCcJjzANBgkqhkiG9w0BAQUFADCB6jELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZWZXJpU2lnbiBUcnVzdCBOZXR3
+b3JrMTgwNgYDVQQLEy9UZXJtcyBvZiB1c2UgYXQgaHR0cHM6Ly93d3cuZS1zaWduLmNsL3JwYSAo
+YykwNTFJMEcGA1UEAxNARS1TaWduIENsYXNzIDIgRmlybWEgRWxlY3Ryb25pY2EgQXZhbnphZGEg
+Q29uc3VtZXIgSW5kaXZpZHVhbCBDQTEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAe
+Fw0xMzA3MDUwMDAwMDBaFw0xNDA3MDUyMzU5NTlaMIIBQTELMAkGA1UEBhMCQ0wxCjAIBgNVBAgU
+ATQxEjAQBgNVBAcUCUxBIFNFUkVOQTEwMC4GA1UECxMnVGVybXMgb2YgdXNlIGF0IHd3dy5lLXNp
+Z24uY2wvcnBhIEMoMDUpMSUwIwYDVQQLExxBdXRoZW50aWNhdGVkIGJ5IEUtU2lnbiBTLkEuMScw
+JQYDVQQLEx5NZW1iZXIsIFZlcmlTaWduIFRydXN0IE5ldHdvcmsxIzAhBgNVBAsTGkZpcm1hIEVs
+ZWN0cm9uaWNhIEF2YW56YWRhMRkwFwYDVQQLFBBSVVQgLSAxMjgwNjY4MS0wMSowKAYDVQQDEyFL
+YXJpbmEgSmVhbmV0dGUgRnVlbnRlcyBTYW50YW5kZXIxJDAiBgkqhkiG9w0BCQEWFWtmdWVudGVz
+LjRAc2VhLmdvYi5jbDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAIHMBdQp38hlL5CB
+KtOl/R7XVbKz90CR/sRYOW1GfjbM5r6jZyaMj7veZGqz1+70/xV4CsBSIse0Z0/rwF6qvSXI35UW
+6h2ulqeUQc5VYRILyE8ddVwDtqil+IFNKpkleZ+Mk0cqjVL4Afh41YPmzlGQ5Yr0MiOW3tUjE/1T
+GlFWWf4jka70TKbMAfz01JEhysYGc2mNI6/LexVFpP9Xs7UI0TIMm9lyJP+mncjjmTNk1xRCCTNG
+TKgRjg66P50mkQhBJuLKdfQAGi78ThoOzXSyO6P4WMVKzhrt70XZObdgMHnnDFGaiqhQxU+tSKKY
+vY1CqDqIaBsPEFTr2Dt2M6sCAwEAAaOCAmMwggJfMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYK
+MTI4MDY2ODEtMDAJBgNVHRMEAjAAMAsGA1UdDwQEAwIFoDBfBgNVHR8EWDBWMFSgUqBQhk5odHRw
+Oi8vb25zaXRlY3JsLnZlcmlzaWduLmNvbS9FU2lnblNBRkVBRmlybWFFbGVjdHJvbmljYUF2YW56
+YWRhL0xhdGVzdENSTC5jcmwwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5OTU1MTc0MC1LMDsG
+CCsGAQUFBwEBBC8wLTArBggrBgEFBQcwAYYfaHR0cDovL29uc2l0ZS1vY3NwLnZlcmlzaWduLmNv
+bTCCARYGA1UdIASCAQ0wggEJMIIBBQYLYIZIAYb4RQEHFwIwgfUwMQYIKwYBBQUHAgEWJWh0dHBz
+Oi8vd3d3LmUtc2lnbi5jbC9yZXBvc2l0b3Jpby5odG0wgb8GCCsGAQUFBwICMIGyGoGvQ2VydGlm
+aWNhZG8gcGFyYSBmaXJtYSBlbGVjdHJvbmljYSBhdmFuemFkYS4gUFNDIGFjcmVkaXRhZG8gcG9y
+IFJlc29sdWNpb24gRXhlbnRhIGRlIGxhIFN1YnNlY3JldGFyaWEgZGUgRWNvbm9taWEgZGlzcG9u
+aWJsZSBlbiBodHRwczovL3d3dy5lLXNpZ24uY2wvcmVwb3NpdG9yaW8vYWNyZWRpdGFjaW9uLzAR
+BglghkgBhvhCAQEEBAMCB4AwEQYKYIZIAYb4RQEGCQQDAQH/MB0GA1UdJQQWMBQGCCsGAQUFBwMC
+BggrBgEFBQcDBDANBgkqhkiG9w0BAQUFAAOCAQEAiHpgNScEbm7Xaifv3nruI/oDDxZ6UjPQexze
+/9C8YFCkyZfClriVJs8IXYkjC4aDLk3EZPbIxT+EMXCP1UHXHARG3TwY9Athh95hJeOPgzL5W2WB
+461pGdqNpLi18f2T2kPo2US3GmInvWKS+Gu/8pWAw9J1hPKxcwoem1/IU/5dW3+g16jluSseMZJ6
+u9zLQZ0S68m5cI1kCLKtP8TvmxyH3SiHz2fm/04o3Ai9vwMjtmRZZBkliPLJ6G5ewAwfGvTikrhF
+Xm4JcgvU1nObzOroS/ccuN3W9y+eDvyRGG9TzjuCMwdkQIOy2uyW13ELIeyG6GEcWCl8xrN+yIRA
+iA==</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>gcwF1CnfyGUvkIEq06X9HtdVsrP3QJH+xFg5bUZ+NszmvqNnJoyPu95karPX7vT/FXgKwFIix7Rn
+T+vAXqq9JcjflRbqHa6Wp5RBzlVhEgvITx11XAO2qKX4gU0qmSV5n4yTRyqNUvgB+HjVg+bOUZDl
+ivQyI5be1SMT/VMaUVZZ/iORrvRMpswB/PTUkSHKxgZzaY0jr8t7FUWk/1eztQjRMgyb2XIk/6ad
+yOOZM2TXFEIJM0ZMqBGODro/nSaRCEEm4sp19AAaLvxOGg7NdLI7o/hYxUrOGu3vRdk5t2AweecM
+UZqKqFDFT61Iopi9jUKoOohoGw8QVOvYO3Yzqw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature></Document>

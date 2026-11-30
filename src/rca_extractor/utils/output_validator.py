@@ -112,15 +112,17 @@ def parse_and_validate(raw_text: str, keys: list[str]) -> dict:
 
 # ── Claves por tecnología (prompts específicos) ──────────────────────────────
 
-# Claves comunes (25) — presentes en ambos prompts
+# Claves comunes (28) — presentes en ambos prompts v3
 COMMON_KEYS = {
     "region_provincia_y_comuna", "coordenadas_utm_geograficas_poligono",
     "tipo_de_generacion", "potencia_nominal_bruta_mw", "vida_util_anos",
-    "factor_de_planta", "superficie_total_intervenida_ha",
+    "generacion_anual_estimada_gwh_ano_1", "factor_de_planta",
+    "superficie_total_intervenida_ha",
     "intensidad_de_uso_de_suelo_ha_mw_1", "perdida_de_cobertura_vegetal_ha",
     "uso_de_suelo_previo", "proximidad_y_superposicion_con_areas_protegidas",
     "emisiones_mp10_t_ano_1", "emisiones_mp2_5_t_ano_1",
     "emisiones_gases_nox_co_so2_kg_dia_1", "ruido_operacion_db_a",
+    "consumo_agua_construccion_m3_ano_1", "consumo_agua_operacion_m3_ano_1",
     "consumo_de_agua_dulce_m3_mwh_1", "efluentes_liquidos_l_dia_1",
     "perdida_suelo_m3", "cambio_propiedades_suelo", "perdida_flora_individuos_o_ha",
     "perturbacion_fauna_terrestre", "impacto_visual_paisaje",

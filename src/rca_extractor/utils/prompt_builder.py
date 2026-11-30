@@ -21,12 +21,12 @@ PROMPTS_DIR = Path(__file__).parent.parent.parent.parent / "prompts"
 
 # Mapeo tecnología → archivo de prompt
 _PROMPT_FILES: dict[str, str] = {
-    "Eólica":                "extraction_prompt_eolica.md",
-    "Fotovoltaica":          "extraction_prompt_fv.md",
-    "CSP":                   "extraction_prompt_fv.md",       # CSP usa prompt FV como base
-    "Eólica + Fotovoltaica": "extraction_prompt_eolica.md",   # Híbrido: prompt eólico
-    "Fotovoltaica + CSP":    "extraction_prompt_fv.md",       # Híbrido: prompt FV
-    "Desconocido":           "extraction_prompt.md",           # Fallback genérico
+    "Eólica":                "extraction_prompt_eolica_v3.md",
+    "Fotovoltaica":          "extraction_prompt_fv_v3.md",
+    "CSP":                   "extraction_prompt_fv_v3.md",       # CSP usa prompt FV como base
+    "Eólica + Fotovoltaica": "extraction_prompt_eolica_v3.md",   # Híbrido: prompt eólico
+    "Fotovoltaica + CSP":    "extraction_prompt_fv_v3.md",       # Híbrido: prompt FV
+    "Desconocido":           "extraction_prompt.md",              # Fallback genérico
 }
 
 

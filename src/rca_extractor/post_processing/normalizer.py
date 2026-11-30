@@ -17,12 +17,16 @@ NUMERIC_COLS: dict[str, str] = {
     "superficie_total_intervenida_ha": "float64",
     "intensidad_de_uso_de_suelo_ha_mw_1": "float64",
     "vida_util_anos": "float64",
+    "generacion_anual_estimada_gwh_ano_1": "float64",
     "factor_de_planta": "float64",
     "perdida_de_cobertura_vegetal_ha": "float64",
     "emisiones_mp10_t_ano_1": "float64",
     "emisiones_mp2_5_t_ano_1": "float64",
+    "consumo_agua_construccion_m3_ano_1": "float64",
+    "consumo_agua_operacion_m3_ano_1": "float64",
     "consumo_de_agua_dulce_m3_mwh_1": "float64",
     "emisiones_gei_embebidas_kg_co2_eq_kwh_1": "float64",
+    "emisiones_gei_embebidas_g_co2_eq_kwh_1": "float64",
     "ruido_operacion_db_a": "float64",
     "efluentes_liquidos_l_dia_1": "float64",
     "perdida_suelo_m3": "float64",
@@ -160,5 +164,71 @@ def normalize(df: pd.DataFrame) -> pd.DataFrame:
         n_derived = mask.sum()
         if n_derived:
             log.info("Intensidad uso suelo derivada en %d registros.", n_derived)
+
+    # 4. Derivar factor_de_planta cuando falta pero hay generación anual y potencia
+    if all(
+        c in df.columns
+        for c in [
+            "factor_de_planta",
+            "generacion_anual_estimada_gwh_ano_1",
+            "potencia_nominal_bruta_mw",
+        ]
+    ):
+        cf_calc = (df["generacion_anual_estimada_gwh_ano_1"] * 1000.0) / (
+            df["potencia_nominal_bruta_mw"] * 8760.0
+        )
+        mask_cf = (
+            df["factor_de_planta"].isna()
+            & df["generacion_anual_estimada_gwh_ano_1"].notna()
+            & df["potencia_nominal_bruta_mw"].notna()
+            & (df["potencia_nominal_bruta_mw"] > 0)
+            & (cf_calc > 0)
+            & (cf_calc <= 1.0)
+        )
+        df.loc[mask_cf, "factor_de_planta"] = cf_calc.loc[mask_cf].round(4)  # type: ignore
+        if mask_cf.sum():
+            log.info("Factor de planta derivado en %d registros.", int(mask_cf.sum()))
+
+    # 5. Derivar consumo_de_agua_dulce_m3_mwh_1 desde consumo_agua_operacion_m3_ano_1
+    if all(
+        c in df.columns
+        for c in ["consumo_de_agua_dulce_m3_mwh_1", "consumo_agua_operacion_m3_ano_1"]
+    ):
+        missing_w = df["consumo_de_agua_dulce_m3_mwh_1"].isna()
+        zero_w = missing_w & (df["consumo_agua_operacion_m3_ano_1"] == 0)
+        df.loc[zero_w, "consumo_de_agua_dulce_m3_mwh_1"] = 0.0
+
+        has_op_water = missing_w & (df["consumo_agua_operacion_m3_ano_1"] > 0)
+        n_water_derived = int(zero_w.sum())
+
+        if "generacion_anual_estimada_gwh_ano_1" in df.columns:
+            mask_gen = (
+                has_op_water
+                & df["generacion_anual_estimada_gwh_ano_1"].notna()
+                & (df["generacion_anual_estimada_gwh_ano_1"] > 0)
+            )
+            df.loc[mask_gen, "consumo_de_agua_dulce_m3_mwh_1"] = (
+                df.loc[mask_gen, "consumo_agua_operacion_m3_ano_1"]
+                / (df.loc[mask_gen, "generacion_anual_estimada_gwh_ano_1"] * 1000.0)
+            ).round(6)  # type: ignore
+            n_water_derived += int(mask_gen.sum())
+
+        if all(c in df.columns for c in ["potencia_nominal_bruta_mw", "factor_de_planta"]):
+            mask_cf_w = (
+                df["consumo_de_agua_dulce_m3_mwh_1"].isna()
+                & (df["consumo_agua_operacion_m3_ano_1"] > 0)
+                & df["potencia_nominal_bruta_mw"].notna()
+                & (df["potencia_nominal_bruta_mw"] > 0)
+                & df["factor_de_planta"].notna()
+                & (df["factor_de_planta"] > 0)
+            )
+            df.loc[mask_cf_w, "consumo_de_agua_dulce_m3_mwh_1"] = (
+                df.loc[mask_cf_w, "consumo_agua_operacion_m3_ano_1"]
+                / (df.loc[mask_cf_w, "potencia_nominal_bruta_mw"] * 8760.0 * df.loc[mask_cf_w, "factor_de_planta"])
+            ).round(6)  # type: ignore
+            n_water_derived += int(mask_cf_w.sum())
+
+        if n_water_derived:
+            log.info("Consumo de agua dulce (m³/MWh) derivado en %d registros.", n_water_derived)
 
     return df

@@ -34,6 +34,7 @@ class TestRCAExtractor:
         assert result is not None
         assert result["tipo_de_generacion"] == "Desconocido"
         assert result["escaneado"] == "sí"
+        assert result["prompt_version"] == "v1_generic"
         
         assert mock_pdf_to_images.call_count == 2
         mock_client.generate_from_images.assert_called_once()
@@ -78,6 +79,7 @@ class TestRCAExtractor:
         assert result["tipo_de_generacion"] == "Eólica"
         assert result["escaneado"] == "no"
         assert result["tecnologia_detectada"] == "Eólica"
+        assert result["prompt_version"] == "v3_eólica"
         
         mock_client.upload_pdf.assert_called_once()
         mock_detect.assert_called_once_with(

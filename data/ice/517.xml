@@ -1,0 +1,1872 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?><?xml-stylesheet type="text/xml" href="http://seia.sea.gob.cl/externos/generaXsl.php?idDocumento=8266601"?><Document xmlns="http://www.e-seia.cl/seia/" Domain="Conama" Type="DIA"><Signers><Signer><PI Type="Rut">13213833-8</PI></Signer></Signers><Issuer><PI Type="Rut">77009110-1</PI></Issuer><Attributes><Attribute Type="NOMBREFIRMANTE">PATRICIO ALEJANDRO MEZA GUERRERO</Attribute><Attribute Type="RUTFIRMANTE">13213833-8</Attribute></Attributes><Date>201306181604</Date><Content><Documento ID="dia" tipo="xml"><![CDATA[
+<p>
+<center>
+<h2>Informe Consolidado de la Evaluación de Impacto Ambiental
+   de la Declaración de Impacto Ambiental del Proyecto 
+   "Proyecto Fotovoltaico Huatacondo"
+   </h2>
+</center>
+</p>
+
+<p>
+<p><b><span style="color: black">1.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Antecedentes del Titular</span></b></p>
+<ul type="disc">
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Titular: Desarrollos Fotovoltaicos de Chile S.A</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Rut: 76219296-9</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Domicilio: Avda.Alonso de C&oacute;rdova 5710, Oficina 202, Las Condes</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Representante Legal: Felipe Crignola Toledo</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Rut: 10.121.143-6</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Domicilio: Avda.Alonso de C&oacute;rdova 5710 Oficina 202 Las Condes</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Regi&oacute;n:Regi&oacute;n de Tarapac&aacute;</li>
+    <li style="line-height: normal; margin: 0cm 0cm 10pt; color: black">Comunas:Pozo Almonte</li>
+</ul>
+<div style="text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">2.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Tipolog&iacute;a de Proyecto: </span></b><span style="color: black">c-Centrales generadoras de energ&iacute;a mayores a 3 MW</span></div>
+<div style="text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 21.3pt">&nbsp;</div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">3.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Monto de Inversi&oacute;n:</span></b><span style="color: black">U$ </span><span style="color: black">196.000.000 </span></div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt">&nbsp;</div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">4.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Vida &uacute;til:</span></b><span style="color: black">20 a&ntilde;os</span></div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt">&nbsp;</div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">5.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Mano de Obra</span></b></div>
+<div style="line-height: normal">&nbsp;</div>
+<p>
+<table cellspacing="0" cellpadding="0" border="1">
+    <tbody>
+        <tr>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 10pt">Etapa</span></b></div>
+            </td>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 10pt">N&uacute;mero de Personas</span></b></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div style="line-height: normal"><span style="color: black; font-size: 10pt">Construcci&oacute;n</span></div>
+            </td>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><span style="color: black; font-size: 10pt">150</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div style="line-height: normal"><span style="color: black; font-size: 10pt">Operaci&oacute;n</span></div>
+            </td>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><span style="color: black; font-size: 10pt">3</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div style="line-height: normal"><span style="color: black; font-size: 10pt">Total</span></div>
+            </td>
+            <td style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><span style="color: black; font-size: 10pt">153</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</p>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 10pt 21.3pt"><b><span style="color: black">6.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Superficies del proyecto, incluidas obras y/o acciones asociadas</span></b></div>
+<p>
+<table cellspacing="0" cellpadding="0" border="1">
+    <tbody>
+        <tr>
+            <td width="85" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 64pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 10pt">&Aacute;rea</span></b></div>
+            </td>
+            <td width="184" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 137.8pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 10pt">Superficie requerida (h&aacute;)</span></b></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="85" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 64pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div style="line-height: normal"><span style="color: black; font-size: 10pt">Construida</span></div>
+            </td>
+            <td width="184" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 137.8pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><span style="color: black; font-size: 10pt">242,35</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="85" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 64pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div style="line-height: normal"><span style="color: black; font-size: 10pt">Predial</span></div>
+            </td>
+            <td width="184" style="border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; width: 137.8pt; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><span style="color: black; font-size: 10pt">350,00</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</p>
+<div style="text-align: justify; line-height: normal">&nbsp;</div>
+<div style="text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">7.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Localizaci&oacute;n:</span></b><span style="color: black">El proyecto se ejecutar&aacute; en la Regi&oacute;n de Tarapac&aacute;, en la provincia del Tamarugal, comuna de Pozo Almonte, espec&iacute;ficamente en una zona rural ubicada a una distancia de 100 km al sur de la capital comunal de Pozo Almonte, y a 10 km aproximadamente al sur de la intersecci&oacute;n de la ruta 5 con la ruta A-85, que conecta hacia la localidad de Huatacondo.</span></div>
+<div style="text-align: justify; line-height: normal">&nbsp;</div>
+<div style="text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 10pt 21.3pt"><b><span style="color: black">8.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Justificaci&oacute;n de su localizaci&oacute;n:</span></b></div>
+<div style="text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 21.3pt"><span style="color: black">El titular ha se&ntilde;alado que el &aacute;rea de emplazamiento del Proyecto resulta muy favorable para la instalaci&oacute;n de m&oacute;dulos fotovoltaicos debido a que:</span></div>
+<div style="text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 35.45pt"><span style="color: black">-</span><span style="color: black">Cuenta con radiaci&oacute;n suficiente, </span></div>
+<div style="text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 35.45pt"><span style="color: black">-</span><span style="color: black">Horas totales de sol adecuadas, </span></div>
+<div style="text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 35.45pt"><span style="color: black">-</span><span style="color: black">Es un terreno plano, y </span></div>
+<div style="text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 35.45pt"><span style="color: black">-</span><span style="color: black">Cercano a l&iacute;neas de transmisi&oacute;n</span></div>
+<div style="text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt">&nbsp;&nbsp;</div>
+<div style="text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt">&nbsp;</div>
+<div style="line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt"><b><span style="color: black">9.<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></b><b><span style="color: black">Coordenadas: </span></b><span style="color: black">UTM (Datum WGS 1984, Huso 19 Sur)</span></div>
+<div style="line-height: normal; margin: 0cm 0cm 0pt 21.3pt">&nbsp;</div>
+<div style="line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt"><span style="letter-spacing: 1pt; color: black">&middot;<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><b><span style="color: black">Coordenadas del &Aacute;rea Solicitada a Bienes Nacionales </span></b></div>
+<div style="line-height: normal; margin: 0cm 0cm 0pt 36pt">&nbsp;</div>
+<p>
+<table cellspacing="0" cellpadding="0" border="1" style="border-bottom: medium none; border-left: medium none; border-collapse: collapse; border-top: medium none; border-right: medium none">
+    <tbody>
+        <tr>
+            <td valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; padding-right: 5.4pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 9pt">V&Eacute;RTICE</span></b></div>
+            </td>
+            <td width="100" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 75.05pt; padding-right: 5.4pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 9pt">ESTE</span></b></div>
+            </td>
+            <td width="88" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 65.9pt; padding-right: 5.4pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center" style="text-align: center; line-height: normal"><b><span style="color: black; font-size: 9pt">NORTE</span></b></div>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">A</span></div>
+            </td>
+            <td width="100" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 75.05pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450816</span></div>
+            </td>
+            <td width="88" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 65.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663685</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">B</span></div>
+            </td>
+            <td width="100" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 75.05pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">452613</span></div>
+            </td>
+            <td width="88" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 65.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7664304</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">C</span></div>
+            </td>
+            <td width="100" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 75.05pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">452613</span></div>
+            </td>
+            <td width="88" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 65.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662359</span></div>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">D</span></div>
+            </td>
+            <td width="100" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 75.05pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450816</span></div>
+            </td>
+            <td width="88" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 65.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661735</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</p>
+<div style="margin: 0cm 0cm 10pt">&nbsp;</div>
+<div style="text-indent: -18pt; margin: 0cm 0cm 10pt 36pt"><span style="letter-spacing: 1pt; color: black">&middot;<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><b><span style="color: black">Coordenadas del Emplazamiento &Aacute;rea del Proyecto</span></b></div>
+<p>
+<table cellspacing="0" cellpadding="0" border="1" style="border-bottom: medium none; border-left: medium none; border-collapse: collapse; border-top: medium none; border-right: medium none">
+    <tbody>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">V&Eacute;RTICE</span></b></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">ESTE</span></b></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">NORTE</span></b></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">1</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">442000</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7658740</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">2</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450865</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663332</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">3</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450865</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663463</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">4</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">451065</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663463</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">5</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">451065</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663226</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">6</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">452501</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663226</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">452501</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662325</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">8</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450982</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662325</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">9</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450982</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663092</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">10</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450865</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663092</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">11</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450865</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663152</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">12</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450811</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663191</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">13</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">442030</span></div>
+            </td>
+            <td width="108" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 80.9pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7658645</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</p>
+<div style="margin: 0cm 0cm 0pt 36pt">&nbsp;</div>
+<div style="text-indent: -18pt; margin: 0cm 0cm 10pt 36pt"><span style="letter-spacing: 1pt; color: black">&middot;<span style="font: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><b><span style="color: black">Coordenadas L&iacute;nea de Transmisi&oacute;n</span></b></div>
+<p>
+<table cellspacing="0" cellpadding="0" border="1" style="border-bottom: medium none; border-left: medium none; border-collapse: collapse; border-top: medium none; border-right: medium none">
+    <tbody>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">ESTRUCTURA</span></b></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">ESTE</span></b></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: windowtext 1pt solid; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><b><span style="font-size: 9pt">NORTE</span></b></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">1</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450815,85</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663249,97</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">2</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450549,46</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7663112,00</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">3</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450283,07</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662974,02</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">4</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">450016,68</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662836,05</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">5</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">449750,29</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662698,07</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">6</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">449483,91</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662560,10</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">449217,52</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662422,12</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">8</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">448951,13</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662284,14</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">9</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">448684,74</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662146,17</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">10</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">448418,35</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7662008,19</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">11</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">448151,96</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661870,22</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">12</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">447885,57</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661732,24</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">13</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">447619,19</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661594,27</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">14</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">447352,80</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661456,29</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">15</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">447086,41</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661318,32</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">16</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">446820,02</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661180,34</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">17</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">446553,63</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7661042,37</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">18</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">446287,24</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660904,39</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">19</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">446020,85</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660766,42</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">20</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">445754,47</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660628,44</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">21</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">445488,08</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660490,47</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">22</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">445221,69</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660352,49</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">23</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">444955,30</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660214,52</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">24</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">444688,91</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7660076,54</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">25</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">444422,52</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659938,57</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">26</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">444156,13</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659800,59</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">27</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">443889,75</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659662,62</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">28</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">443623,36</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659524,64</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">29</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">443356,97</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659386,67</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">30</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">443090,58</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659248,69</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">31</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">442824,19</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7659110,72</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">32</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">442557,80</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7658972,74</span></div>
+            </td>
+        </tr>
+        <tr style="height: 5.5pt">
+            <td width="120" valign="top" style="border-bottom: windowtext 1pt solid; border-left: windowtext 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 90.05pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">33</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">442291,41</span></div>
+            </td>
+            <td width="113" valign="top" style="border-bottom: windowtext 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 84.45pt; padding-right: 5.4pt; height: 5.5pt; border-top: #f0f0f0; border-right: windowtext 1pt solid; padding-top: 0cm">
+            <div align="center"><span style="font-size: 9pt">7658834,77</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</p>
+   <ul><li><b>Tipologías Secundarias:</b>b1-Líneas de transmisión eléctrica de alto voltaje<br />b2-Subestaciones<br /></li><br /></ul>
+
+<p>
+<p>&nbsp;</p>
+<p><a name="_GoBack"><b><span><span>10.<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></b><b>Descripci&oacute;n del proyecto</b></a></p>
+<p style="text-align: justify;"><span><span>El proyecto consiste en la construcci&oacute;n, montaje, operaci&oacute;n y mantenimiento de un parque solar de 98 MW de potencia nominal y una potencia peak de 107,8MWp.&nbsp;La evacuaci&oacute;n de la energ&iacute;a generada en el Parque Fotovoltaico ser&aacute; a trav&eacute;s de una subestaci&oacute;n el&eacute;ctrica que elevar&aacute; la tensi&oacute;n de 20 kV a 220 kV y dicha evacuaci&oacute;n se realizar&aacute; mediante una l&iacute;nea a&eacute;rea de 220 kV hasta una l&iacute;nea pre-existente de 220 kV paralela a la ruta 5.</span></span></p>
+<p style="text-align: justify;"><span><span>La planta fotovoltaica est&aacute; compuesta de 49 unidades generadoras de 2 MW cada una. Cada unidad m&iacute;nima de generaci&oacute;n ser&aacute; soportada por cuatro unidades de cimentaci&oacute;n y estar&aacute; compuesta por 44 m&oacute;dulos fotovoltaicos dispuestos en 4 filas y 11 columnas con una inclinaci&oacute;n de 20&deg;. La distancia entre las filas ser&aacute; de 1.50 metros, lo que minimizar&aacute; las p&eacute;rdidas por sombras.</span></span></p>
+<p style="text-align: justify;"><span><span>El proyecto contar&aacute; con una l&iacute;nea de transmisi&oacute;n el&eacute;ctrica de 220 kV de potencia que conectar&aacute; la Subestaci&oacute;n proyectada con la l&iacute;nea el&eacute;ctrica de 220 kV existente que va desde la Subestaci&oacute;n Lagunas hacia el sur, paralela a la Ruta 5. Esta l&iacute;nea de alta tensi&oacute;n (LAT) tendr&aacute; una longitud de 10 km y estar&aacute; compuesta por 33 estructuras de anclaje y de suspensi&oacute;n, las que ser&aacute;n construidas de estructuras met&aacute;licas de acero galvanizado del tipo enrejado.</span></span></p>
+<p style="text-align: justify;"><span><span>Respecto de las medidas de protecci&oacute;n sobre los recursos naturales y tur&iacute;sticos asociados al sector de emplazamiento del proyecto, &eacute;ste considera un &aacute;rea buffer de 400 m asociada a la LAT, por lo que no generar&iacute;a riesgo alguno para los ejemplares aislados de <i>Prosopis</i>sp., que se encuentran aleda&ntilde;os a estas instalaciones (a 442 m). Por otra parte el proyecto presenta una visibilidad media-lejana solo siendo visible la l&iacute;nea de alta tensi&oacute;n (LAT) desde la Ruta 5 y la Ruta A-85.</span></span></p>
+<p style="text-align: justify;"><span><span>Por otra parte,Se implementar&aacute; se&ntilde;al&eacute;tica informativa e interpretativa, as&iacute; como material de difusi&oacute;n para los principales atractivos tur&iacute;sticos cercanos al &aacute;rea del proyecto como lo son la Oficina Salitrera Iris, Petroglifos de Tamentica, Aldea Prehist&oacute;rica de Huatacondo y el Salar de Llamara. Lo anterior en coordinaci&oacute;n con la Direcci&oacute;n Regional de Turismo y la Ilustre Municipalidad de Pozo Almonte.</span></span></p>
+<p style="text-align: justify;"><span><span><span>&middot;<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><b>Objetivo </b></span></p>
+<p style="text-align: justify;"><span><span>El objetivo del Proyecto es la generaci&oacute;n de energ&iacute;a el&eacute;ctrica a partir de la energ&iacute;a del sol, a trav&eacute;s de la instalaci&oacute;n de una central generadora de 98 MW de potencia instalada con tecnolog&iacute;a solar fotovoltaica y enmarc&aacute;ndose dentro de las Energ&iacute;as Renovables No Convencionales (ERNC). Lo que permitir&aacute; entregar energ&iacute;a limpia al Sistema Interconectado del Norte Grande (SING).</span></span></p>
+<p style="text-align: justify;"><span><b><span>10.1. Descripci&oacute;n de las Fases del Proyecto y Acciones Asociadas</span></b></span></p>
+<div style="text-align: justify;"><b><span>10.1.1. Fase de Construcci&oacute;n</span></b></div>
+<p style="text-align: justify;"><span><span>La fase de construcci&oacute;n contempla las siguientes actividades</span></span></p>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>I</b></span><b><span>nstalaci&oacute;n de Faenas:</span></b><span><span>Se contempla la instalaci&oacute;n de oficinas, bodegas y talleres del tipo modular m&oacute;vil, tipo conteiner. Se habilitar&aacute;n zonas cercadas destinadas al almacenamiento de residuos s&oacute;lidos peligrosos y no peligrosos provenientes de la fase de construcci&oacute;n. Tambi&eacute;n se habilitar&aacute; un recinto cercado con los equipos del suministro de energ&iacute;a el&eacute;ctrica para la faena, as&iacute; como una zona para el dep&oacute;sito de combustible.</span></span>&nbsp;</p>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Construcci&oacute;n Parque Solar:</b></span><span><span> Comenzar&aacute; con la preparaci&oacute;n de los terrenos con el objetivo de nivelar algunos sectores. Las principales obras corresponder&aacute;n a:</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Construcci&oacute;n de Caminos Internos y Caminos de Acceso</span></span></p>
+<div style="text-align: justify;"><span><span>-</span>Excavaci&oacute;n de Zanjas y Canalizaci&oacute;n de Cableado</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span>Instalaci&oacute;n Cierre Perimetral</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-Montaje de 49 Unidades Generadoras de 2 MW cada una.</span></span></div>
+<p style="text-align: justify;"><span><span>-</span><span>Instalaci&oacute;n del Bloque de Transformaci&oacute;n y Potencia</span></span></p>
+<div style="text-align: justify;"><span><span>-</span>Construcci&oacute;n Subestaci&oacute;n</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span>Construcci&oacute;n Sala de Control</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span>Habilitaci&oacute;n de las Zonas de Acopio de Residuos</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Montaje de la L&iacute;nea de Transmisi&oacute;n El&eacute;ctrica: </b></span><span><span>La l&iacute;nea de transmisi&oacute;n estar&aacute; compuesta por 33 estructuras y tendr&aacute; una longitud de 10 km.&nbsp;Su montaje comenzar&aacute; con un despeje de la superficie que ocupar&aacute; cada pata de las estructuras. Las actividades que contempla esta obra son:</span></span></p>
+<div style="text-align: justify;">-<span><span>Movimientos de Tierra y Fundaciones de las Estructuras</span></span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span>Instalaci&oacute;n de Conductores y Cables de Guardia</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span>Conexi&oacute;n y Pruebas de Energizaci&oacute;n.</span></div>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Insumos: </b></span><span><span>Los principales insumos requeridos para la fase de construcci&oacute;n son: Hormig&oacute;n, Material de Relleno, Estructuras Met&aacute;licas, Agua Potable, Agua Industrial para otros usos, Energ&iacute;a El&eacute;ctrica y Combustible.</span></span></p>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Maquinarias:</b></span><span><span> Las principales maquinarias a utilizar en la fase de construcci&oacute;n son: Retroexcavadoras<b>, </b>Compactadores de suelo, Motoniveladoras, Excavadoras,Manipuladores telesc&oacute;picos y Camiones volquete.</span></span></p>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Servicios B&aacute;sicos</b></span></p>
+<p style="text-align: justify;"><span>Agua Potable:<b> </b></span><span><span>El agua para beber se suministrar&aacute; en bidones y/o botellas proporcionados por empresas autorizadas; mientras que el agua para ba&ntilde;os de las instalaciones de faena se suministrar&aacute; a partir de estanques localizados en el sector de las obras, alimentados mediante camiones aljibes.</span></span></p>
+<p style="text-align: justify;"><span>Agua Industrial para otros usos:<b> </b></span><span><span>El uso de agua industrial ser&aacute; principalmente para humectar los materiales que puedan producir polvo, previo a su transporte, as&iacute; como tambi&eacute;n, para humectar los caminos del proyecto. El abastecimiento de agua para uso industrial ser&aacute; mediante cami&oacute;n aljibe de proveedores autorizados con los permisos respectivos para desarrollar esta actividad. Por otro parte, se mantendr&aacute; un registro y control sobre el punto de abastecimiento de agua industrial a emplear por los camiones aljibes que la suministrar&aacute;n al proyecto, se&ntilde;alando los proveedores del recurso h&iacute;drico y la documentaci&oacute;n que permite tal extracci&oacute;n. El Titular remitir&aacute; a la Direcci&oacute;n General de Aguas (DGA) de la Regi&oacute;n de Tarapac&aacute;, un primer informe al inicio de la etapa de construcci&oacute;n y luego en forma trimestral, una copia del citado registro.</span></span></p>
+<p style="text-align: justify;"><span>Energ&iacute;a el&eacute;ctrica:<b> </b></span><span><span>Se utilizar&aacute;n provisionalmente 5 generadores el&eacute;ctricos Diesel de aproximadamente 20 KVA cada uno, con el fin de abastecer de energ&iacute;a el&eacute;ctrica a las faenas de construcci&oacute;n, as&iacute; como a las oficinas y sistemas de seguridad de la instalaci&oacute;n.</span></span></p>
+<div style="text-align: justify;"><span>Combustible (Petr&oacute;leo Diesel): </span><span><span>Los veh&iacute;culos livianos, as&iacute; como tambi&eacute;n los minibuses para el transporte de personas ser&aacute;n abastecidos en estaciones de servicio de la localidad de Iquique, mientras que para las maquinaria, se dispondr&aacute; de lugar especial, el cual contar&aacute; con las medidas de seguridad requeridas para este tipo de maniobras, entre otras, recubrimiento de terreno con material aislante como polietileno. Por otra parte, la instalaci&oacute;n de faenas contempla con un recinto que alojar&aacute; un dep&oacute;sito de combustible que contar&aacute; con una losa (radier) de concreto y un sistema contenedor de derrames, adem&aacute;s de cumplir con las normas de seguridad m&iacute;nimas para el almacenamiento de combustibles, con el cual se abastecer&aacute; a los grupos electr&oacute;genos destinados a proveer de energ&iacute;a a las oficinas y faenas de construcci&oacute;n.</span></span>&nbsp;</div>
+<p>&nbsp;</p>
+<div style="text-align: justify;"><b><span>10.1.2. Fase de Operaci&oacute;n</span></b></div>
+<p style="text-align: justify;"><span><span>La fase de operaci&oacute;n comprende las siguientes actividades y acciones:</span></span></p>
+<p style="text-align: justify;"><span><span><span>&middot;</span></span><b>Mantenimiento:</b></span><span><span> Se establecer&aacute;n planes de mantenimiento preventivo y correctivo de todas las instalaciones, considerando un intervalo de tiempo que podr&aacute; oscilar entre 6 meses y 1 a&ntilde;o, en funci&oacute;n del estado de la instalaci&oacute;n. </span></span></p>
+<p style="text-align: justify;"><span><span>Para el mantenimiento preventivo se establecer&aacute;n los siguientes puntos de inspecci&oacute;n:</span></span></p>
+<div style="text-align: justify;"><span><span>-</span>Limpieza de paneles</span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"><span><span>-</span><span>Revisi&oacute;n visual diaria de la instalaci&oacute;n, es decir, paneles, centros de transformaci&oacute;n, etc.</span></span></div>
+<p style="text-align: justify;"><span><span>-</span><span>Ejecuci&oacute;n de peque&ntilde;as obras o reparaciones en general de las infraestructuras mec&aacute;nica y el&eacute;ctrica, seg&uacute;n las necesidades de la planta.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Soluci&oacute;n de peque&ntilde;as aver&iacute;as.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Revisiones termogr&aacute;ficas de los m&oacute;dulos fotovoltaicos.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Control de los valores de producci&oacute;n de las series de paneles.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Las tareas de mantenimiento correctivo, y por lo tanto extraordinarias, ser&aacute;n las siguientes:</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Reparaci&oacute;n de aver&iacute;as de inversores, incluso sustituci&oacute;n parcial o total.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Reparaci&oacute;n de aver&iacute;as de celdas de Media Tensi&oacute;n (MT) incluido el cableado.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Reparaci&oacute;n de aver&iacute;as de transformadores de potencia. Incluso sustituci&oacute;n.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Reparaci&oacute;n en cuadros de protecciones de corriente continua y corriente alterna, tales como sustituci&oacute;n de fusibles, etc.</span></span></p>
+<p style="text-align: justify;"><span><span>&middot;</span><b>Insumos: </b></span><span><span>Los insumos requeridos durante la fase de Operaci&oacute;n del Proyecto son:</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Agua Potable: Esta agua se obtendr&aacute; de la planta potabilizadora ubicada en las instalaciones del proyecto y cumplir&aacute; con la legislaci&oacute;n vigente. Durante esta fase, se estima que se tendr&aacute; una demanda media de 100 litros de agua por persona al d&iacute;a.</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Energ&iacute;a el&eacute;ctrica: La energ&iacute;a el&eacute;ctrica requerida ser&aacute; auto suministrada, por lo que no se requerir&aacute; de instalaci&oacute;n el&eacute;ctrica alguna para abastecer de energ&iacute;a la sala de control ni la planta.Para situaciones de falla de la red, se contar&aacute; con un grupo electr&oacute;geno de emergencia capaz de suministrar energ&iacute;a para los sistemas de protecciones y seguridad de la planta.</span></span></p>
+<div style="text-align: justify;"><span><span>-Otros Insumos: corresponden a materiales y/o repuestos que ser&aacute;n requeridos por personal de mantenimiento.</span></span></div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">
+<div><strong>10.1.3. Patrimonio Arqueol&oacute;gico:<span><span><br />
+</span></span></strong><span><span><br />
+Respecto  de los hallazgos arqueol&oacute;gicos encontrados en el lugar&nbsp;de emplazamiento  del proyecto, el titular proceder&aacute; seg&uacute;n las metodolog&iacute;as establecidas  por el &oacute;rgano competente de acuerdo al D.S. 484/90 del MINEDUC, dando  tratamiento adecuado para la conservaci&oacute;n, envi&oacute; &nbsp;y posterior dep&oacute;sito  en el Museo Municipal de Iquique.</span></span></div>
+<div><span><span>El titular se compromete  previo al inicio de obras, proteger 7 sitios arqueol&oacute;gicos dentro del  &aacute;rea de la LAT, correspondientes a Dispersi&oacute;n de Materiales Hist&oacute;ricos,  Talleres L&iacute;ticos y algunos Hallazgos Aislados (PFI-17, PFI-18, PFI-19,  PFI-21, PFI-22, PFI-23, PFI-24). Lo cual se realizar&aacute; mediante cerco  visible simple de 1,20 m m&iacute;nimo y con una zona buffer de 10 m alrededor  de los hallazgos, enviando informes de dichas actividades al Consejo de  Monumentos Nacionales.</span></span></div>
+</div>
+<p style="text-align: justify;"><span><b><span>10.1.4. Etapa de Cierre y/o Abandono</span></b></span></p>
+<p style="text-align: justify;"><span><span>La vida &uacute;til del Proyecto se estima en un per&iacute;odo m&iacute;nimo de 20 a&ntilde;os. Sin embargo, debido a las caracter&iacute;sticas de este tipo de instalaciones, se espera que el per&iacute;odo de funcionamiento de estas unidades se extienda en el tiempo. Esto se lograr&aacute; mediante la continua renovaci&oacute;n de los equipos de acuerdo a los programas de inspecci&oacute;n y mantenci&oacute;n y a la incorporaci&oacute;n de innovaciones tecnol&oacute;gicas.</span></span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>En caso de que se considere o fuese necesario una fase de abandono del Proyecto, se cumplir&aacute;n todas las exigencias legales y ambientales vigentes, se retirar&aacute;n los elementos mec&aacute;nicos y otros en desuso, se trasladar&aacute;n para su reutilizaci&oacute;n, reciclaje o se dispondr&aacute;n conforme a la normativa vigente en un lugar autorizado. En tal caso se contemplar&aacute;n las siguientes acciones:</span></span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>-</span><span>Contrataci&oacute;n de Mano de Obra</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Desmantelamiento de la Planta Fotovoltaica</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Desmantelamiento de la Subestaci&oacute;n</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Desmantelamiento de la L&iacute;nea de Transmisi&oacute;n</span></span></p>
+<p style="text-align: justify;"><span><span>-</span><span>Cierre y Clausura de instalaci&oacute;n</span></span></p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><!--    [if gte mso 9]><![endif]    --></p>
+<p style="margin-left: 0cm; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">11. Principales Emisiones, Descargas y Residuos del Proyecto</span></b></p>
+<div style="text-align:justify;line-height:normal"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">11.1. Etapa de Construcci&oacute;n</span></b></div>
+<div style="text-align:justify;line-height:normal">&nbsp;</div>
+<div style="text-align:justify;line-height:normal"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Emisiones Atmosf&eacute;ricas: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">El Proyecto generar&aacute; emisiones atmosf&eacute;ricas que tendr&aacute;n un car&aacute;cter estrictamente temporal y ser&aacute;n relacionadas al movimiento de tierras, tr&aacute;nsito de camiones, excavaciones y escarpe del terreno, as&iacute; como de otras actividades relacionadas con el acondicionamiento del terreno para la construcci&oacute;n, no obstante se tomar&aacute;n las siguientes medidas de control para minimizar las emisiones:</span></div>
+<p><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Humectaci&oacute;n de &aacute;reas de movimientos de tierra, las v&iacute;as de circulaci&oacute;n interna de las faenas.</span></p>
+<p><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Tr&aacute;nsito de maquinaria y veh&iacute;culos se realizar&aacute; a baja velocidad, 30 km/h con carga cubierta y 40 km/h sin carga</span></p>
+<p><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Se aplicar&aacute; a los caminos interiores un estabilizado de Bischofita para la reducci&oacute;n del polvo por largo tiempo.</span></p>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal">&nbsp;</div>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Emisiones de Ruido: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Los niveles de ruido estimados en las etapas de construcci&oacute;n considerando los escenarios m&aacute;s desfavorables no superan los 10 dBA sobre la comunidad, valor que se encuentra fuera del l&iacute;mite de percepci&oacute;n humana que oscila en torno a 25 dBA. Se concluye que los niveles de ruido generados cumplen con el l&iacute;mite m&aacute;ximo de ruido establecido por el D.S.38/11 del Ministerio del Medio Ambiente.</span></div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">&nbsp;</div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">-<b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos L&iacute;quidos Dom&eacute;sticos: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Durante esta fase, el proyecto generar&aacute; aproximadamente 15 m<sup>3</sup>/d&iacute;a de aguas servidas, considerando una dotaci&oacute;n de 150 trabajadores/d&iacute;a. El aprovisionamiento, retiro y manejo de los residuos generados en los ba&ntilde;os qu&iacute;micos ser&aacute; contratado a empresas que cuenten con autorizaciones sanitarias para estos efectos.</span></div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">&nbsp;</div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">-Residuos L&iacute;quidos Industriales: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">En la fase de construcci&oacute;n no se generar&aacute;n residuos l&iacute;quidos industriales ya que las mantenciones y lavados de equipos se har&aacute;n fuera del &aacute;rea del proyecto, en sitios autorizados.</span></div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">&nbsp;</div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal"><span style="font-family:Symbol;color:black;"><span><span style="font:7.0pt &quot;Times New Roman&quot;">-</span></span></span><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos de construcci&oacute;n: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Los residuos s&oacute;lidos industriales no peligrosos, generados durante la fase de construcci&oacute;n (cartones, maderas, escombros, pallets, puntas de fierros, gomas, etc.) ser&aacute;n acopiados temporalmente en la instalaci&oacute;n de faenas para su comercializaci&oacute;n o reciclaje, el remanente ser&aacute; transportado por una empresa autorizada y dispuesto de manera definitiva en sitio autorizado. Todos los residuos s&oacute;lidos generados ser&aacute;n tratados en conformidad a la legislaci&oacute;n aplicable y respecto de las maderas de embalajes de los equipos que provengan del extranjero, deber&aacute;n contar con la certificaci&oacute;n exigida en la Resoluci&oacute;n N&deg; 133/05 del SAG destinado a la prevenci&oacute;n del ingreso potencial de plagas al pa&iacute;s. Se priorizar&aacute; la reutilizaci&oacute;n de aquellos materiales que tengan alg&uacute;n valor comercial o puedan ser aprovechados por contratistas o subcontratistas (maderas, cartones, despuntes o excedentes met&aacute;licos, chatarra)</span></div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">&nbsp;</div>
+<div style="margin:0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal">-<b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos S&oacute;lidos Asimilables a Domiciliarios: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Estos residuos, ser&aacute;n retirados diariamente de los frentes de trabajo y acopiados de manera temporal en las instalaciones de faena en contenedores cerrados para posteriormente ser enviados cada 2 d&iacute;as a rellenos sanitarios autorizados.</span></div>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal">&nbsp;</div>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><span style="font-family:Symbol;color:black;"><span><span style="font:7.0pt &quot;Times New Roman&quot;">-</span></span></span><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos Peligrosos</span></b>: <span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Estos residuos ser&aacute;n almacenados en tambores de 200 Litros con tapa, en la bodega de acopio temporal, debidamente identificados y clasificados, en conformidad con el D.S. 148/04 del MINSAL. El transporte y la disposici&oacute;n final de estos residuos, se realizar&aacute; a trav&eacute;s de una empresa autorizada, cumpliendo con lo se&ntilde;alado en el mencionado decreto. Cabe se&ntilde;alar que los residuos s&oacute;lidos peligrosos ser&aacute;n dispuestos en recept&aacute;culos y el tiempo m&aacute;ximo de almacenamiento temporal ser&aacute; de 6 meses. La disposici&oacute;n final se har&aacute; en un lugar autorizado.</span></div>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><b>&nbsp;</b></div>
+<div style="text-align:justify;line-height:normal"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">11.2. Fase de Operaci&oacute;n</span></b></div>
+<div style="text-align:justify;line-height:normal">&nbsp;</div>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Emisiones a la Atmosfera: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Durante esta fase, las emisiones de material particulado y gases son pr&aacute;cticamente despreciables ya que se estima la circulaci&oacute;n de 2 veh&iacute;culos por el &aacute;rea del Proyecto y por caminos tratados con bischofita.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Emisiones de Ruido: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Durante la fase de operaci&oacute;n, el ruido que se producir&aacute; ser&aacute; principalmente por los transformadores de la subestaci&oacute;n el&eacute;ctrica. Cabe destacar, que no existen receptores cercanos al &aacute;rea del Proyecto que se puedan ver afectados por los ruidos generados en la etapa de operaci&oacute;n. No obstante el Proyecto cumplir&aacute; con los niveles m&aacute;ximos permitidos, seg&uacute;n lo establece el D.S. N&ordm; 38/11 del MMA.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos L&iacute;quidos Dom&eacute;sticos: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Durante la fase de operaci&oacute;n del proyecto se generar&aacute;n aguas servidas dom&eacute;sticas provenientes de la sala de control. Las aguas servidas ser&aacute;n tratadas por una planta de tratamiento biol&oacute;gico modular de aguas servidas (PTAS), mediante el sistema de lodos activados. El efluente tratado&nbsp;ser&aacute; utilizado para humectaci&oacute;n de superficies descubiertas.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos L&iacute;quidos Industriales: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">En la fase de operaci&oacute;n no se generar&aacute;n residuos l&iacute;quidos industriales. El agua utilizada para la mantenci&oacute;n de los equipos es del tipo desmineralizada no contribuyendo riesgo para la calidad del suelo, debido a que se evapora en la aplicaci&oacute;n pulverizada a presi&oacute;n.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos S&oacute;lidos asimilables a domiciliarios: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Los residuos dom&eacute;sticos generados durante la operaci&oacute;n del proyecto ser&aacute;n originados principalmente por el consumo de alimentos, restos de envoltorios de papel, pl&aacute;stico, cart&oacute;n y otros insumos inertes de oficinas. Estos residuos ser&aacute;n tratados y dispuestos del mismo modo que los generados en la fase de construcci&oacute;n y ser&aacute;n retirados una vez por semana.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Lodos de Planta de Tratamiento: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Los lodos que se generar&aacute;n por la operaci&oacute;n de la planta de tratamiento, se han estimado en 0,144 Kg/d (base seca) estos ser&aacute;n retirados por una empresa limpia fosas y se dispondr&aacute;n en un lugar autorizado.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Residuos peligrosos: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Respecto a residuos de tipo peligroso, se estiman que se puede generar producto de las actividades de mantenimiento y limpieza de las instalaciones del proyecto, correspondiendo principalmente a restos de aceites, lubricantes, trapos y material absorbentes y envases vac&iacute;os contaminados. Estos residuos ser&aacute;n manejados de acuerdo al D.S. 148/04 del MINSAL, siendo almacenados temporalmente en la bodega de almacenamiento, para su posterior transporte y disposici&oacute;n final, la cual estar&aacute; a cargo de empresa autorizada por la autoridad sanitaria, en conformidad a la normativa aplicable (D.S. N&ordm; 148/04 del MINSAL). Se estima que el retiro de los residuos peligrosos se efect&uacute;e cada 6 meses.</span></p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;">&nbsp;</p>
+<p style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;text-indent:-14.2pt;line-height:normal;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Formas de Energ&iacute;a y Radiaci&oacute;n: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Durante la fase de operaci&oacute;n el Proyecto generar&aacute; energ&iacute;a el&eacute;ctrica a partir de la subestaci&oacute;n y la L&iacute;nea el&eacute;ctrica, no obstante las estimaciones del campo el&eacute;ctrico est&aacute;n bajo los niveles considerado internacionalmente como seguro y a&uacute;n al l&iacute;mite m&aacute;s restrictivo de 250 mili Gauss establecido en Argentina. Por otra parte el lugar de emplazamiento de la l&iacute;nea, no presenta asentamientos humanos, por lo que no existen receptores permanentes de esta radiaci&oacute;n.</span></p>
+<div style="margin-top:0cm;margin-right:0cm;
+margin-bottom:0cm;margin-left:14.2pt;margin-bottom:.0001pt;
+text-align:justify;line-height:normal">&nbsp;</div>
+<p style="line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">11.3. Fase de Cierre o Abandono</span></b></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Emisiones a la Atm&oacute;sfera: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Se prev&eacute; que en la etapa de cierre y abandono, las emisiones de material particulado y de gases de combusti&oacute;n ser&aacute;n de escasa importancia, similares a la etapa de construcci&oacute;n.</span></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;">&nbsp;</p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Emisiones de Ruido: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">En la etapa de cierre y abandono se prev&eacute; que la generaci&oacute;n de ruido durante el desmantelamiento de las obras ser&aacute; similar a la de la etapa de construcci&oacute;n del Proyecto.</span></p>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal">&nbsp;</div>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Residuos L&iacute;quidos Dom&eacute;sticos:</span></b><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;"> </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Se prev&eacute; que en la etapa de cierre y abandono del Proyecto, la generaci&oacute;n de residuos l&iacute;quidos dom&eacute;sticos ser&aacute; similar a la que se producir&aacute; en la etapa de construcci&oacute;n del Proyecto</span></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;">&nbsp;</p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Residuos L&iacute;quidos Industriales: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Al igual que en la fase de construcci&oacute;n, no se generar&aacute;n residuos l&iacute;quidos industriales ya que las mantenciones y lavados de equipos se har&aacute;n fuera del &aacute;rea del proyecto, en sitios autorizados.</span></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;">&nbsp;</p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Residuos de construcci&oacute;n: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">La cantidad de residuos s&oacute;lidos industriales a generarse ser&aacute; el resultado directo del desmontaje de los generadores fotovoltaicos, casetas, cables, demolici&oacute;n de S/E, considerando la potencialidad de venta de la mayor&iacute;a de los equipos y chatarra.</span> <span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">Respecto a los residuos a generarse como resultado de la presencia del personal y equipos asociados a esta futura etapa de cierre y abandono, se prev&eacute; que su manejo ser&aacute; similar al contemplado para las etapas de construcci&oacute;n del Proyecto.</span></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;">&nbsp;</p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Residuos S&oacute;lidos Asimilables a Domiciliarios: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">En la etapa de cierre y abandono, durante el desmantelamiento de las obras, la cantidad generada de residuos s&oacute;lidos dom&eacute;sticos depender&aacute; del personal que se considere para esta etapa. El manejo de residuos s&oacute;lidos ser&aacute; similar al contemplado en la etapa de construcci&oacute;n.</span></p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;">&nbsp;</p>
+<p style="margin: 0cm 0cm 0.0001pt 14.2pt; text-indent: -14.2pt; line-height: normal; text-align: justify;"><b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Formas de Energ&iacute;a y Radiaci&oacute;n: </span></b><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;
+color:black;">En esta fase no se emitir&aacute; forma alguna de radiaci&oacute;n.</span><!--    [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif]    --><!--    [if gte mso 9]><![endif]    --><!--    [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+</style>
+<![endif]    --><!--    [if gte mso 9]><xml>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]    --><!--     [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif]     --><!--     [if gte mso 9]><![endif]     --><!--     [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+</style>
+<![endif]     --></p></p>
+
+<p>
+<p style="text-align: justify;"><b>CAP&Iacute;TULO II. ANTECEDENTES DEL PROCESO DE EVALUACI&Oacute;N DE IMPACTO AMBIENTAL</b></p>
+<p style="text-align: justify;"><b>2.1. S&iacute;ntesis Cronol&oacute;gica de las Etapas de la Evaluaci&oacute;n de Impacto Ambiental.</b></p>
+<p style="text-align: justify;">Declaraci&oacute;n de impacto ambiental (DIA) S/N<br />
+<i>Por Desarrollos Fotovoltaicos de Chile S.A, con fecha 22/11/2012</i></p>
+<p style="text-align: justify;">Test de admisi&oacute;n S/N<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 28/11/2012</i></p>
+<p style="text-align: justify;">Oficio solicitud de evaluaci&oacute;n DIA N&ordm;531<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 29/11/2012</i></p>
+<p style="text-align: justify;">Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones a la DIA (ICSARA) N&ordm;25<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 15/01/2013</i></p>
+<p style="text-align: justify;">Adenda N&ordm;1<br />
+<i>Por Desarrollos Fotovoltaicos de Chile S.A, con fecha 01/03/2013</i></p>
+<p style="text-align: justify;">Solicitud de evaluaci&oacute;n de adenda N&ordm;101<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 04/03/2013</i></p>
+<p style="text-align: justify;">Resoluci&oacute;n de ampliaci&oacute;n de plazo N&ordm;38<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 01/04/2013</i></p>
+<p style="text-align: justify;">Adenda N&ordm;2<br />
+<i>Por Desarrollos Fotovoltaicos de Chile S.A, con fecha 08/05/2013</i></p>
+<p style="text-align: justify;">Solicitud de evaluaci&oacute;n de adenda N&ordm;188<br />
+<i>Por Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, con fecha 09/05/2013</i></p>
+<p style="text-align: justify;"><b>2.2. Referencia a los Informes de los Organismos de la Administraci&oacute;n del Estado con competencia ambiental que participaron de la Evaluaci&oacute;n Ambiental del Proyecto.</b></p>
+<p style="text-align: justify;">Oficio N&ordm;575 sobre la DIA, <i>por SEREMI de Agricultura, Regi&oacute;n de Tarapac&aacute;, con fecha 18/12/2012</i>; Oficio N&ordm;577 sobre la DIA, <i>por Direcci&oacute;n Regional SAG, Regi&oacute;n de Tarapac&aacute;, con fecha 18/12/2012</i>; Oficio N&ordm;1081 sobre la DIA, <i>por SEREMI de Transportes y Telecomunicaciones, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;3956 sobre la DIA, <i>por SEREMI de Bienes Nacionales, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;176 sobre la DIA, <i>por SEREMI Energ&iacute;a Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;343 sobre la DIA, <i>por Direcci&oacute;n Regional de Aguas, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;37-EA/2012 sobre la DIA, <i>por Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;396 sobre la DIA, <i>por Secretar&iacute;a Regional Ministerial del Medio Ambiente, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</i>; Oficio N&ordm;1052 sobre la DIA, <i>por SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Tarapac&aacute;, con fecha 20/12/2012</i>; Oficio N&ordm;2300 sobre la DIA, <i>por SEREMI de Salud, Regi&oacute;n de Tarapaca, con fecha 20/12/2012</i>; Oficio N&ordm;1733 sobre la DIA, <i>por Direcci&oacute;n Regional de Vialidad, Regi&oacute;n de Tarapac&aacute;, con fecha 21/12/2012</i>; Oficio N&ordm;5392 sobre la DIA, <i>por Consejo de Monumentos Nacionales, con fecha 02/01/2013</i>; Oficio N&ordm;32 sobre la DIA, <i>por Gobierno Regional, Regi&oacute;n de Tarapac&aacute;, con fecha 15/01/2013</i>; Oficio N&ordm;202 sobre la Adenda 1, <i>por SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Tarapac&aacute;, con fecha 07/03/2013</i>; Oficio N&ordm;95 sobre la Adenda 1, <i>por Direcci&oacute;n Regional de Turismo, Regi&oacute;n de Tarapac&aacute;, con fecha 07/03/2013</i>; Oficio N&ordm;73 sobre la Adenda 1, <i>por Secretar&iacute;a Regional Ministerial del Medio Ambiente, Regi&oacute;n de Tarapac&aacute;, con fecha 12/03/2013</i>; Oficio N&ordm;7-EA/2013 sobre la Adenda 1, <i>por Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Tarapac&aacute;, con fecha 13/03/2013</i>; Oficio N&ordm;453 sobre la Adenda 1, <i>por SEREMI de Salud, Regi&oacute;n de Tarapaca, con fecha 14/03/2013</i>; Oficio N&ordm;303 sobre la Adenda 1, <i>por Direcci&oacute;n Regional de Vialidad, Regi&oacute;n de Tarapac&aacute;, con fecha 15/03/2013</i>; Oficio N&ordm;103 sobre la Adenda 1, <i>por Direcci&oacute;n Regional SAG, Regi&oacute;n de Tarapac&aacute;, con fecha 15/03/2013</i>; Oficio N&ordm;85 sobre la Adenda 1, <i>por SEREMI de Agricultura, Regi&oacute;n de Tarapac&aacute;, con fecha 15/03/2013</i>; Oficio N&ordm;931 sobre la Adenda 1, <i>por Consejo de Monumentos Nacionales, con fecha 19/03/2013</i>; Oficio N&ordm;877 sobre la Adenda 1, <i>por SEREMI de Bienes Nacionales, Regi&oacute;n de Tarapac&aacute;, con fecha 20/03/2013</i>; Oficio N&ordm;170 sobre la Adenda 2, <i>por Direcci&oacute;n Regional de Turismo, Regi&oacute;n de Tarapac&aacute;, con fecha 03/06/2013</i>; Oficio N&ordm;1931 sobre la Adenda 2, <i>por Consejo de Monumentos Nacionales, con fecha 06/06/2013</i>;</p>
+<p><b>2.3. Constituci&oacute;n y funcionamiento del Comit&eacute; Revisor.</b></p>
+<p style="text-align: justify;">En la Evaluaci&oacute;n de la Declaraci&oacute;n de Impacto Ambiental del proyecto 'Proyecto Fotovoltaico Huatacondo', han sido invitados a participar, coordinados por la Servicio Evaluaci&oacute;n Ambiental, I Regi&oacute;n de Tarapaca, los siguientes &oacute;rganos de la administraci&oacute;n del Estado, con competencia ambiental:</p>
+<p style="text-align: justify;">Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Tarapac&aacute;<br />
+Corporaci&oacute;n Nacional de Desarrollo Indigena, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional SAG, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional de Aguas, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional de Turismo, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional de Vialidad, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional, SEC, Regi&oacute;n de Tarapac&aacute;<br />
+Direcci&oacute;n Regional, SERNAGEOMIN, Regi&oacute;n de Tarapac&aacute;<br />
+Gobierno Regional, Regi&oacute;n de Tarapac&aacute;<br />
+Ilustre Municipalidad de Pozo Almonte<br />
+SEREMI Energ&iacute;a Tarapac&aacute;<br />
+SEREMI de Agricultura, Regi&oacute;n de Tarapac&aacute;<br />
+SEREMI de Bienes Nacionales, Regi&oacute;n de Tarapac&aacute;<br />
+SEREMI de Salud, Regi&oacute;n de Tarapaca<br />
+SEREMI de Transportes y Telecomunicaciones, Regi&oacute;n de Tarapac&aacute;<br />
+SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Tarapac&aacute;<br />
+Secretar&iacute;a Regional Ministerial del Medio Ambiente, Regi&oacute;n de Tarapac&aacute;<br />
+Consejo de Monumentos Nacionales</p>
+<p style="text-align: justify;">Se excluyeron de participar en la evaluaci&oacute;n del proyecto 'Proyecto Fotovoltaico Huatacondo' realizando un oficio de no participaci&oacute;n en la evaluaci&oacute;n, los siguientes servicios:</p>
+<p style="text-align: justify;"><!--  [if gte mso 9]><![endif]  --></p>
+<!-- [if gte mso 9]><![endif] -->
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:-18.0pt;line-height:normal;"><!-- [if gte mso 9]><![endif] --></p>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">-Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm;367</span></p>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Por Subdirecci&oacute;n Nacional Norte, CONADI, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</span></p>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal;">&nbsp;</div>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">-Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm;5422</span></p>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Por Direcci&oacute;n Regional, SERNAGEOMIN, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</span></p>
+<div style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;line-height:normal;">&nbsp;</div>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">-Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm;581</span></p>
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:18.0pt;margin-bottom:.0001pt;text-align:justify;line-height:normal;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;Times New Roman&quot;;color:black;">Por Direcci&oacute;n Regional, SEC, Regi&oacute;n de Tarapac&aacute;, con fecha 19/12/2012</span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:-18.0pt;line-height:normal;"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+</style>
+<![endif] --><!--   [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif]   --><!--   [if gte mso 9]><![endif]   --><!--   [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif]   --></p></p>
+
+<p>
+<p class="texto"><b>CAP&Iacute;TULO III. CONCLUSIONES RESPECTO DEL CUMPLIMIENTO DE LA NORMATIVA DE CAR&Aacute;CTER AMBIENTAL APLICABLE Y A LA PERTINENCIA DE REALIZAR UNA DECLARACI&Oacute;N DE IMPACTO AMBIENTAL DE ACUERDO A LO ESTABLECIDO EN EL ART&Iacute;CULO 11 DE LA LEY 19.300</b></p>
+<p class="texto"><b>3.1.	Conclusiones respecto a la normativa ambiental aplicable al proyecto o actividad.</b><!--  [if gte mso 9]><![endif]  --><span style="font-size: larger;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.F.L. N&deg; 4, de 2006, del Ministerio de Econom&iacute;a, Fomento y Reconstrucci&oacute;n, que fija el texto refundido, coordinado y sistematizado del D.F.L. N&deg; 1/82, Ley General de Servicios El&eacute;ctricos. </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 327, de 1998, del Ministerio de Miner&iacute;a, Reglamento General de Servicios El&eacute;ctricos. </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>Ley N&ordm; 20.257, Introduce Modificaciones a la Ley General de Servicios El&eacute;ctricos Respecto de la Generaci&oacute;n de Energ&iacute;a El&eacute;ctrica con Fuentes de Energ&iacute;as Renovables No Convencionales y su Reglamento.</span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm;144, de 1961, del Ministerio de Salud P&uacute;blica, Establece Normas para Evitar Emanaciones o Contaminantes Atmosf&eacute;ricos de Cualquier Naturaleza. </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 138, de 2005, del Ministerio de Salud, Establece Obligaci&oacute;n de Declarar Emisiones que Indica. </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm;47, de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones. </span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>D.S. N&ordm;75, de 1987, del Ministerio de Transporte y Telecomunicaciones, Establece Condiciones para el Transporte de Carga que Indica. </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 59, de 1998, del Ministerio Secretar&iacute;a General de la Presidencia de la Rep&uacute;blica, modificado por el D.S. N&ordm;45/01, del mismo ministerio, Establece Norma de Calidad Primaria para Material Particulado Respirable MP10, en Especial de los Valores que Definen Situaciones de Emergencia. </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm;12, de 2011, del Ministerio de Medio Ambiente, Establece Norma Primaria de Calidad Ambiental para Material Particulado Fino Respirable 2,5. </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm;55, de 1994, del Ministerio de Transporte y Telecomunicaciones &ldquo;Establece norma de emisi&oacute;n aplicable a veh&iacute;culos motorizados pesados.&rdquo; </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 38, de 2011, del Ministerio del Medio Ambiente, Establece Norma de Ruidos Generados por Fuentes que indica, elaborada a partir de la revisi&oacute;n del Decreto N&deg; 146, de 1997, del Ministerio Secretar&iacute;a General de la Presidencia. </span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.F.L. N&ordm;458, de 1975 y D.S. N&ordm;47, 1992, ambos del Ministerio de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones (LGUC) y Ordenanza General de Urbanismo y Construcciones (OGUC). </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>Decreto N&deg;52, de 1984, del Ministerio de Vivienda y Urbanismo, que Aprueba Plan Regulador Comunal de Pozo Almonte, modificado por el Decreto N&deg;95, de 2010, del Ministerio de Vivienda y Urbanismo, que Modifica Plan Regulador Comunal de Pozo Almonte en el sentido que indica y deja sin efecto Decreto N&deg;65, de 2009. </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span>D.F.L. N&deg; 725, de 1967, del Ministerio de Salud, C&oacute;digo Sanitario. <span>&middot;</span><span>D.S. N&ordm; 148, de 2003, del Ministerio de Salud, que Aprueba Reglamento Sanitario sobre Manejo de Residuos Peligrosos. </span> </p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.L. N&ordm; 3557, de 1980, del Ministerio de Agricultura, Establece Disposiciones sobre Protecci&oacute;n Agr&iacute;cola.</span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 4/09 del Ministerio Secretar&iacute;a General de la Presidencia, Reglamento para el Manejo de Lodos Generados en Plantas de Tratamiento de Aguas Servidas. </span>&nbsp;</p>
+<div style="text-align: justify;"><span>&middot;</span>D.F.L. 725/67 del Ministerio de Salud, C&oacute;digo Sanitario.&nbsp;</div>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm;594, de 1999, del Ministerio de Salud, Reglamento sobre Condiciones Sanitarias y Ambientales B&aacute;sicas en los Lugares de Trabajo. </span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>D.S. N&deg;236, de 1926, del Ministerio de Salud, Reglamento General de Alcantarillados Particulares y sus modificaciones. </span></p>
+<p style="text-align: justify;">&nbsp;<span>&middot;</span><span>D.S. N&ordm; 594, de 1999, del Ministerio de Salud, Reglamento sobre Condiciones Sanitarias y Ambientales B&aacute;sicas en los Lugares de Trabajo. </span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&ordm; 446, Oficializa Norma Chilena N&ordm; 409 /1. Of 2005, Calidad de Agua para Uso Potable. </span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Ley N&ordm; 19.473 y D.S. N&ordm; 5/98, ambos del Ministerio de Agricultura, Ley de Caza y su Reglamento<b>. </b></span>&nbsp;</p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.S. N&deg; 4.363/31, Ministerio de Tierras y Colonizaci&oacute;n, Aprueba Texto Definitivo de la Ley de Bosques, D.L. N&ordm; 2565/1979 del Ministerio de Agricultura, que sustituye el D.L. N&ordm; 701/74 y Ley N&ordm; 20.283 sobre Recuperaci&oacute;n del Bosque Nativo y Fomento Forestal. </span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>R.E. N&ordm; 133 del Ministerio de Agricultura, Establece Regulaciones Cuarentenarias para el Ingreso de Embalajes de Madera y sus modificaciones. Modificado mediante 2.859/07, del Servicio Agr&iacute;cola y Ganadero.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Ley N&ordm; 17.288 de 1970 del Ministerio de Educaci&oacute;n, Ley sobre Monumentos Nacionales.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>D.S. N&deg; 484 del Ministerio de Educaci&oacute;n, Reglamento de la Ley N&ordm; 17.288, sobre Monumentos Nacionales.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Ley N&deg; 19.253 del Ministerio de Planificaci&oacute;n y Cooperaci&oacute;n, Establece Norma sobre Protecci&oacute;n, Fomento y Desarrollo de los Ind&iacute;genas y Crea la Corporaci&oacute;n Nacional de Desarrollo Ind&iacute;gena.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>D.S. N&ordm; 160, de 2008, del Ministerio de Econom&iacute;a Fomento y Reconstrucci&oacute;n, Reglamento de Seguridad para las Instalaciones y Operaciones de Producci&oacute;n, Refinaci&oacute;n, Transporte y Almacenamiento, Distribuci&oacute;n y Abastecimiento de Combustibles L&iacute;quidos.</span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>D.F.L. N&ordm;850, de 1997, del Ministerio de Obras P&uacute;blicas, Fija el Texto Refundido, Coordinado y Sistematizado de la Ley N&ordm; 15.840/64 y del D.F.L. N&ordm; 206/60, sobre Construcci&oacute;n y Conservaci&oacute;n de Caminos.</span></p>
+<p style="text-align: justify;"><span>&middot;</span><span>R.E. N&deg; 232, de 2002, del Ministerio de Obras P&uacute;blicas, Aprueba Nuevas Normas de Acceso a Caminos P&uacute;blicos que Indica.</span><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p>
+<!--  [if gte mso 9]><![endif]  -->
+<p style="text-align: justify;"><span style="font-size: larger;"><span style="font-family: Arial;"><!--  [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif]  --><!--  [if gte mso 9]><![endif]  --><!--  [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif]  --></span></span></p></p>
+
+<p>
+<p class="texto"><b>3.2.	Conclusiones respecto a los efectos, caracter&iacute;sticas y circunstancias establecidos en el art&iacute;culo 11 de la ley 19.300.</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span>Los antecedentes de la Declaraci&oacute;n de Impacto Ambiental, acreditan que el proyecto no presenta ni genera los siguientes efectos, caracter&iacute;sticas o circunstancias:</span></p>
+<p style="text-align: justify;"><span>a) Riesgo para la salud de la poblaci&oacute;n, debido a la cantidad de los efluentes, emisiones o residuos que genera o produce;</span></p>
+<p style="text-align: justify;"><span>b) Efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire;</span></p>
+<p style="text-align: justify;"><span>c) Reasentamiento de comunidades humanas o alteraci&oacute;n significativa de los sistemas de vida y costumbres de grupos humanos;</span></p>
+<p style="text-align: justify;"><span>d)&nbsp;Localizaci&oacute;n pr&oacute;xima a poblaci&oacute;n, recursos y &aacute;reas protegidas susceptibles de ser afectados, as&iacute; como el valor ambiental del territorio en que se pretende emplazar;</span></p>
+<p style="text-align: justify;"><span>e) Alteraci&oacute;n significativa, en t&eacute;rminos de magnitud o duraci&oacute;n, del valor paisaj&iacute;stico o tur&iacute;stico de una zona;</span></p>
+<p style="text-align: justify;"><span>f) Alteraci&oacute;n de monumentos, sitios con valor antropol&oacute;gico, hist&oacute;rico y, en general, los pertenecientes al patrimonio cultural.</span></p>
+<p class="texto"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+<p>
+<p class="texto"><b>CAP&Iacute;TULO IV. INDICACI&Oacute;N DE LOS PERMISOS AMBIENTALES SECTORIALES ASOCIADOS AL PROYECTO</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span>El an&aacute;lisis de los art&iacute;culos 68 al 106 del T&iacute;tulo VII del Decreto Supremo N&ordf; 95/01 del Ministerio&nbsp;Secretar&iacute;a General de la Presidencia, que fija el texto refundido, coordinado y sistematizado del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental, permite concluir que el proyecto &ldquo;Parque Fotovoltaico Huatacondo&rdquo;, requiere la obtenci&oacute;n delos Permisos Ambientales Sectoriales establecido en los art&iacute;culos 76, 91, 93, 94 y 96 del citado reglamento.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Art&iacute;culo 76: Permiso para hacer excavaciones de car&aacute;cter o tipo arqueol&oacute;gico, antropol&oacute;gico, paleontol&oacute;gico o antropoarqueol&oacute;gico, a que se refieren los art&iacute;culos 22 y 23 de la Ley N&deg; 17.288, sobre Monumentos Nacionales y su Reglamento sobre Excavaciones y/o Prospecciones Arqueol&oacute;gicas, Antropol&oacute;gicas y Paleontol&oacute;gicas, aprobado por D.S. N&deg;484/90, Ministerio de Educaci&oacute;n.</span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Art&iacute;culo 91: Permiso para la construcci&oacute;n, modificaci&oacute;n y ampliaci&oacute;n de cualquier obra p&uacute;blica o particular destinada a la evacuaci&oacute;n, tratamiento o disposici&oacute;n final de desag&uuml;es y aguas servidas de cualquier naturaleza, a que se refiere el art&iacute;culo 71 letra b) del D.F.L. N&ordm; 725/67, C&oacute;digo Sanitario.</span>&nbsp;</p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Art&iacute;culo 93: Permiso para la construcci&oacute;n, modificaci&oacute;n y ampliaci&oacute;n de cualquier planta de tratamiento de basuras y desperdicios de cualquier clase; o para la instalaci&oacute;n de todo lugar destinado a la acumulaci&oacute;n, selecci&oacute;n, industrializaci&oacute;n, comercio o disposici&oacute;n final de basuras y desperdicios de cualquier clase, a que se refieren los art&iacute;culos 79 y 80 del D.F.L. N&ordm; 725/67, C&oacute;digo Sanitario.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Art&iacute;culo 94: Permiso para la calificaci&oacute;n de los establecimientos industriales o de bodegaje a que se refiere el art&iacute;culo 4.14.2 del D.S. N&deg;47/92 del Ministerio de Vivienda y Urbanismo. Ordenanza General de Urbanismo y Construcciones. La Autoridad competente la ha calificado como inofensiva.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Art&iacute;culo 96: Permiso para subdividir y urbanizar terrenos rurales para complementar alguna actividad industrial con viviendas, dotar de equipamiento a alg&uacute;n sector rural, o habilitar un balneario o campamento tur&iacute;stico; o para las construcciones industriales, de equipamiento, turismo y poblaciones, fuera de los l&iacute;mites urbanos, a que se refieren los incisos 3&ordm; y 4&ordm; del art&iacute;culo 55 del D.F.L. N&ordm; 458/75 del Ministerio de Vivienda y Urbanismo. </span><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+<p>
+<p class="texto"><b>CAP&Iacute;TULO V. COMPROMISOS AMBIENTALES VOLUNTARIOS</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Sin perjuicio de los antecedentes presentados en el informe de Medio Bi&oacute;tico de capitulo &ldquo;Incidencias del Proyecto Sobre Componentes del Medio Ambiente&rdquo;, y dada a las caracter&iacute;sticas clim&aacute;ticas de la zona propiamente tal, tipificada como Desierto Interior con aridez acentuada y con una baja fluctuaci&oacute;n estacional.El titular se compromete previo a la fase de construcci&oacute;n complementar la informaci&oacute;n de la flora y fauna del sector con dos monitoreos adicionales que se realizar&aacute;n en per&iacute;odos de oto&ntilde;o y verano (Invierno Altipl&aacute;nico) y cuyos resultados ser&aacute;n enviados a las autoridades correspondientes.</span></p>
+<p style="text-align: justify;"><span><span>&middot;</span></span><span>Una vez que el proyecto sea calificado ambientalmente favorablemente, el Titular asumir&aacute; como compromiso voluntario ingresar las exigencias ambientales al Sistema de Carga de Compromisos Ambientales de la Superintendencia de Medio Ambiente (www.compromisos-ambientales.cl). Dicho ingreso debe materializarse en un plazo no superior a los seis meses contados desde la fecha de notificaci&oacute;n de la Resoluci&oacute;n Exenta que eventualmente califique favorablemente el proyecto.</span></p>
+<p class="texto"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+<p>
+</p>
+<p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --><b>CAP&Iacute;TULO VII. RELACION ENTRE EL PROYECTO Y POLITICAS, PLANES Y PROGRAMAS DE DESARROLLO REGIONAL</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p><span>El Proyecto es consistente con el lineamiento estrat&eacute;gico de <i>&ldquo;Promover la competitividad regional, la diversificaci&oacute;n y el Encadenamiento productivo sustentable, con resguardo del medio ambiente, priorizando polos de desarrollo: miner&iacute;a, turismo y comercio&rdquo;</i>&nbsp;se&ntilde;alado en la&nbsp;Estrategia Regional de Desarrollo Tarapac&aacute; 2011-2020.</span></p>
+<p class="texto"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+<p>
+<p class="texto"><b>CAP&Iacute;TULO VIII. RELACION ENTRE EL PROYECTO Y PLANES DE DESARROLLO COMUNAL</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span>La ejecuci&oacute;n del &ldquo;Proyecto Parque Fotovoltaico Huatacondo&rdquo; es consistente con el Plan de Desarrollo Comunal (PLADECO) de Pozo Almonte, insert&aacute;ndose de manera armoniosa con algunos de sus objetivos estrat&eacute;gicos, siendo un aporte de inversi&oacute;n privada que contribuye a la sustentabilidad de la comuna y regi&oacute;n, mediante la inyecci&oacute;n de Energ&iacute;as Renovables No Convencionales al SING, as&iacute; como en mejorar relativamente las condiciones de vida al aumentar la oferta laboral en la comuna.</span></p>
+<p class="texto"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+<p>
+<p class="texto"><b>CAP&Iacute;TULO IX. COMPATIBILIDAD TERRITORIAL DEL PROYECTO</b></p>
+<p class="texto"><!-- [if gte mso 9]><![endif] --></p>
+<p style="text-align: justify;"><span>De acuerdo a los antecedentes analizados y los pronunciamientos e informes de los &oacute;rganos del Estado competentes, es posible se&ntilde;alar que el proyecto no presenta incompatibilidades de car&aacute;cter territorial</span></p>
+<p class="texto"><!-- [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif] --><!-- [if gte mso 9]><![endif] --><!-- [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif] --></p></p>
+
+
+
+
+<p class='texto'><b>CAPITULO X. RECOMENDACIÓN DE CALIFICACIÓN AMBIENTAL</b></p>
+        El Servicio de Evaluación Ambiental de la Región de Tarapacá,  recomienda Aprobar la Declaración de Impacto Ambiental, basándose en que:
+       <br /><p style="text-align: justify;"><!--   [if gte mso 9]><![endif]   --><span> Cumple con la normativa ambiental vigente, no genera ni presenta alguno de los efectos caracter&iacute;sticas y/o circunstancias del Art. N&deg;11 de la Ley 19.300 y que los &Oacute;rganos del Estado con Competencia Ambiental que participaron de la evaluaci&oacute;n, han dado su conformidad a la DIA del proyecto.</span></p>
+<p><!--   [if gte mso 9]><xml>
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+</xml><![endif]   --><!--   [if gte mso 9]><![endif]   --><!--   [if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-style-parent:"";
+	line-height:115%;
+	font-size:11.0pt;"Calibri","sans-serif";}
+</style>
+<![endif]   --></p>
+</p>
+]]></Documento></Content><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" ID="FIRMA_SEA"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>o6nOMtEg65t1W+3r2Iob0clSXzk=</DigestValue></Reference></SignedInfo><SignatureValue>eD9uMuj8PDO5F4US+Xuknki4jS2NBhTBB6MlMrlVmudPHO8MjIvjg6pNQjnVvFOEyVAmTbOWsUxr
+VaYpjfj5UPTROchbWX1/Ba5+lIfugOFOCUBD+k/zpW2jV87LA1SWM+iV2bz+ojCbMGi/adluKKIF
+UPCjxE4v+twIRYvmVV8bQ5Bz8wD1zX5EvHFHgaYd1iEuzl9WlRyOIvPEH8opvnseKsXXL12Tbe1U
+6g7U96p6A1yY8yt8HAPK3ZSyCm65GuLkEYV2G4/TnZttI/S6rmUeeG6dUml4Xuv8uKan2CocKXqt
+5KNQFTwhExJIAYN5jjko4Kf+h+pFEpzCkRAdJA==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIFqDCCBRGgAwIBAgIQHVRwgLa8kg5XjkbzX7U0YDANBgkqhkiG9w0BAQUFADCB0DEUMBIGA1UE
+ChMLRS1TaWduIFMuQS4xHzAdBgNVBAsTFlZlcmlTaWduIFRydXN0IE5ldHdvcmsxODA2BgNVBAsT
+L1Rlcm1zIG9mIHVzZSBhdCBodHRwczovL3d3dy5lLXNpZ24uY2wvcnBhIChjKTA1MTwwOgYDVQQD
+EzNFLVNpZ24gU0MgQ2xhc3MgMiBDb25zdW1lciBJbmRpdmlkdWFsIFN1YnNjcmliZXIgQ0ExHzAd
+BgkqhkiG9w0BCQEWEGUtc2lnbkBlLXNpZ24uY2wwHhcNMTIxMDMxMDAwMDAwWhcNMTMxMDMxMjM1
+OTU5WjCB+DEwMC4GA1UECxMnVGVybXMgb2YgdXNlIGF0IHd3dy5lLXNpZ24uY2wvcnBhIEMoMDQp
+MSUwIwYDVQQLExxBdXRoZW50aWNhdGVkIGJ5IEUtU2lnbiBTLkEuMScwJQYDVQQLEx5NZW1iZXIs
+IFZlcmlTaWduIFRydXN0IE5ldHdvcmsxGzAZBgNVBAsTEkRpZ2l0YWwgSUQgQ2xhc3MgMjEZMBcG
+A1UECxQQUlVUIC0gMTM1NDgxMzUtMTEbMBkGA1UEAxMSSWduYWNpbyBUb3JvIExhYmJlMR8wHQYJ
+KoZIhvcNAQkBFhBpdG9yb0BzZWEuZ29iLmNsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC
+AQEAiCghir4cR/uWM07ulBRXdVXNX/7DMfw3gF4LD/dAJM+BE6LiiFf/bYsc/LxPRMm9VNC5IVCF
+fxVSmsfMuMVk6mSkn+IukbK643y1r23qBs1TZPT4T46d7HgBa+jt9y53j2RdlrjY6tDkaIC2dHvN
+qN/JEHb3mu4xY9V4VBplbEx+EIh01WdAS08uRH0F7fLUwoVda3HpXyGaUVQxBKo0PSs3c/Y8Fgvc
+UFlQ3r5uOvP9Jsvl59GkPTfwfhZuIlAWSQBOJrKUZ8XHwsogQO/WrsF2iigZUb1di/EO5JQqE9XI
+XbM5jAaQRB+PtZWZF5R802LvMY3mLdN1eiHct+SJ/QIDAQABo4IB0zCCAc8wIwYDVR0RBBwwGqAY
+BggrBgEEAcEBAaAMFgoxMzU0ODEzNS0xMAkGA1UdEwQCMAAwCwYDVR0PBAQDAgWgMIGZBgNVHSAE
+gZEwgY4wgYsGC2CGSAGG+EUBBxcCMHwwMQYIKwYBBQUHAgEWJWh0dHBzOi8vd3d3LmUtc2lnbi5j
+bC9yZXBvc2l0b3Jpby5odG0wRwYIKwYBBQUHAgIwOxo5Q2VydGlmaWNhZG8gcGFyYSB1c28gVHJp
+YnV0YXJpbywgQ29tZXJjaW8sIFBhZ29zIHkgT3Ryb3MuMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKg
+DBYKOTk1NTE3NDAtSzBNBgNVHR8ERjBEMEKgQKA+hjxodHRwOi8vb25zaXRlY3JsLnZlcmlzaWdu
+LmNvbS9FU2lnblNBQ1NDQ2xhc3MyL0xhdGVzdENSTC5jcmwwOwYIKwYBBQUHAQEELzAtMCsGCCsG
+AQUFBzABhh9odHRwOi8vb25zaXRlLW9jc3AudmVyaXNpZ24uY29tMB0GA1UdJQQWMBQGCCsGAQUF
+BwMCBggrBgEFBQcDBDARBglghkgBhvhCAQEEBAMCB4AwEQYKYIZIAYb4RQEGCQQDAQH/MA0GCSqG
+SIb3DQEBBQUAA4GBAH0Mw/mb5GuDUVCpnQHWmsSaMp0oyqztr9dZgkpqiz0FeZIVKUKukQVMhK+3
+HEVXd1RhLkTdNPbYAOKh8Oj96yQeIFqH4h3o5++nx2RB3J+qSlNd+FqkBzAH6VNj/Q53BQCjAATk
+rfX/hcCpH8WpbjD5TA0xH+aPjqoI3b4aJVlW</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>iCghir4cR/uWM07ulBRXdVXNX/7DMfw3gF4LD/dAJM+BE6LiiFf/bYsc/LxPRMm9VNC5IVCFfxVS
+msfMuMVk6mSkn+IukbK643y1r23qBs1TZPT4T46d7HgBa+jt9y53j2RdlrjY6tDkaIC2dHvNqN/J
+EHb3mu4xY9V4VBplbEx+EIh01WdAS08uRH0F7fLUwoVda3HpXyGaUVQxBKo0PSs3c/Y8FgvcUFlQ
+3r5uOvP9Jsvl59GkPTfwfhZuIlAWSQBOJrKUZ8XHwsogQO/WrsF2iigZUb1di/EO5JQqE9XIXbM5
+jAaQRB+PtZWZF5R802LvMY3mLdN1eiHct+SJ/Q==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>o6nOMtEg65t1W+3r2Iob0clSXzk=</DigestValue></Reference><Reference URI="#FIRMA_SEA"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>oSDJQKElF7JfVb2+3hdlQXINC7Y=</DigestValue></Reference></SignedInfo><SignatureValue>ellZvEBT6vLwI3dLq3hQJrjBd3Pb+WCyx9ftbh1fj/knkD0P+8z1umWHFnZomLlSGiyDvI/qz83g
+4vxNs279MnwMtuOcCzwi6ZtNJ+3w+cvK5tBHkyxGMWSecf/VtxYGsylZfttuwFZFpJGAmjyD0JQ7
+XFmTaOgp5P/yIXL549ydX6P0OmZFEL1x24sG3QrpVGe6svNHKBlqDF7KkkYSHvRtUTGrWw0LI4QJ
+P2tqLFztaRiE3609YBAsiuZmTUCEg0eS9sws5RBta52xKLUKYTHmuxps3kJ+OIXtVyvd/ghoRhH9
+k7LJKuz1NpI5f2hqMqT+SwBULglsw3LQyAW2RQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHFTCCBf2gAwIBAgIQBwOpIkXlDNjTKVoiHrZxpzANBgkqhkiG9w0BAQUFADCB6jELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZWZXJpU2lnbiBUcnVzdCBOZXR3
+b3JrMTgwNgYDVQQLEy9UZXJtcyBvZiB1c2UgYXQgaHR0cHM6Ly93d3cuZS1zaWduLmNsL3JwYSAo
+YykwNTFJMEcGA1UEAxNARS1TaWduIENsYXNzIDIgRmlybWEgRWxlY3Ryb25pY2EgQXZhbnphZGEg
+Q29uc3VtZXIgSW5kaXZpZHVhbCBDQTEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAe
+Fw0xMzAxMDgwMDAwMDBaFw0xNDAxMDgyMzU5NTlaMIIBOTELMAkGA1UEBhMCQ0wxCjAIBgNVBAgU
+ATExEDAOBgNVBAcUB0lRVUlRVUUxMDAuBgNVBAsTJ1Rlcm1zIG9mIHVzZSBhdCB3d3cuZS1zaWdu
+LmNsL3JwYSBDKDA1KTElMCMGA1UECxMcQXV0aGVudGljYXRlZCBieSBFLVNpZ24gUy5BLjEnMCUG
+A1UECxMeTWVtYmVyLCBWZXJpU2lnbiBUcnVzdCBOZXR3b3JrMSMwIQYDVQQLExpGaXJtYSBFbGVj
+dHJvbmljYSBBdmFuemFkYTEZMBcGA1UECxQQUlVUIC0gMTMyMTM4MzMtODEpMCcGA1UEAxMgUEFU
+UklDSU8gQUxFSkFORFJPIE1FWkEgR1VFUlJFUk8xHzAdBgkqhkiG9w0BCQEWEHBtZXphQHNlYS5n
+b2IuY2wwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC/UafX7IDJqcUqQWCPzqtOEx+N
+VsD1f57yv8Xskvg6D+sNFRCIP2ytklJiPVl7SOm9Xoqmrw10RE1/eY/qnRIIcoBw9rA4Apl3reRj
+hPQLRDLFuUzcs/mBHIDx1qlYpspie/nIf4lhBj1tyrNQUaLWQYpaPblrsSLiLc7w46vKOxqcnyZ3
+oA2UFg16gDNm7nw0iluj6kXN99/fhoCTAjuHcT9L3w3Cct3Bk6wrKL6WAIM/wY5NRmzDZ1JCJIeH
+vjuVv34gGWgW7b82ITIKYGMBQglIq8K0C7YDKnp9cqROJBoIgiuu96aiTxN8q+cHPFjb+DjYuQR8
+CrpQdtTdF4dFAgMBAAGjggJjMIICXzAjBgNVHREEHDAaoBgGCCsGAQQBwQEBoAwWCjEzMjEzODMz
+LTgwCQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwXwYDVR0fBFgwVjBUoFKgUIZOaHR0cDovL29uc2l0
+ZWNybC52ZXJpc2lnbi5jb20vRVNpZ25TQUZFQUZpcm1hRWxlY3Ryb25pY2FBdmFuemFkYS9MYXRl
+c3RDUkwuY3JsMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTk1NTE3NDAtSzA7BggrBgEFBQcB
+AQQvMC0wKwYIKwYBBQUHMAGGH2h0dHA6Ly9vbnNpdGUtb2NzcC52ZXJpc2lnbi5jb20wggEWBgNV
+HSAEggENMIIBCTCCAQUGC2CGSAGG+EUBBxcCMIH1MDEGCCsGAQUFBwIBFiVodHRwczovL3d3dy5l
+LXNpZ24uY2wvcmVwb3NpdG9yaW8uaHRtMIG/BggrBgEFBQcCAjCBshqBr0NlcnRpZmljYWRvIHBh
+cmEgZmlybWEgZWxlY3Ryb25pY2EgYXZhbnphZGEuIFBTQyBhY3JlZGl0YWRvIHBvciBSZXNvbHVj
+aW9uIEV4ZW50YSBkZSBsYSBTdWJzZWNyZXRhcmlhIGRlIEVjb25vbWlhIGRpc3BvbmlibGUgZW4g
+aHR0cHM6Ly93d3cuZS1zaWduLmNsL3JlcG9zaXRvcmlvL2FjcmVkaXRhY2lvbi8wEQYJYIZIAYb4
+QgEBBAQDAgeAMBEGCmCGSAGG+EUBBgkEAwEB/zAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUH
+AwQwDQYJKoZIhvcNAQEFBQADggEBAEjaj3U3fhRCi2nObu36/F3JvrKRF0mw3j59S9jCTlSl7Ttb
+iMzmXKfnpvB1onjyxPlyydZHvnpLIZrCmMaoRzGOA8MXPHupXxmrH83EdlHixbey4msSsxJLT9Dd
+hLdiHTDctca8LwmDVw3bMxOH6V24RgC8uxGH36KuV5l4cIQdEVSy3x+4FMHmSnYCgtUFQYhAWMzP
+Gskmx9hTHbJV6UqHEX5Z+tWb9j76NIYgfGvs8Clcerc7Ez0DtAqg1DpB25dJ6GJIAhE5QbRNuQGD
+wEr7FOzvzBnHg2GdbnaudY9rk7sRnX+ZU9wnjr10mYgVPPu0ZqVMcAMVl/d5+x2KbI0=</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>v1Gn1+yAyanFKkFgj86rThMfjVbA9X+e8r/F7JL4Og/rDRUQiD9srZJSYj1Ze0jpvV6Kpq8NdERN
+f3mP6p0SCHKAcPawOAKZd63kY4T0C0QyxblM3LP5gRyA8dapWKbKYnv5yH+JYQY9bcqzUFGi1kGK
+Wj25a7Ei4i3O8OOryjsanJ8md6ANlBYNeoAzZu58NIpbo+pFzfff34aAkwI7h3E/S98NwnLdwZOs
+Kyi+lgCDP8GOTUZsw2dSQiSHh747lb9+IBloFu2/NiEyCmBjAUIJSKvCtAu2Ayp6fXKkTiQaCIIr
+rvemok8TfKvnBzxY2/g42LkEfAq6UHbU3ReHRQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature></Document>

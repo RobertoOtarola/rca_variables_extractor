@@ -44,8 +44,8 @@ PROMPT_FILE: Path = PROJECT_ROOT / "prompts" / "extraction_prompt.md"
 # ── Prompts específicos por tecnología ────────────────────────────────────────
 PROMPTS_DIR: Path = PROJECT_ROOT / "prompts"
 TECH_DETECTION_PROMPT: Path = PROMPTS_DIR / "tech_detection_prompt.md"
-PROMPT_EOLICA: Path = PROMPTS_DIR / "extraction_prompt_eolica.md"
-PROMPT_FV: Path = PROMPTS_DIR / "extraction_prompt_fv.md"
+PROMPT_EOLICA: Path = PROMPTS_DIR / "extraction_prompt_eolica_v3.md"
+PROMPT_FV: Path = PROMPTS_DIR / "extraction_prompt_fv_v3.md"
 PROMPT_FALLBACK: Path = PROMPTS_DIR / "extraction_prompt.md"
 TECH_DETECTION_ENABLED: bool = os.getenv("TECH_DETECTION_ENABLED", "true").lower() != "false"
 

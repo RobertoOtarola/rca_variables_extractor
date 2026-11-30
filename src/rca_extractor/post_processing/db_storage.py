@@ -60,9 +60,12 @@ class Project(Base):
     # ── Variables compartidas (prompts específicos) ───────────────────────────
     coordenadas_utm_geograficas_poligono = Column(Text)
     tipo_de_generacion = Column(String)
+    generacion_anual_estimada_gwh_ano_1 = Column(Float)
     uso_de_suelo_previo = Column(String)
     emisiones_gases_nox_co_so2_kg_dia_1 = Column(String)
     ruido_operacion_db_a = Column(Float)
+    consumo_agua_construccion_m3_ano_1 = Column(Float)
+    consumo_agua_operacion_m3_ano_1 = Column(Float)
     efluentes_liquidos_l_dia_1 = Column(Float)
     perdida_suelo_m3 = Column(Float)
     cambio_propiedades_suelo = Column(String)
@@ -117,7 +120,7 @@ class Project(Base):
     tecnologia_detectada = Column(String)
 
     # ── Metadatos de pipeline ─────────────────────────────────────────────────
-    prompt_version = Column(String, nullable=True)  # Diferencia datos extraídos con v1 (genérico) vs v2_eolica, v2_fv
+    prompt_version = Column(String, nullable=True)  # Diferencia datos extraídos con v1 (genérico), v2_* o v3_*
     validation_status = Column(String, default="ok")
     outlier_flags = Column(Integer, default=0)  # nº de flags de outlier
     range_flags = Column(Integer, default=0)  # nº de flags fuera de rango

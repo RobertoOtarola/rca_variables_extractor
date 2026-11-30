@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xml" href="http://seia.sea.gob.cl/externos/generaXsl.php?idDocumento=5762193"?>
+<Document xmlns="http://www.e-seia.cl/seia/" Domain="Conama" Type="DIA">
+ <Signers><Signer><PI Type="Rut">10703354-8</PI></Signer></Signers><Issuer><PI Type="Rut">77009110-1</PI></Issuer><Attributes><Attribute Type="NOMBREFIRMANTE">Ximena Cancino Cepeda</Attribute><Attribute Type="RUTFIRMANTE">10703354-8</Attribute></Attributes><Date>201106291355</Date><Content>
+  <Documento tipo="xml" ID="dia">
+&lt;p&gt;
+&lt;center&gt;
+&lt;h2&gt;Informe Consolidado de la Evaluación de Impacto Ambiental
+   de la Declaración de Impacto Ambiental del Proyecto 
+   &quot;PARQUE FOTOVOLTAICO ATACAMA SOLAR 250 MW &quot;
+   &lt;/h2&gt;
+&lt;/center&gt;
+&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO I. ANTECEDENTES GENERALES DEL PROYECTO&lt;/b&gt;&lt;/p&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;1.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Antecedentes del Titular&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Titular:&lt;/b&gt; ATACAMA SOLAR S.A.&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Rut:&lt;/b&gt; 76.055.134-1&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Domicilio:&lt;/b&gt; Marchant Preira 221 piso 12, Providencia&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Representante Legal:&lt;/b&gt; Rodrigo C&amp;aacute;novas Silva&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Rut:&lt;/b&gt; 7.997.188-K&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Domicilio:&lt;/b&gt; Marchant Pereira 221 piso 12&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Regi&amp;oacute;n: &lt;/b&gt;Regi&amp;oacute;n de Tarapac&amp;aacute;&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul style=&quot;margin-top: 0cm&quot; type=&quot;disc&quot;&gt;
+    &lt;li style=&quot;line-height: normal; color: black&quot;&gt;&lt;b&gt;Comunas: &lt;/b&gt;Pica-Pozo Almonte&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;2.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Tipolog&amp;iacute;a de Proyecto:&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;c-Centrales generadoras de energ&amp;iacute;a mayores a 3 MW&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;3.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Fecha estimada de inicio de ejecuci&amp;oacute;n: &lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;05/05/2011&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;4.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Monto de Inversi&amp;oacute;n:&lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;US$ 773.000.000&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;5.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Vida &amp;uacute;til: &lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;30 a&amp;ntilde;os&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;6.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Mano de Obra&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;p style=&quot;text-align: justify&quot;&gt;
+&lt;table style=&quot;margin: auto auto auto 0.75pt&quot; border=&quot;1&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Etapa&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;N&amp;uacute;mero de Personas&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Construcci&amp;oacute;n&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;100&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Operaci&amp;oacute;n&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;12&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Total&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: #f0f0f0; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 0cm; padding-right: 0cm; border-top: #f0f0f0; border-right: #f0f0f0; padding-top: 0cm&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;112&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/p&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;7.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Localizaci&amp;oacute;n:&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;El proyecto se ejecutar&amp;aacute; en la Regi&amp;oacute;n de Tarapac&amp;aacute;, en la Provincia del Tamarugal, en el l&amp;iacute;mite de las comunas de Pica y Pozo Almonte.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Se encuentra a una distancia promedio de 8 Km del poblado de Matilla, el m&amp;aacute;s cercano al proyecto, a 12 Km de Pica Capital de la comuna Hom&amp;oacute;nima, y a 42 Km de la ciudad de Pozo Almonte, capital de la Provincia.&lt;/span&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;8.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Justificaci&amp;oacute;n de su localizaci&amp;oacute;n: &lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; margin: 0cm 0cm 10pt; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;El Titular ha justificado la localizaci&amp;oacute;n del proyecto en base a:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;&amp;ldquo;Entre los elementos que justifican la localizaci&amp;oacute;n de este proyecto, podemos destacar, que la zona norte del pa&amp;iacute;s es donde existe uno de los niveles de radiaci&amp;oacute;n m&amp;aacute;s altos del mundo, espec&amp;iacute;ficamente entre las Regiones de Arica y Parinacota y &amp;nbsp;la de Coquimbo.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Por otra parte, el &amp;aacute;rea donde se emplaza el proyecto se caracteriza por ser de un desierto total, casi totalmente plano, desprovisto de vegetaci&amp;oacute;n y con ninguna presencia de actividades humanas, ni productivas, ni culturales, por lo tanto, es un sitio apto para darle un uso productivo eficaz y acorde con las nuevas energ&amp;iacute;as limpias.&amp;rdquo;&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;9.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Coordenadas:&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;p style=&quot;text-align: justify&quot;&gt;
+&lt;table style=&quot;border-bottom: medium none; border-left: medium none; margin: auto auto auto 36pt; border-collapse: collapse; border-top: medium none; border-right: medium none&quot; border=&quot;1&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: black 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 47.4pt; padding-right: 5.4pt; border-top: black 1pt solid; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;63&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Punto&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 63.75pt; padding-right: 5.4pt; border-top: black 1pt solid; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;85&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Este&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 70.9pt; padding-right: 5.4pt; border-top: black 1pt solid; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;95&quot;&gt;
+            &lt;div style=&quot;text-align: center; line-height: normal&quot; align=&quot;center&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;Norte&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: black 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 47.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;63&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;A&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 63.75pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;85&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;449386,08&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 70.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;95&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;7733309,11&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: black 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 47.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;63&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;B&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 63.75pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;85&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;449368,83&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 70.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;95&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;7730362,20&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: black 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 47.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;63&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;C&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 63.75pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;85&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;453306,02&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 70.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;95&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;7730356,65&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: black 1pt solid; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 47.4pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;63&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;color: black; font-size: 9pt&quot;&gt;D&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 63.75pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;85&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;453301,99&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+            &lt;td style=&quot;border-bottom: black 1pt solid; border-left: #f0f0f0; padding-bottom: 0cm; background-color: transparent; padding-left: 5.4pt; width: 70.9pt; padding-right: 5.4pt; border-top: #f0f0f0; border-right: black 1pt solid; padding-top: 0cm&quot; valign=&quot;top&quot; width=&quot;95&quot;&gt;
+            &lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 9pt&quot;&gt;7733314,99&lt;/span&gt;&lt;/div&gt;
+            &lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/p&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;10.&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Tipolog&amp;iacute;as Secundarias:&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;b1- L&amp;iacute;neas de transmisi&amp;oacute;n el&amp;eacute;ctrica de alto voltaje&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;br /&gt;
+b2- Subestaciones&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;p -Ejecuci&amp;oacute;n de obras, programas o actividades en parques nacionales, reservas nacionales, monumentos naturales, reservas de zonas v&amp;iacute;rgenes, santuarios de la naturaleza, parques marinos, reservas marinas o en cualesquiera otra &amp;aacute;rea colocada bajo protecci&amp;oacute;n oficial, en los casos en que la legislaci&amp;oacute;n respectiva lo permita.&lt;/span&gt;&lt;/div&gt;
+   &lt;ul&gt;&lt;li&gt;&lt;b&gt;Tipologías Secundarias:&lt;/b&gt;b1-Líneas de transmisión eléctrica de alto voltaje&lt;br /&gt;b2-Subestaciones&lt;br /&gt;p -Ejecución de obras, programas o actividades en parques nacionales, reservas nacionales, monumentos naturales, reservas de zonas vírgenes, santuarios de la naturaleza, parques marinos, reservas marinas o en cualesquiera otra área colocada bajo protección oficial, en los casos en que la legislación respectiva lo permita&lt;br /&gt;&lt;/li&gt;&lt;br /&gt;&lt;/ul&gt;
+
+&lt;p&gt;
+&lt;p style=&quot;text-align: justify&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;11.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Descripci&amp;oacute;n del proyecto&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;El proyecto consistir&amp;aacute; en la construcci&amp;oacute;n, montaje, operaci&amp;oacute;n y mantenimiento de un Parque Solar de 250 MW, sus subestaciones de 23 kV y 220 kV y su respectivo tendido el&amp;eacute;ctrico.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;El Parque Solar&amp;nbsp;se compone de la instalaci&amp;oacute;n de 2.889.000 paneles solares, que estar&amp;aacute;n sobre:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.25pt; margin: 0cm 0cm 0pt 1cm&quot;&gt;&lt;span style=&quot;color: black; font-size: 10pt&quot;&gt;&amp;middot;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;color: black&quot;&gt;10.000 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 118,8 m de largo y 3 m de ancho albergando 2.700.000 m&amp;oacute;dulos fotovoltaicos.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.25pt; margin: 0cm 0cm 0pt 1cm&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.25pt; margin: 0cm 0cm 0pt 1cm&quot;&gt;&lt;span style=&quot;color: black; font-size: 10pt&quot;&gt;&amp;middot;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;color: black&quot;&gt;500 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 95,6 m de largo y 3 m de ancho albergando 108.000 m&amp;oacute;dulos fotovoltaicos.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.25pt; margin: 0cm 0cm 0pt 1cm&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.25pt; margin: 0cm 0cm 0pt 1cm&quot;&gt;&lt;span style=&quot;color: black; font-size: 10pt&quot;&gt;&amp;middot;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;color: black&quot;&gt;500 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 71,27 m de largo y 3 m de ancho albergando 81.000 m&amp;oacute;dulos fotovoltaicos.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 144pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;El Parque contar&amp;aacute; con una potencia nominal total de 250 MW, &amp;nbsp;la energ&amp;iacute;a generada se evacuar&amp;aacute; por una L&amp;iacute;nea de Transmisi&amp;oacute;n en doble circuito de 220 kV de tensi&amp;oacute;n y de 40 km de largo, que entregar&amp;aacute; esta energ&amp;iacute;a al Sistema Interconectado del Norte Grande (SING), a trav&amp;eacute;s de la Subestaci&amp;oacute;n Lagunas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El Parque Solar estar&amp;aacute; constituido por 250 generadores fotovoltaicos. Cada generador, consiste en un centro de transformaci&amp;oacute;n de 1250 kVA, dos inversores de 500 kW, 40 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 118,8 m de largo y 3 m de ancho que albergar&amp;aacute; 10.800 m&amp;oacute;dulos fotovoltaicos, 2 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 95,6 m de largo y 3 m de ancho que albergar&amp;aacute; 432 m&amp;oacute;dulos fotovoltaicos y 2 estructuras fijas hincadas de 21&amp;ordm; de inclinaci&amp;oacute;n de dimensiones 71,27 m de largo y 3 m de ancho que albergar&amp;aacute; 324 m&amp;oacute;dulos fotovoltaicos.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -35.45pt; margin: 0cm 0cm 0pt 35.45pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Desarrollo del Proyecto&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 54pt&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El proyecto considera 3 etapas:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Etapa Experimental: &lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Establece la generaci&amp;oacute;n de 100 kW de energ&amp;iacute;a el&amp;eacute;ctrica, y su construcci&amp;oacute;n tendr&amp;aacute; una duraci&amp;oacute;n de 6 meses. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Fase 3 MW: &lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Su etapa de construcci&amp;oacute;n tiene una duraci&amp;oacute;n de 9 meses. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Fase 246 MW: &lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Su etapa de construcci&amp;oacute;n tiene una duraci&amp;oacute;n de 4 a&amp;ntilde;os y 6 meses y se plantea construir 50 MW cada a&amp;ntilde;o.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;La planta fotovoltaica se construir&amp;aacute; en un terreno de 1.000 ha. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.1.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Paneles Fotovoltaicos&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los paneles fotovoltaicos tienen una longitud de 1300 mm y un ancho de 1.100 mm. Se utilizar&amp;aacute;n paneles solares modelo Gadir a-SI.90 de la firma GADIR SOLAR (o cualquier otro de similares caracter&amp;iacute;sticas y calidad existente en el mercado). &amp;Eacute;stos se sustentan sobre m&amp;oacute;dulos met&amp;aacute;licos.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Cada dos pilares, se colocaran seis paneles, dos a lo largo (2,63 metros), y tres a lo ancho (3 metros).&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los pilares de la estructura ser&amp;aacute;n enterrados en el terreno, con dos metros de profundidad y a un metro de separaci&amp;oacute;n de la superficie del terreno.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.2.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Inversores&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los inversores que se prev&amp;eacute; instalar ser&amp;aacute;n los modelos Sunny Central 500 HE -11fabricado por SMA (u otro fabricante que cumpla con normativa internacional) o de similares caracter&amp;iacute;sticas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El inversor, adem&amp;aacute;s contar&amp;aacute; con las siguientes funciones:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Seguimiento del punto de m&amp;aacute;xima potencia MPPT (Maximum Power Point Tracker) de las ramas fotovoltaicas. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Interruptor autom&amp;aacute;tico de la interconexi&amp;oacute;n para la desconexi&amp;oacute;n-conexi&amp;oacute;n autom&amp;aacute;tica de la instalaci&amp;oacute;n fotovoltaica en caso de p&amp;eacute;rdida de tensi&amp;oacute;n o frecuencia de la red, protecci&amp;oacute;n anti-isla.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Protecci&amp;oacute;n para interconexi&amp;oacute;n de m&amp;aacute;xima y minina frecuencia (51 y 49 Hz, respectivamente) y de m&amp;aacute;xima y m&amp;iacute;nima tensi&amp;oacute;n (1,1 y 0,85 Um, respectivamente). El inversor se desconectar&amp;aacute; autom&amp;aacute;ticamente de la red, en el caso en que la tensi&amp;oacute;n de salida o la frecuencia est&amp;eacute;n fuera de rango, realiz&amp;aacute;ndose la conexi&amp;oacute;n de forma autom&amp;aacute;tica una vez restablecido el valor de la tensi&amp;oacute;n o frecuencia. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;En periodos nocturnos el inversor estar&amp;aacute; en situaci&amp;oacute;n de stand-by o espera de las condiciones de radiaci&amp;oacute;n que hagan que la potencia de entrada de los m&amp;oacute;dulos supere el umbral de m&amp;iacute;nima potencia a partir del cual se conectar&amp;aacute; autom&amp;aacute;ticamente para inyectar corriente a la red. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -21.3pt; margin: 0cm 0cm 0pt 21.3pt&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La incorporaci&amp;oacute;n de un transformador de AC de aislamiento galv&amp;aacute;nico no ser&amp;aacute; necesario al estar integrado inversor y transformador en la estaci&amp;oacute;n de media tensi&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.3.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Instalaci&amp;oacute;n de edificaciones&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los edificios a instalar en la planta fotovoltaica, son las Estaciones de Media Tensi&amp;oacute;n, los Centros de Transformaci&amp;oacute;n de Servicios Auxiliares, la Subestaci&amp;oacute;n El&amp;eacute;ctrica (sala de celdas, sala de control y zona de transformador), la oficina o unidad de control y la zona de acopio de material de construcci&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La instalaci&amp;oacute;n de estos edificios prefabricados se realizar&amp;aacute; mediante la utilizaci&amp;oacute;n de la misma gr&amp;uacute;a que se utilizar&amp;aacute; para el montaje de los paneles fotovoltaicos, la cual montar&amp;aacute; cada edificio sobre las bases previamente construidas. De igual forma, si se presentan condiciones adversas de viento, se proceder&amp;aacute; a la utilizaci&amp;oacute;n de una gr&amp;uacute;a de mayor tonelaje.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.4.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Sala de control y subestaci&amp;oacute;n el&amp;eacute;ctrica&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El proyecto considera instalar dos Subestaciones El&amp;eacute;ctricas (SS/E) de un nivel de tensi&amp;oacute;n de 23 [kV] para la primera etapa del proyecto y otra de 220 [kV] para el resto de las etapas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.5.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Subestaci&amp;oacute;n El&amp;eacute;ctrica 23 kV&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La S/E 23 [kV], estar&amp;aacute; constituida con barra &amp;uacute;nica, un (1) Transformador de Poder de una potencia de 3,5 MVA con una relaci&amp;oacute;n de transformaci&amp;oacute;n de 23/0,4 [kV].&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Adem&amp;aacute;s se incorporar&amp;aacute; un pa&amp;ntilde;o para la l&amp;iacute;nea a&amp;eacute;rea de transmisi&amp;oacute;n que conectar&amp;aacute; la Subestaci&amp;oacute;n con Alimentador PICA, propiedad de ELIQSA, instalaciones que permitir&amp;aacute;n la evacuaci&amp;oacute;n de la energ&amp;iacute;a generada por el Parque Solar.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Para efecto de registro y medida de la energ&amp;iacute;a se dispondr&amp;aacute; de equipos de medida como transformadores de corriente y potencial. Adem&amp;aacute;s se contemplan equipos de maniobras como desconectadores e interruptores.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El elemento aislante y refrigerante ser&amp;aacute; aceite mineral, que forma parte de la tecnolog&amp;iacute;a tradicional existente. Adicionalmente, el transformador tendr&amp;aacute; construida una piscina contenedora de aceite capaz de soportar todo el volumen de este aislante ante cualquier derrame.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Transformador de Poder&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El transformador ser&amp;aacute; trif&amp;aacute;sico de 3,5 MVA de potencia, 23/0,4 [kV]. El aceite del transformador cumple no contiene PCBs.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El sistema de preservaci&amp;oacute;n del aceite es por medio de un tanque sellado para protegerlo de la atm&amp;oacute;sfera.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.6.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Subestaci&amp;oacute;n El&amp;eacute;ctrica 220 kV&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La S/E 220 [kV], estar&amp;aacute; constituida con barra &amp;uacute;nica, dos (2) Transformadores de Poder de una potencia de 290 MVA con una relaci&amp;oacute;n de transformaci&amp;oacute;n de 220/23 [kV], dos transformadores para servicios auxiliares con una relaci&amp;oacute;n de transformaci&amp;oacute;n 23/0,4 [kV].&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La subestaci&amp;oacute;n contempla una superficie de 0,5996 [ha]. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Para efecto de registro y medida de la energ&amp;iacute;a, cada pa&amp;ntilde;o dispondr&amp;aacute; de equipos de medida como transformadores de corriente y potencial con aislaci&amp;oacute;n interna de aceite y exterior de loza. Adem&amp;aacute;s se contemplan equipos de maniobras como desconectadores e interruptores de poder con aislaci&amp;oacute;n interna de gas SF6 (hexafluoruro de azufre).&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los interruptores de poder en alta y algunos en media tensi&amp;oacute;n que se utilizar&amp;aacute;n en la subestaci&amp;oacute;n contendr&amp;aacute;n hexafluoruro de azufre (SF6). El gas SF6 utilizados en estos equipos cumple las funciones de aislante el&amp;eacute;ctrico y es utilizado para extinguir el arco el&amp;eacute;ctrico producido en las condiciones de apertura con corriente de cargo o de falla. Las caracter&amp;iacute;sticas generales de este gas son las siguientes:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;Es incoloro, inodoro, no inflamable y no t&amp;oacute;xico.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;Qu&amp;iacute;micamente estable en condiciones normales.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;&amp;bull;Excelentes propiedades diel&amp;eacute;ctricas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;El elemento aislante y refrigerante ser&amp;aacute; aceite mineral que forma parte de la tecnolog&amp;iacute;a tradicional existente. Adicionalmente, el Transformador tendr&amp;aacute; construida una piscina contenedora de aceite capaz de soportar todo el volumen de este aislante ante cualquier derrame.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los equipos de maniobra estar&amp;aacute;n soportados por una estructura de acero galvanizada y empotrada sobre una fundaci&amp;oacute;n de hormig&amp;oacute;n. El terreno de la subestaci&amp;oacute;n estar&amp;aacute; cubierto con gravilla como medio aislante para el personal que transite en el interior de este recinto.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Sistema de Interconexi&amp;oacute;n&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La interconexi&amp;oacute;n de la nueva subestaci&amp;oacute;n Atacama Solar con el SING, se realizar&amp;aacute; por medio de una l&amp;iacute;nea que la interconectar&amp;aacute; a la S/E Lagunas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Por otra parte, la subestaci&amp;oacute;n Atacama Solar estar&amp;aacute; constituida adicionalmente por otros pa&amp;ntilde;os de l&amp;iacute;nea en 23 [kV], los cuales tendr&amp;aacute;n como objetivo recibir la energ&amp;iacute;a proveniente de las celdas fotovoltaicas.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Transformadores de Poder&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Los transformadores ser&amp;aacute;n trif&amp;aacute;sico de 290 MVA de potencia, 220/23 [kV]. El aceite del transformador no contiene PCBs. El sistema de preservaci&amp;oacute;n del aceite es por medio de un tanque sellado para protegerlo de la atm&amp;oacute;sfera.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Transformadores de Servicios Auxiliares&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Para respaldo de servicios auxiliares la subestaci&amp;oacute;n contar&amp;aacute; con un grupo electr&amp;oacute;geno de 380 Volt y una potencia de generaci&amp;oacute;n de 100 kVA., cuya fuente de ignici&amp;oacute;n y combusti&amp;oacute;n ser&amp;aacute; petr&amp;oacute;leo diesel. El estanque de almacenamiento de combustible tendr&amp;aacute; una pileta en caso de derrame, la que estar&amp;aacute; adecuada para sostener el total de combustible en caso de filtraci&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.1.7.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;L&amp;iacute;nea A&amp;eacute;rea de 220 [kV]&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;La l&amp;iacute;nea de transmisi&amp;oacute;n de tensi&amp;oacute;n de 2x220 KV tendr&amp;aacute; 40 km de longitud, va desde la subestaci&amp;oacute;n Atacama Solar hacia el Oeste, hasta la altura de Pintado, bordeando la ruta que une la localidad de Matilla con la Ruta 5 norte. Desde all&amp;iacute; se dirige hacia el sur hasta la subestaci&amp;oacute;n Lagunas, donde se entregar&amp;aacute; la energ&amp;iacute;a al sistema interconectado Norte Grande.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Parte del tramo de la servidumbre que contempla el proyecto para la L&amp;iacute;nea de Alta Tensi&amp;oacute;n entre la Subestaci&amp;oacute;n Atacama Solar proyectada y la Subestaci&amp;oacute;n Lagunas, se sit&amp;uacute;a al interior de los terrenos que conforman el Lote N&amp;ordm; 3 de la Reserva Nacional Pampa del Tamarugal. Sin embargo, no existen ejemplares de Prosopis Tamarugo en el trazado de la l&amp;iacute;nea de transmisi&amp;oacute;n, encontr&amp;aacute;ndose el individuo m&amp;aacute;s pr&amp;oacute;ximo a una distancia de 62 m, en tanto que los otros tamarugos se sit&amp;uacute;an a m&amp;aacute;s de 200 m del eje del trazado.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -35.45pt; margin: 0cm 0cm 0pt 35.45pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.2.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Patrimonio Cultural&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Respecto del Patrimonio Arqueol&amp;oacute;gico, s&lt;/span&gt;&lt;span style=&quot;color: black&quot;&gt;i bien el trazado de la l&amp;iacute;nea de transmisi&amp;oacute;n se aleja hacia el Este en el sector adyacente a las ruinas de la Ex oficina Salitrera Victoria, dada la alta sensibilidad arqueol&amp;oacute;gica del sector, durante la implementaci&amp;oacute;n de las torres N&amp;ordm; 80, 81, 82, 83, 84, 85, 86 y 87 de la l&amp;iacute;nea de transmisi&amp;oacute;n se implementar&amp;aacute; un monitoreo arqueol&amp;oacute;gico permanente, el cual deber&amp;aacute; ser realizado por un arque&amp;oacute;logo o Licenciado en Arqueolog&amp;iacute;a de manera de prevenir la alteraci&amp;oacute;n de cualquier vestigio arqueol&amp;oacute;gico&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -35.45pt; margin: 0cm 0cm 0pt 35.45pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;11.3.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;font-size: 11.5pt&quot;&gt;Principales Emisiones, Descargas y Residuos del Proyecto&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;11.3.1.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Emisiones a la atm&amp;oacute;sfera&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Etapa de Construcci&amp;oacute;n&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Durante la etapa de construcci&amp;oacute;n, las principales emisiones a la atm&amp;oacute;sfera corresponder&amp;aacute;n al material particulado o polvo suspendido producto de los movimientos de tierra relacionados con excavaciones, carga, descarga y transporte de materiales inertes. Adem&amp;aacute;s se generar&amp;aacute;n emisiones provenientes del tr&amp;aacute;nsito de camiones, veh&amp;iacute;culos y funcionamiento de maquinaria en los frentes de trabajo, como CO y NOx.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc259458282&quot;&gt;&amp;nbsp;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Etapa Operaci&amp;oacute;n&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;No se prev&amp;eacute;n emisiones durante la etapa de operaci&amp;oacute;n, salvo las propias del tr&amp;aacute;nsito en el sector.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;11.3.2.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Emisiones de ruido&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Etapa de Construcci&amp;oacute;n&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Durante la construcci&amp;oacute;n del Proyecto las fuentes sonoras de mayor impacto ac&amp;uacute;stico estar&amp;aacute;n asociadas, principalmente, a las obras civiles diurnas necesarias para la construcci&amp;oacute;n de la L&amp;iacute;nea de Transmisi&amp;oacute;n, esto es la instalaci&amp;oacute;n de estructuras met&amp;aacute;licas (torres) que sostengan los seis conductores el&amp;eacute;ctricos y sus respectivas estructuras de fijaci&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Etapa Operaci&amp;oacute;n&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;La etapa de operaci&amp;oacute;n de este Proyecto no implicar&amp;aacute; un incremento en el nivel de ruido de fondo diurno y nocturno sobre los sectores evaluados.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;11.3.3.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Descargas de efluentes l&amp;iacute;quidos&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Etapa de Construcci&amp;oacute;n&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Durante la construcci&amp;oacute;n del Parque Solar, el suministro de agua potable para el consumo de los trabajadores ser&amp;aacute; por medio de bidones herm&amp;eacute;ticamente cerrados, transportados desde locales comerciales pr&amp;oacute;ximos al lugar de trabajo.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Para la disposici&amp;oacute;n{on de las aguas servidas, se instalar&amp;aacute; ba&amp;ntilde;os qu&amp;iacute;micos que ser&amp;aacute;n instalados y manipulados por empresa autorizada.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; text-indent: -36pt; margin: 0cm 0cm 0pt 36pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Etapa Operaci&amp;oacute;n&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Durante la etapa de operaci&amp;oacute;n, el parque contar&amp;aacute; con ba&amp;ntilde;os habilitados en la subestaci&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;11.3.4.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Residuos s&amp;oacute;lidos&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Residuos dom&amp;eacute;sticos: Los residuos dom&amp;eacute;sticos generados ser&amp;aacute;n almacenados temporalmente en contenedores marcados como &amp;ldquo;Basura Dom&amp;eacute;stica&amp;rdquo;, los cuales ser&amp;aacute;n retirados peri&amp;oacute;dicamente por los contratistas y enviados a sitios autorizados para su disposici&amp;oacute;n final.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Residuos Industriales no peligrosos: Los restos de madera generados en terreno, bodegas u otras &amp;aacute;reas, ser&amp;aacute; seleccionada seg&amp;uacute;n su posibilidad de reutilizaci&amp;oacute;n. La madera que pueda ser reutilizada ser&amp;aacute; acopiada en forma ordenada y embalada para su posterior uso en la obra. El resto, ser&amp;aacute; llevado al patio de salvataje de la instalaci&amp;oacute;n de faena, desde donde ser&amp;aacute; retirado por una empresa autorizada y dispuesto en un botadero autorizado para estos fines. Respecto a lo restos de fierro generados, aquellos considerados como reciclables ser&amp;aacute;n depositados en contenedores de la instalaci&amp;oacute;n de faena para luego ser entregado a una empresa autorizada y certificada que se dedique al reciclado de fierro o para su disposici&amp;oacute;n final en lugares autorizados.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Residuos Peligrosos: Estos ser&amp;aacute;n almacenados y trasladados a disposici&amp;oacute;n final conforme a la legislaci&amp;oacute;n sanitaria vigente D.S. 148/03 &amp;ldquo;Reglamento Sanitario Sobre Manejo de Residuos Peligrosos&amp;rdquo;. &lt;/span&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; text-indent: -42.55pt; margin: 0cm 0cm 0pt 42.55pt&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;11.3.5.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black&quot;&gt;Generaci&amp;oacute;n de energ&amp;iacute;a&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;A trav&amp;eacute;s de este proyecto, incluidas sus obras y/o acciones asociadas, no se generar&amp;aacute;n energ&amp;iacute;as adicionales a las producidas por el parque generador.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -18.7pt; margin: 0cm 0cm 0pt 18.7pt; layout-grid-mode: char&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;12.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/b&gt;&lt;b&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Objetivo&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;line-height: normal; margin: 0cm 0cm 0pt 36pt&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;El Proyecto tiene por objeto la generaci&amp;oacute;n de energ&amp;iacute;a el&amp;eacute;ctrica a partir de la energ&amp;iacute;a del sol. &lt;/span&gt;&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p&gt;&lt;b&gt;CAP&amp;Iacute;TULO II. ANTECEDENTES DEL PROCESO DE EVALUACI&amp;Oacute;N DE IMPACTO AMBIENTAL&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;2.1. S&amp;iacute;ntesis Cronol&amp;oacute;gica de las Etapas de la Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Declaraci&amp;oacute;n de impacto ambiental (DIA) S/N&lt;br /&gt;
+&lt;i&gt;Por ATACAMA SOLAR S.A., con fecha 02/02/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Test de admisi&amp;oacute;n S/N&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 09/02/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Oficio solicitud de evaluaci&amp;oacute;n DIA N&amp;ordm;50&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 09/02/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones a la DIA (ICSARA) N&amp;ordm;100&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 18/03/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Adenda S/N&lt;br /&gt;
+&lt;i&gt;Por ATACAMA SOLAR S.A., con fecha 15/04/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Solicitud de evaluaci&amp;oacute;n de adenda N&amp;ordm;139&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 18/04/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Adenda S/N&lt;br /&gt;
+&lt;i&gt;Por ATACAMA SOLAR S.A., con fecha 06/06/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Solicitud de evaluaci&amp;oacute;n de adenda N&amp;ordm;185&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 06/06/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Resoluci&amp;oacute;n de ampliaci&amp;oacute;n de plazo N&amp;ordm;53&lt;br /&gt;
+&lt;i&gt;Por Servicio Evaluaci&amp;oacute;n Ambiental, I Regi&amp;oacute;n de Tarapaca, con fecha 20/06/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;2.2. Referencia a los Informes de los Organismos de la Administraci&amp;oacute;n del Estado con competencia ambiental que participaron de la Evaluaci&amp;oacute;n Ambiental del Proyecto.&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify&quot;&gt;Oficio N&amp;ordm;371 sobre la DIA, &lt;i&gt;por SEREMI de Bienes Nacionales, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 17/02/2011&lt;/i&gt;; Oficio N&amp;ordm;155 sobre la DIA, &lt;i&gt;por SEREMI de Vivienda y Urbanismo, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/02/2011&lt;/i&gt;; Oficio N&amp;ordm;334 sobre la DIA, &lt;i&gt;por SEREMI Energ&amp;iacute;a Tarapac&amp;aacute;, con fecha 25/02/2011&lt;/i&gt;; Oficio N&amp;ordm;1055 sobre la DIA, &lt;i&gt;por Consejo de Monumentos Nacionales, con fecha 28/02/2011&lt;/i&gt;; Oficio N&amp;ordm;047 sobre la DIA, &lt;i&gt;por Direcci&amp;oacute;n Regional de Turismo, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 01/03/2011&lt;/i&gt;; Oficio N&amp;ordm;009/2011 sobre la DIA, &lt;i&gt;por Direcci&amp;oacute;n Regional de Vialidad, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 01/03/2011&lt;/i&gt;; Oficio N&amp;ordm;55 sobre la DIA, &lt;i&gt;por Direcci&amp;oacute;n Regional, CONAF, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 01/03/2011&lt;/i&gt;; Oficio N&amp;ordm;101 sobre la DIA, &lt;i&gt;por SEREMI de Agricultura, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;; Oficio N&amp;ordm;40 sobre la DIA, &lt;i&gt;por Direcci&amp;oacute;n Regional de Aguas, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;; Oficio N&amp;ordm;132 sobre la DIA, &lt;i&gt;por Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;; Oficio N&amp;ordm;54 sobre la DIA, &lt;i&gt;por SEREMI del Medio Ambiente, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;; Oficio N&amp;ordm;080 sobre la DIA, &lt;i&gt;por Corporaci&amp;oacute;n Nacional de Desarrollo Indigena, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;; Oficio N&amp;ordm;334 sobre la DIA, &lt;i&gt;por SEREMI de Salud, Regi&amp;oacute;n de Tarapaca, con fecha 08/03/2011&lt;/i&gt;; Oficio N&amp;ordm;0192 sobre la DIA, &lt;i&gt;por Ilustre Municipalidad de Pica, con fecha 08/03/2011&lt;/i&gt;; Oficio N&amp;ordm;244 sobre la DIA, &lt;i&gt;por SEREMI de Transportes y Telecomunicaciones, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 18/03/2011&lt;/i&gt;; Oficio N&amp;ordm;66 sobre la Adenda 1, &lt;i&gt;por Direcci&amp;oacute;n Regional de Aguas, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 21/04/2011&lt;/i&gt;; Oficio N&amp;ordm;188 sobre la Adenda 1, &lt;i&gt;por SEREMI de Agricultura, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/04/2011&lt;/i&gt;; Oficio N&amp;ordm;110 sobre la Adenda 1, &lt;i&gt;por SEREMI del Medio Ambiente, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/04/2011&lt;/i&gt;; Oficio N&amp;ordm;075 sobre la Adenda 1, &lt;i&gt;por Direcci&amp;oacute;n Regional de Turismo, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/04/2011&lt;/i&gt;; Oficio N&amp;ordm;221 sobre la Adenda 1, &lt;i&gt;por Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/04/2011&lt;/i&gt;; Oficio N&amp;ordm;158 sobre la Adenda 1, &lt;i&gt;por Corporaci&amp;oacute;n Nacional de Desarrollo Indigena, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 26/04/2011&lt;/i&gt;; Oficio N&amp;ordm;023/2011 sobre la Adenda 1, &lt;i&gt;por Direcci&amp;oacute;n Regional de Vialidad, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 26/04/2011&lt;/i&gt;; Oficio N&amp;ordm;716 sobre la Adenda 1, &lt;i&gt;por SEREMI de Salud, Regi&amp;oacute;n de Tarapaca, con fecha 26/04/2011&lt;/i&gt;; Oficio N&amp;ordm;5-EA/2011 sobre la Adenda 1, &lt;i&gt;por Direcci&amp;oacute;n Regional, CONAF, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 26/04/2011&lt;/i&gt;; Oficio N&amp;ordm;2288 sobre la Adenda 1, &lt;i&gt;por Consejo de Monumentos Nacionales, con fecha 29/04/2011&lt;/i&gt;; Oficio N&amp;ordm;397 sobre la Adenda 1, &lt;i&gt;por Ilustre Municipalidad de Pica, con fecha 16/05/2011&lt;/i&gt;; Oficio N&amp;ordm;474 sobre la Adenda 2, &lt;i&gt;por Ilustre Municipalidad de Pica, con fecha 14/06/2011&lt;/i&gt;; Oficio N&amp;ordm;259 sobre la Adenda 2, &lt;i&gt;por Corporaci&amp;oacute;n Nacional de Desarrollo Indigena, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 20/06/2011&lt;/i&gt;; Oficio N&amp;ordm;3180 sobre la Adenda 2, &lt;i&gt;por Consejo de Monumentos Nacionales, con fecha 21/06/2011&lt;/i&gt;;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;2.3. Constituci&amp;oacute;n y funcionamiento del Comit&amp;eacute; Revisor.&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;En la Evaluaci&amp;oacute;n de la Declaraci&amp;oacute;n de Impacto Ambiental del proyecto &apos;PARQUE FOTOVOLTAICO ATACAMA SOLAR 250 MW &apos;, han sido invitados a participar,&amp;nbsp; los siguientes &amp;oacute;rganos de la administraci&amp;oacute;n del Estado, con competencia ambiental:&lt;/p&gt;
+&lt;p&gt;Corporaci&amp;oacute;n Nacional de Desarrollo Indigena, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional de Aguas, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional de Turismo, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional de Vialidad, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional, CONAF, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional, SEC, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Direcci&amp;oacute;n Regional, SERNAGEOMIN, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Gobernaci&amp;oacute;n Provincial del Tamarugal&lt;br /&gt;
+Gobierno Regional, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Ilustre Municipalidad de Pica&lt;br /&gt;
+Ilustre Municipalidad de Pozo Almonte&lt;br /&gt;
+SEREMI Energ&amp;iacute;a Tarapac&amp;aacute;&lt;br /&gt;
+SEREMI de Agricultura, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+SEREMI de Bienes Nacionales, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+SEREMI de Salud, Regi&amp;oacute;n de Tarapaca&lt;br /&gt;
+SEREMI de Transportes y Telecomunicaciones, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+SEREMI de Vivienda y Urbanismo, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+SEREMI del Medio Ambiente, Regi&amp;oacute;n de Tarapac&amp;aacute;&lt;br /&gt;
+Consejo de Monumentos Nacionales&lt;br /&gt;
+&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Se excluyeron de participar en la evaluaci&amp;oacute;n del proyecto &apos;PARQUE FOTOVOLTAICO ATACAMA SOLAR 250 MW &apos; realizando un oficio de no participaci&amp;oacute;n en la evaluaci&amp;oacute;n, los siguientes servicios:&lt;/p&gt;
+&lt;p&gt;Oficio no participaci&amp;oacute;n en la evaluaci&amp;oacute;n N&amp;ordm;182&lt;br /&gt;
+&lt;i&gt;Por Direcci&amp;oacute;n Regional, SERNAGEOMIN, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 25/02/2011&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Oficio no participaci&amp;oacute;n en la evaluaci&amp;oacute;n N&amp;ordm;0171&lt;br /&gt;
+&lt;i&gt;Por Direcci&amp;oacute;n Regional, SEC, Regi&amp;oacute;n de Tarapac&amp;aacute;, con fecha 02/03/2011&lt;/i&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO III. CONCLUSIONES RESPECTO DEL CUMPLIMIENTO DE LA NORMATIVA DE CAR&amp;Aacute;CTER AMBIENTAL APLICABLE Y A LA PERTINENCIA DE REALIZAR UNA DECLARACI&amp;Oacute;N DE IMPACTO AMBIENTAL DE ACUERDO A LO ESTABLECIDO EN EL ART&amp;Iacute;CULO 11 DE LA LEY 19.300&lt;/b&gt;&lt;/p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;3.1. Conclusiones respecto a la normativa ambiental aplicable al proyecto o actividad.&lt;/b&gt;&lt;/p&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;Al proyecto le es aplicable la siguiente normativa:&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc495582136&quot;&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.1.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Aire&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.S. N&amp;deg; 55/94, Ministerio de Transporte y Telecomunicaciones. Establece las Normas de Emisi&amp;oacute;n a Veh&amp;iacute;culos Motorizados Pesados.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; layout-grid-mode: char&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.F.L. N&amp;ordm; 725 de 1967, C&amp;oacute;digo Sanitario Ministerio de Salud&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.S. N&amp;deg; 75/87 Ministerio de Transporte y Telecomunicaciones.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo 144/61 Establece Normas para Evitar Emanaciones o Contaminantes de cualquier Naturaleza Ministerio Salud.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.S. N&amp;ordm; 59, Establece Norma de Calidad Primaria para Material Particulado Respirable PM10.Ministerio&amp;nbsp;Secretar&amp;iacute;a General de la Presidencia&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo N&amp;ordm; 47, Fija Nuevo Texto de la Ordenanza General de Urbanismo y Construcciones, Ministerio de Vivienda y Urbanismo.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc84423721&quot;&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.2.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Ruido&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo 146, Reglamento Sobre Niveles M&amp;aacute;ximos Permisibles de Ruidos Molestos Generados por Fuentes Fijas. Ministerio Secretar&amp;iacute;a General de la Presidencia&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo N&amp;ordm; 594.&amp;nbsp;Aprueba Reglamento Sobre Condiciones Sanitarias y Ambientales B&amp;aacute;sicas en los Lugares de Trabajo. Ministerio de Salud&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc150825081&quot;&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.3.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Condiciones Sanitarias en Lugares de Trabajo&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo N&amp;ordm; 594.&amp;nbsp;Aprueba Reglamento Sobre Condiciones Sanitarias y Ambientales B&amp;aacute;sicas en los Lugares de Trabajo. Ministerio de Salud&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;3.1.4.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Patrimonio Cultural&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Ley N&amp;ordm; 17.288 de 1970, sobre Monumentos Nacionales Ministerio de Educaci&amp;oacute;n&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc150825083&quot;&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.5.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Fauna&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;, Vegetaci&amp;oacute;n y Flora.&lt;/span&gt;&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Ley N&amp;deg; 19.473/1996 Ministerio de Agricultura&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Resoluci&amp;oacute;n SAG N&amp;deg; 223 del 23 de Enero de 1995, en caso de implementar un programa de control de roedores plaga, y de requerir aplicar productos anticoagulantes, sin perjuicio de la dem&amp;aacute;s normativa vigente que se deba cumplir en la materia.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;a name=&quot;_Toc259458300&quot;&gt;&amp;nbsp;&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.6.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Vialidad y transporte&lt;/span&gt;&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto con Fuerza de Ley N&amp;ordm; 850/98, Ministerio de Obras P&amp;uacute;blicas&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;3.1.7.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Seguridad en instalaciones de combustibles l&amp;iacute;quidos y sus operaciones&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.S. N&amp;deg; 160 de 2008, del Ministerio de Econom&amp;iacute;a, Fomento y Reconstrucci&amp;oacute;n, &amp;ldquo;Reglamento de Seguridad para las Instalaciones y Operaciones de Producci&amp;oacute;n y Refinaci&amp;oacute;n, Transporte, Almacenamiento, Distribuci&amp;oacute;n y Abastecimiento de Combustibles L&amp;iacute;quidos&amp;rdquo;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc150825085&quot;&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.8.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Residuos &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.F.L. N&amp;ordm;725 de 1967, C&amp;oacute;digo Sanitario Ministerio de Salud&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;DS 148/2003 Aprueba Reglamento Sanitario sobre Manejo de Residuos Peligrosos. Ministerio de Salud.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-indent: -36pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt;&lt;a name=&quot;_Toc150825086&quot;&gt;&lt;span&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;&lt;span&gt;3.1.9.&lt;span style=&quot;font: 7pt &apos;Times New Roman&apos;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;Agua Potable&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Decreto Supremo N&amp;ordm; 594 de 1999, Aprueba Reglamento Sobre Condiciones Sanitarias y Ambientales B&amp;aacute;sicas en los Lugares de Trabajo. Ministerio de Salud&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;D.F.L. N&amp;ordm; 1.122 Aprueba C&amp;oacute;digo de Aguas. Ministerio de Justicia.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal; text-indent: -18pt; margin: 0cm 0cm 0pt 36pt&quot;&gt;Norma Chilena N&amp;ordm; 409. Establece Requisitos f&amp;iacute;sicos, qu&amp;iacute;micos, radioactivos y bacteriol&amp;oacute;gicos para el Agua Potable. Ministerio de Salud.&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;3.2. Conclusiones respecto a los efectos, caracter&amp;iacute;sticas y circunstancias establecidos en el art&amp;iacute;culo 11 de la ley 19.300.&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify&quot; class=&quot;texto&quot;&gt;&lt;span style=&quot;color: black; font-size: 11pt&quot;&gt;El presente proyecto no genera ni presenta ninguno de los efectos, caracter&amp;iacute;sticas y circunstancias establecidos en el art&amp;iacute;culo 11 de la ley 19.300.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO IV. INDICACI&amp;Oacute;N DE LOS PERMISOS AMBIENTALES SECTORIALES ASOCIADOS AL PROYECTO&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify; margin: auto 0cm&quot; class=&quot;texto&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Arial&amp;quot;,&amp;quot;sans-serif&amp;quot;; color: black; font-size: 11pt&quot;&gt;Al proyecto le son aplicables los Permisos Ambientales Sectoriales estipulados en los art&amp;iacute;culo N&amp;ordm; 91, 94, 96 y 99 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;/p&gt;
+
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO VII. RELACION ENTRE EL PROYECTO Y POLITICAS, PLANES Y PROGRAMAS DE DESARROLLO REGIONAL&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify&quot; class=&quot;texto&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Al respecto, el titular ha se&amp;ntilde;alado, entre otros, lo siguiente:&lt;/span&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/p&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;&amp;ldquo;El proyecto se ve indudablemente relacionado con la educaci&amp;oacute;n, pudiendo ser un foco de conocimiento pr&amp;aacute;ctico el contar con instalaciones de &amp;uacute;ltima generaci&amp;oacute;n en cuanto a tecnolog&amp;iacute;as limpias, utilizadas a nivel mundial y donde encuentra su mayor potencial energ&amp;eacute;tico en el desierto de Atacama. Adem&amp;aacute;s de la importancia de generar un ejemplo de proyecto sustentable para la regi&amp;oacute;n.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Por otra parte, en cuanto a la infraestructura, el proyecto viene a apoyar la cobertura de servicios b&amp;aacute;sicos, entregando la energ&amp;iacute;a el&amp;eacute;ctrica generada al Sistema Interconectado Norte Grande (SING) y con una contaminaci&amp;oacute;n nula asociada a sus operaciones. &lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;En cuanto al turismo, este no afecta al patrimonio cultural y arquitect&amp;oacute;nico de las localidades cercanas, incluso lo potencia desde el punto de vista de contar con una infraestructura que solo es posible tener en el desierto de Atacama, debido a sus altos valores de radiaci&amp;oacute;n, lo que significa un &amp;ldquo;Plus&amp;rdquo; dentro de la oferta tur&amp;iacute;stica de la zona. El proyecto, adem&amp;aacute;s, debido a que no es contaminante, no afectara el patrimonio arquitect&amp;oacute;nico y tampoco las tradiciones agr&amp;iacute;colas de los oasis cercanos.&amp;rdquo;&lt;/span&gt;&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO VIII. RELACION ENTRE EL PROYECTO Y PLANES DE DESARROLLO COMUNAL&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify&quot; class=&quot;texto&quot;&gt;&lt;span style=&quot;color: black&quot;&gt;Al respecto, el titular ha se&amp;ntilde;alado, entre otros, lo siguiente:&lt;/span&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/p&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;ldquo;El proyecto se ve enmarcado principalmente dentro del objetivo de ordenamiento territorial donde en su punto 2.4.1 expresa el deseo de convertirse en una &amp;ldquo;Comuna Respetuosa del Medio Ambiente&amp;rdquo; que busca construir una comuna capaz de respetar, valorar y preservar los atributos y recursos naturales propios de su territorio, incorporando una cultura ecol&amp;oacute;gica al quehacer cotidiano de sus habitantes.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;Dentro de las principales problem&amp;aacute;ticas definidas en el documento se encuentra el d&amp;eacute;ficit h&amp;iacute;drico, situaci&amp;oacute;n que se ve marcada por la actividad minera de la zona y que la comunidad reconoce como inevitable. En cuanto al proyecto este no acentuara la dif&amp;iacute;cil situaci&amp;oacute;n h&amp;iacute;drica de la zona, con lo que no afectara el patrimonio natural (oasis) de Pica y Matilla.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;En el mismo documento menciona que el consejo Regional del Medioambiente de Tarapac&amp;aacute; identifico los principales problemas ambientales para la comuna, donde en orden de importancia de encuentran: primero, Manejo de recursos h&amp;iacute;dricos; segundo, P&amp;eacute;rdida de patrimonio cultural y tercero, P&amp;eacute;rdida de vegetaci&amp;oacute;n nativa por miner&amp;iacute;a.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;Dentro de los problemas de impacto ambiental definidos por el documento se encuentra: el incremento de la industria en la comuna, el no estar preparada para el impacto ambiental y problemas de alcantarillado y agua potable. Como soluci&amp;oacute;n a estos problemas se establece: gestionar contrataci&amp;oacute;n de mano de obra local por parte de empresas e inversi&amp;oacute;n sectorial en agua potable y alcantarillado, siendo la primera soluci&amp;oacute;n mencionada aplicable al proyecto, con la generaci&amp;oacute;n de mano de obra en la etapa de construcci&amp;oacute;n y en menor magnitud en la etapa de operaci&amp;oacute;n, considerando mano de obra local.&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;Y en cuanto al recurso solar:&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;ldquo;Otro recurso que no es utilizado, son las energ&amp;iacute;as renovables como la energ&amp;iacute;a solar, la que no es desarrollada ni aplicada en ninguno de los sectores, sean sociales o econ&amp;oacute;micos de la comuna, hecho que perjudica al desarrollo comunal.&amp;rdquo;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;text-align: justify; line-height: normal&quot;&gt;El proyecto busca el aprovechamiento de este recurso, potenciando el uso de energ&amp;iacute;as renovables que la comuna posee.&amp;rdquo;&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO IX. COMPATIBILIDAD TERRITORIAL DEL PROYECTO&lt;/b&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify&quot; class=&quot;texto&quot;&gt;&lt;span style=&quot;font-size: 11pt&quot;&gt;El proyecto se encuentra localizado en &amp;aacute;rea rural. En este sentido, ha dado cumplimiento a los requisitos asociados al PAS 96 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+
+
+
+&lt;p class=&apos;texto&apos;&gt;&lt;b&gt;CAPITULO X. RECOMENDACIÓN DE CALIFICACIÓN AMBIENTAL&lt;/b&gt;&lt;/p&gt;
+        El Servicio de Evaluación Ambiental de la Región de Tarapacá,  recomienda Aprobar la Declaración de Impacto Ambiental, basándose en que:
+       &lt;br /&gt;&lt;p style=&quot;text-align: justify&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Arial&amp;quot;,&amp;quot;sans-serif&amp;quot;; color: black; font-size: 11pt; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-fareast-language: EN-US; mso-ansi-language: ES-CL; mso-bidi-language: AR-SA&quot;&gt;los &amp;Oacute;rganos del Estado con Competencia Ambiental que participaron de la evaluaci&amp;oacute;n, han dado su conformidad a la DIA del proyecto.&lt;/span&gt;&lt;/p&gt;
+&lt;/p&gt;
+</Documento>
+ <Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>B12asA1F9X1/zj2Cz/QwiG9nIZs=</DigestValue></Reference></SignedInfo><SignatureValue>DXmbrMd7Y//8sDKruc+Fqr8nUwgvEuEqXlKUvzYldGpVxKB1nGbjRvqnkOP4fk5aXcK4bQoxZCnZ
+QMt0Lc3WDsNhR2yOeQ8apibFDtqP2XMa+TQTAXGoiaeRZQQEzpTzX+shgYp9fX2dzIulxhTICqVH
+FIsVWr00rb2z6bnqlqE=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>gaJXNlhNElOJ4YgpM0JQDVgz4SqtvTbxNtdrYzwCaJZDRg5ngFuTzKjzGSKwLgET+/kLU/5zIwmu
+nV/+h3BH6916rIThfu/tVnU5BHMzHzY4utIQodOzSFxsBl5p4kUigeYBqmJVDSfSsydpGX8j97cA
+vBND7MRki2szNJgJCRk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGkDCCBXigAwIBAgIQC5c6jLhZEdRWKm7eGaCZUDANBgkqhkiG9w0BAQUFADCB6jELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZWZXJpU2lnbiBUcnVzdCBOZXR3
+b3JrMTgwNgYDVQQLEy9UZXJtcyBvZiB1c2UgYXQgaHR0cHM6Ly93d3cuZS1zaWduLmNsL3JwYSAo
+YykwNTFJMEcGA1UEAxNARS1TaWduIENsYXNzIDIgRmlybWEgRWxlY3Ryb25pY2EgQXZhbnphZGEg
+Q29uc3VtZXIgSW5kaXZpZHVhbCBDQTEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAe
+Fw0xMTA1MTEwMDAwMDBaFw0xMjA1MTAyMzU5NTlaMIIBODELMAkGA1UEBhMCQ0wxCjAIBgNVBAgU
+ATExEDAOBgNVBAcUB2lxdWlxdWUxMDAuBgNVBAsTJ1Rlcm1zIG9mIHVzZSBhdCB3d3cuZS1zaWdu
+LmNsL3JwYSBDKDA1KTElMCMGA1UECxMcQXV0aGVudGljYXRlZCBieSBFLVNpZ24gUy5BLjEnMCUG
+A1UECxMeTWVtYmVyLCBWZXJpU2lnbiBUcnVzdCBOZXR3b3JrMSMwIQYDVQQLExpGaXJtYSBFbGVj
+dHJvbmljYSBBdmFuemFkYTEZMBcGA1UECxQQUlVUIC0gMTA3MDMzNTQtODEjMCEGA1UEAxMaeGlt
+ZW5hIHJpdGEgY2FuY2lubyBjZXBlZGExJDAiBgkqhkiG9w0BCQEWFXhjYW5jaW5vLjFAc2VhLmdv
+Yi5jbDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAgaJXNlhNElOJ4YgpM0JQDVgz4SqtvTbx
+NtdrYzwCaJZDRg5ngFuTzKjzGSKwLgET+/kLU/5zIwmunV/+h3BH6916rIThfu/tVnU5BHMzHzY4
+utIQodOzSFxsBl5p4kUigeYBqmJVDSfSsydpGX8j97cAvBND7MRki2szNJgJCRkCAwEAAaOCAmMw
+ggJfMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTA3MDMzNTQtODAJBgNVHRMEAjAAMAsGA1Ud
+DwQEAwIFoDBfBgNVHR8EWDBWMFSgUqBQhk5odHRwOi8vb25zaXRlY3JsLnZlcmlzaWduLmNvbS9F
+U2lnblNBRkVBRmlybWFFbGVjdHJvbmljYUF2YW56YWRhL0xhdGVzdENSTC5jcmwwIwYDVR0SBBww
+GqAYBggrBgEEAcEBAqAMFgo5OTU1MTc0MC1LMDsGCCsGAQUFBwEBBC8wLTArBggrBgEFBQcwAYYf
+aHR0cDovL29uc2l0ZS1vY3NwLnZlcmlzaWduLmNvbTCCARYGA1UdIASCAQ0wggEJMIIBBQYLYIZI
+AYb4RQEHFwIwgfUwMQYIKwYBBQUHAgEWJWh0dHBzOi8vd3d3LmUtc2lnbi5jbC9yZXBvc2l0b3Jp
+by5odG0wgb8GCCsGAQUFBwICMIGyGoGvQ2VydGlmaWNhZG8gcGFyYSBmaXJtYSBlbGVjdHJvbmlj
+YSBhdmFuemFkYS4gUFNDIGFjcmVkaXRhZG8gcG9yIFJlc29sdWNpb24gRXhlbnRhIGRlIGxhIFN1
+YnNlY3JldGFyaWEgZGUgRWNvbm9taWEgZGlzcG9uaWJsZSBlbiBodHRwczovL3d3dy5lLXNpZ24u
+Y2wvcmVwb3NpdG9yaW8vYWNyZWRpdGFjaW9uLzARBglghkgBhvhCAQEEBAMCB4AwEQYKYIZIAYb4
+RQEGCQQDAQH/MB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDANBgkqhkiG9w0BAQUFAAOC
+AQEAeU3ruhWVSFBEFmft5FD76ym4iICjyEHra3POGs5tY8RGMNujNV44ImB7njguW88E6vu9c2Hx
+wgRK9Fy9Cp254QFaItfT28xRV3sONVJo/9tmvuLF+MZpJerEdYWW2X9TfjQwmGHhoFhHnfu8+Y22
+kIwjYoNXRMbcVPlDnOJCyRD+Xv9ThdeCpD2u/02QMoE8qAmzu9ZIwPkmZNEtSU7XU9OtSkv+4CIw
+LlEPtlLIHF9Y8ImXWJNhFbs8LiS8gMT1SyNbwmGYQ0uWEI1CM/k3URYBPRoeqohR9Qh+ygQ60Jrm
+avfSdESUrLQfTrNf8QT2eoLdbzu+WFDKalCzb3lfCA==</X509Certificate></X509Data></KeyInfo></Signature></Content>
+</Document>

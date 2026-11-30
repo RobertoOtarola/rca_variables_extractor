@@ -124,3 +124,33 @@ class TestGetPromptForTechnology:
         prompt_fv = get_prompt_for_technology("Fotovoltaica")
         assert prompt_csp == prompt_fv
 
+    def test_prompts_v3_include_new_fields_and_vocab(self):
+        from rca_extractor import config
+        from rca_extractor.utils.output_validator import (
+            COMMON_KEYS,
+            EOLICA_KEYS,
+            FV_KEYS,
+            extract_json_block,
+        )
+        import json
+
+        assert config.PROMPT_EOLICA.name == "extraction_prompt_eolica_v3.md"
+        assert config.PROMPT_FV.name == "extraction_prompt_fv_v3.md"
+
+        prompt_eo = get_prompt_for_technology("Eólica")
+        prompt_fv = get_prompt_for_technology("Fotovoltaica")
+
+        for key in ("generacion_anual_estimada_gwh_ano_1", "consumo_agua_construccion_m3_ano_1", "consumo_agua_operacion_m3_ano_1"):
+            assert key in prompt_eo
+            assert key in prompt_fv
+
+        assert "Adverso significativo" in prompt_eo
+        assert "Adverso significativo" in prompt_fv
+        assert "Observaciones PAC resueltas" in prompt_fv
+        assert "PMGD" in prompt_fv
+
+        eo_schema = json.loads(extract_json_block(prompt_eo))
+        fv_schema = json.loads(extract_json_block(prompt_fv))
+        assert set(eo_schema.keys()) == (COMMON_KEYS | EOLICA_KEYS)
+        assert set(fv_schema.keys()) == (COMMON_KEYS | FV_KEYS)
+

@@ -1,0 +1,1331 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?><?xml-stylesheet type="text/xml" href="http://seia.sea.gob.cl/externos/generaXsl.php?idDocumento=2129535032"?><Document xmlns="http://www.e-seia.cl/seia/" Domain="Conama" Type="DIA"><Signers><Signer><PI Type="Rut">12348489-4</PI></Signer></Signers><Issuer><PI Type="Rut">77009110-1</PI></Issuer><Attributes><Attribute Type="NOMBREFIRMANTE">Cristian Andrés Gutiérrez Villalobos</Attribute><Attribute Type="RUTFIRMANTE">12348489-4</Attribute></Attributes><Date>201406051521</Date><Content><Documento ID="dia" tipo="xml"><![CDATA[
+<p>
+<center>
+<h2>Informe Consolidado de la Evaluación<br /> 
+   Declaración de Impacto Ambiental del Proyecto 
+   "Parque Fotovoltaico Capricornio"
+   </h2>
+</center>
+</p>
+
+<p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO I. ANTECEDENTES GENERALES DEL PROYECTO</b></span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.1. Antecedentes del titular</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Titular:</b> Solairedirect Generaci&oacute;n II SpA S.A.</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>RUT:</b> 76.247.979-6</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Domicilio:</b> Avenida Vitacura N&deg; 2670, piso 15.</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Representante legal:</b> Ferran Rius Porta</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>RUT: </b>23.996.217-3</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Domicilio:</b> Avenida Apoquindo N&deg; 3600, piso 17, Las Condes, Santiago.</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.2. Ubicaci&oacute;n y superficie del proyecto</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto se ubicar&aacute; en la comuna de Antofagasta, provincia de Antofagasta y regi&oacute;n de Antofagasta, a una altura aproximada de 850 m.s.n.m.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto se ubicar&aacute; en una superficie aproximada de 180 ha. Las coordenadas del parque fotovoltaico y su l&iacute;nea de transmisi&oacute;n el&eacute;ctrica se presentan en las Tablas 1 y 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para acceder al &aacute;rea del proyecto, se debe avanzar por la Ruta 5 en direcci&oacute;n norte, hasta el km 43 para intersectar la ruta B-410; luego avanzado 5 km por esta ruta se ubicar&aacute; el parque fotovoltaico.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para mayor detalle, ver el numeral 1.1 del Adenda 1 de la DIA. </span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.3. Monto de inversi&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El monto estimado de inversi&oacute;n ser&aacute; de US$130.000.000.-</span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.4. Vida &uacute;til</b><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La duraci&oacute;n total del proyecto ser&aacute; de 32 a&ntilde;os. La fase de construcci&oacute;n se dividir&aacute; en 3 etapas, de acuerdo a lo se&ntilde;alado en la Tabla 2 del Adenda 1 de la DIA, y tendr&aacute; una duraci&oacute;n total de 3 a&ntilde;os. La fase de operaci&oacute;n tendr&aacute; una duraci&oacute;n de 30 a&ntilde;os y la fase de cierre tendr&aacute; una duraci&oacute;n de 1 a&ntilde;o.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Cabe se&ntilde;alar que la planta entrar&aacute; en operaci&oacute;n desde la construcci&oacute;n de la primera etapa, por lo que existir&aacute; superposici&oacute;n de las fases de construcci&oacute;n y operaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes se presentan en la Tabla 3 del Adenda 1 de la DIA.</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.5. Mano de obra</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para la fase de construcci&oacute;n, que se realizar&aacute; en etapas, se requerir&aacute; de 128 trabajadores para la primera etapa, 108 trabajadores para la segunda etapa y 108 trabajadores para la tercera etapa.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Considerando que la planta ser&aacute; monitoreada a distancia, no se estima la contrataci&oacute;n de mano de obra para la fase de operaci&oacute;n, ya que s&oacute;lo se requerir&aacute; de personal para las mantenciones (5 personas).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Durante la fase de cierre se requerir&aacute; de 20 personas.&nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;">&nbsp;</div>
+<p>&nbsp;</p></p>
+               <ul><li><b>Tipologías Secundarias:</b><ul><li>b.1) Líneas de transmisión eléctrica de alto voltaje</li><li>c.) Centrales generadoras de energía mayores a 3 MW</li></ul></li><br /></ul>
+   
+   <p>
+      <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6 Descripci&oacute;n del proyecto</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto corresponder&aacute; a una planta solar de aproximadamente 79,92 MW de potencia instalada, divida en 3 etapas de potencias 25,92 MW, 28,08 MW y 25,92 MW, respectivamente. Adem&aacute;s, se contempla una subestaci&oacute;n elevadora y una l&iacute;nea de transmisi&oacute;n el&eacute;ctrica de alta tensi&oacute;n, 110 kV, y longitud 6,5 km aproximadamente.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La energ&iacute;a generada por la planta solar ser&aacute; conducida por medio de la l&iacute;nea de transmisi&oacute;n el&eacute;ctrica hacia la Subestaci&oacute;n Capricornio, de propiedad de E-CL, para inyectar la energ&iacute;a al Sistema Interconectado del Norte Grande (SING).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.1. Partes, acciones y obras f&iacute;sicas del proyecto</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto consistir&aacute; en la instalaci&oacute;n y operaci&oacute;n de 266.400 paneles solares del tipo silicio cristalino, montados en estructuras met&aacute;licas con seguidores. El parque solar estar&aacute; dividido en 3 etapas de 25,92 MW, 28,08 MW y 25,92 MW de potencia cada una.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los paneles tendr&aacute;n una potencia m&aacute;xima de 330 Wp. Sus caracter&iacute;sticas se describen en la Figura 3 del Adenda 1 de la DIA. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.1. Obras permanentes</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Estructuras para paneles fotovoltaicos:</b> Las estructuras met&aacute;licas sobre las cuales se instalar&aacute;n los paneles fotovoltaicos se anclar&aacute;n mediante tornillos. Mayor detalle se presenta en las Figuras 6 y 7 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Cajas agrupadoras:</b> Las cajas de agrupaci&oacute;n consisten en cuadros el&eacute;ctricos que conectar&aacute;n los grupos de paneles fotovoltaicos, conectados en serie, para formar un solo circuito de salida en corriente continua.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) M&oacute;dulos inversor/elevador:</b> Los m&oacute;dulos transformar&aacute;n la energ&iacute;a continua en corriente alterna, y luego se elevar&aacute; por medio de transformadores de poder, a un nivel de distribuci&oacute;n de media tensi&oacute;n (23 kV).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) Cableado:</b> Se requerir&aacute; de la instalaci&oacute;n de cables para corriente continua y corriente alterna.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>e) Subestaci&oacute;n elevadora:</b> La subestaci&oacute;n transformar&aacute; el voltaje desde el nivel de media tensi&oacute;n, hasta el nivel que se utilizar&aacute; para la transmisi&oacute;n de la energ&iacute;a (110 kV). La subestaci&oacute;n estar&aacute; constituida por 3 secciones, una para cada etapa del proyecto. La subestaci&oacute;n elevadora se ubicar&aacute; al costado oeste de la primera etapa del parque.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>f) L&iacute;nea de transmisi&oacute;n a&eacute;rea (LAT):</b> La l&iacute;nea a&eacute;rea inyectar&aacute; la energ&iacute;a generada desde la subestaci&oacute;n del parque hacia la S/E Capricornio existente. La LAT, en 110 kV, tendr&aacute; una longitud de 6,5 km y contar&aacute; con 40 postes de hormig&oacute;n armado. La construcci&oacute;n de la LAT se realizar&aacute; con la construcci&oacute;n de la primera etapa de la planta. Para evitar el riesgo de colisi&oacute;n de las aves con los cables de la LAT, se instalar&aacute;n estructuras disuasivas (antipercha tipo peineta de metal) en las torres de anclaje.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>g) Caminos:</b> Se implementar&aacute; un camino de acceso (35 m, Tabla 6 del Adenda 1 de la DIA) y espacios intersticiales que se utilizar&aacute;n para el tr&aacute;nsito de personas durante las labores de mantenci&oacute;n. Tambi&eacute;n se contempla un camino de servicio para la l&iacute;nea de transmisi&oacute;n el&eacute;ctrica (existente), cuyas coordenadas se detallan en la Tabla 3 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes se presentan en el numeral 1.4.1 de la DIA.</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.2. Fase de construcci&oacute;n</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.2.1. Actividades</b><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Etapas del parque fotovoltaico:</b> La fase de construcci&oacute;n del proyecto se ejecutar&aacute; en 3 etapas:&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a.1) Primera etapa de 25,92 MW:</b> En esta etapa se instalar&aacute;n 86.400 paneles fotovoltaicos y la S/E Elevadora. La etapa comprender&aacute; la construcci&oacute;n de la LAT de 110 kV y 6,5 km de longitud.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a.2) Segunda etapa de 28,08 MW:</b> En esta etapa se instalar&aacute;n 93.600 paneles fotovoltaicos, con un segundo transformador que se conectar&aacute; a la barra de 110 kV de la S/E Elevadora. La energ&iacute;a que se genere ser&aacute; transmitida a la misma LAT.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a.3) Tercera etapa de 25,92 MW:</b> En esta etapa se instalar&aacute;n 86.400 paneles fotovoltaicos, con un tercer transformador que se conectar&aacute; a la barra de 110 kV de la S/E Elevadora.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores especificaciones se presentan en la Tabla 2 del Adenda 1 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Obras temporales:</b> Se contempla la instalaci&oacute;n de obras temporales a lo largo de la fase de construcci&oacute;n, las que ser&aacute;n habilitadas sobre contenedores.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) Instalaci&oacute;n de faenas:</b> Consistir&aacute;n en oficinas, comedores, servicios b&aacute;sicos (agua y luz), ba&ntilde;os qu&iacute;micos y canchas de acopio de materiales. La instalaciones oficinas, bodega y ba&ntilde;os qu&iacute;micos ser&aacute;n trasladadas a medida que el frente de trabajo vaya avanzando.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) Habilitaci&oacute;n de canchas de acopio y almacenamiento:</b> Se considerar&aacute;n &aacute;reas destinadas al almacenamiento y disposici&oacute;n de los materiales utilizados en la fase de construcci&oacute;n del parque.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>e) Instalaci&oacute;n de tornillos estructurales para fijaci&oacute;n de paneles:</b> Se utilizar&aacute;n tornillos estructurales para soportar las estructuras.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>f) Transporte y montaje de paneles:</b> Una vez montadas las mesas fotovoltaicas en los tornillos estructurales, se comenzar&aacute; con el proceso de montaje de los paneles fotovoltaicos. El transporte de los paneles hacia la obra se realizar&aacute; a trav&eacute;s de camiones rampa.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>g) Construcci&oacute;n de canalizaciones de la l&iacute;nea subterr&aacute;nea:</b> La canalizaci&oacute;n entre el conjunto inversor/transformador y la subestaci&oacute;n se realizar&aacute; mediante canalizaci&oacute;n subterr&aacute;nea.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>h) Construcci&oacute;n del tendido a&eacute;reo y servidumbre:</b> Se construir&aacute; la LAT en 110 kV, la cual inyectar&aacute; la energ&iacute;a generada del parque al SING. La servidumbre tendr&aacute; un ancho total de 22 m, con 11 m a cada lado.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>i) Construcci&oacute;n de subestaci&oacute;n elevadora:</b> Se instalar&aacute; un cierre de seguridad exterior y luego se instalar&aacute; la malla a tierra y los canales de comunicaci&oacute;n. Una vez terminada la etapa de montaje e interconexi&oacute;n, se deber&aacute; pasar a la etapa de pruebas.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>j) Salas de control:</b> Se instalar&aacute; una sala de equipos de control y monitoreo para variables el&eacute;ctricas y equipos de protecci&oacute;n de la S/E elevadora.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>k) Cierre perimetral:</b> Se considerar&aacute; un cerco perimetral a fin de prevenir el vandalismo y el acceso de fauna silvestre (numeral 1.5 del Adenda 2 de la DIA).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>l) Desarme y retiro de instalaciones temporales:</b> Una vez finalizada cada etapa de construcci&oacute;n del parque fotovoltaico, se proceder&aacute; al desarme y retiro de las instalaciones provisorias de la obra.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>m) Insumos: </b>Los insumos de la fase de construcci&oacute;n ser&aacute;n agua industrial, agua potable, agua para humectaci&oacute;n de caminos, di&eacute;sel, hormig&oacute;n, estructuras met&aacute;licas, &aacute;ridos, aceite diel&eacute;ctrico (Tabla 7 del Adenda 2 de la DIA) y aceite lubricante. Los consumos estimados, el lugar de origen y la forma de almacenamiento se presentan en la Tabla 8 del Adenda 2 de la DIA. El proyecto no contemplar&aacute; el almacenamiento de di&eacute;sel, s&oacute;lo se considerar&aacute; el procedimiento de llenado del transformador con aceite diel&eacute;ctrico el cual se suministrar&aacute; en obra de acuerdo al requerimiento.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para el suministro de los combustibles se contar&aacute; con una zona de carga para las maquinarias, cuyas especificaciones se indican en el numeral 1.8 del Adenda 2 de la DIA.&nbsp;<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>n) Maquinaria y veh&iacute;culos de apoyo:</b> Para las actividades se usar&aacute;n camiones tolva, camiones pluma, gr&uacute;as, buldozer, grupo electr&oacute;geno y herramientas. Para mayor detalle, ver Tabla 9 del Adenda 1 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&ntilde;) Requerimientos sanitarios:</b> Se utilizar&aacute;n ba&ntilde;os qu&iacute;micos port&aacute;tiles para el personal. La implementaci&oacute;n de ba&ntilde;os qu&iacute;micos y duchas se encargar&aacute; a una empresa contratista. El manejo, retiro y disposici&oacute;n de las aguas servidas ser&aacute; realizado por una empresa autorizada. Adem&aacute;s, se contar&aacute; con un comedor para la fase de construcci&oacute;n, donde no se preparar&aacute;n alimentos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>o) Energ&iacute;a:</b> El suministro de energ&iacute;a el&eacute;ctrica se efectuar&aacute; a trav&eacute;s de 1 grupo electr&oacute;geno de 50 kW de potencia.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>p) Requerimientos viales:</b> Los flujos de transporte estar&aacute;n asociados al transporte de trabajadores, materiales de construcci&oacute;n y maquinaria. En las Tablas 8, 9 y 10 de la DIA, se presentan los viajes que se realizar&aacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes se presentan en el numeral 1.4.2 de la DIA, numerales 1.3, 1.4 y 1.5 del Adenda 1 de la DIA. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.3. Fase de operaci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El parque fotovoltaico operar&aacute; plenamente una vez construidas las 3 etapas. La transmisi&oacute;n de energ&iacute;a se iniciar&aacute; una vez terminada la primera etapa.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La S/E estar&aacute; desatendida (telecomandada) y la presencia de personal estar&aacute; asociada solo a actividades de mantenimiento. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.3.1. Actividades</b><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Monitorizaci&oacute;n de la planta: </b>Se monitorear&aacute;n las instalaciones solares fotovoltaicas mediante un sistema global. El sistema permitir&aacute; elaborar estad&iacute;sticas de las producciones de los distintos inversores.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Mantenciones:</b> Consistir&aacute; en mantenimiento de &aacute;reas, limpieza de paneles fotovoltaicos y mantenimiento de equipos el&eacute;ctricos y de potencia. Se contemplan mantenimientos trimestrales, semestrales y anuales.&nbsp;<br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.3.2 Insumos</b><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Agua: </b>Cuando se realicen mantenciones, se proveer&aacute; al personal de agua potable (0,5 m<sup>3</sup>/d&iacute;a) almacenada en dispensadores, por el periodo que duren las actividades. Se utilizar&aacute; agua desmineralizada para la limpieza de paneles, estim&aacute;ndose un consumo de 72 m<sup>3</sup> por mantenci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Servicios sanitarios:</b> Durante las mantenciones se implementar&aacute;n ba&ntilde;os qu&iacute;micos, localizados en o cerca del frente de trabajo.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) Energ&iacute;a:</b> La energ&iacute;a ser&aacute; auto-suministrada por el sistema de servicios auxiliares.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) Requerimientos viales:</b> Los viajes consistir&aacute;n principalmente en traslado de personal para mantenciones, estim&aacute;ndose 45 viajes/a&ntilde;o.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El detalle de los insumos se presenta en la Tabla 8 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Adicionalmente, se contar&aacute; con un plan de prevenci&oacute;n de riesgos y control de accidentes, el cual se adjunta en el Anexo N&deg; 5 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes se presentan en el numeral 1.4.3 de la DIA. &nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.6.4. Fase de cierre</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La vida &uacute;til de las instalaciones se proyecta para un m&iacute;nimo de 30 a&ntilde;os. Sin perjuicio de lo anterior, el parque y todos sus componentes podr&aacute;n ser mejorados con el fin de extender su vida &uacute;til. Eventualmente, si no fuera posible extender la vida &uacute;til de las instalaciones se considerar&iacute;a el desmantelamiento.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Se realizar&aacute; el desmantelamiento de estructuras y traslado de piezas y componentes, con la ayuda de camiones pluma y gr&uacute;a. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.7. Emisiones, descargas y residuos del proyecto</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.7.1. Emisiones atmosf&eacute;ricas</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Fase de construcci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las fuentes emisoras de material particulado y gases estar&aacute;n asociadas a actividades de escarpe de terreno, excavaciones, transferencias de material, traslado de materiales, transporte de maquinaria, circulaci&oacute;n de veh&iacute;culos y combusti&oacute;n de maquinaria y equipos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las medidas de control de emisiones incluir&aacute;n humectaci&oacute;n del terreno y humectaci&oacute;n del camino de acceso de 35 m de longitud (Tabla 6 del Adenda 1 de la DIA). La humectaci&oacute;n del camino se realizar&aacute; 2 veces al d&iacute;a, durante las 3 etapas de construcci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las emisiones para cada etapa de la fase de construcci&oacute;n, se presentan en la siguiente tabla resumen.&nbsp;</span></span></p>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 1. Emisiones atmosf&eacute;ricas durante fase de construcci&oacute;n.</b></span></span></p>
+<div align="center">
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:5.4pt;border-collapse:collapse;
+    border:none;">
+    <tbody>
+        <tr>
+            <td width="93" rowspan="2" style="width:69.4pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Etapa</b></span></span></div>
+            </td>
+            <td width="342" colspan="5" valign="top" style="width:256.65pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Contaminantes (ton/a&ntilde;o)</b></span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="68" valign="top" style="width:51.1pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>MP10</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CO</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>HC</b></span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>NOx</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>SOx</b></span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="93" valign="top" style="width:69.4pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Etapa 1</span></span></div>
+            </td>
+            <td width="68" valign="top" style="width:51.1pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,014</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,141</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,600</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="93" valign="top" style="width:69.4pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Etapa 2</span></span></div>
+            </td>
+            <td width="68" valign="top" style="width:51.1pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,754</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,141</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,597</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="93" valign="top" style="width:69.4pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Etapa 3</span></span></div>
+            </td>
+            <td width="68" valign="top" style="width:51.1pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">11,583</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,141</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,597</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Cabe se&ntilde;alar, que durante el segundo y tercer a&ntilde;o de inicio de ejecuci&oacute;n del proyecto, existir&aacute; sobreposici&oacute;n de las fases de construcci&oacute;n y operaci&oacute;n, situaci&oacute;n que fue considerada en el inventario de emisiones atmosf&eacute;ricas.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La construcci&oacute;n de cada una de las etapas tendr&aacute; una duraci&oacute;n de un a&ntilde;o; finalizada cada etapa comenzar&aacute; inmediatamente la operaci&oacute;n de &eacute;sta y la construcci&oacute;n de la siguiente. La superposici&oacute;n se generar&aacute; s&oacute;lo durante el segundo y tercer a&ntilde;o del proyecto.</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 2. Emisiones atmosf&eacute;ricas por a&ntilde;o.</b></span></span></div>
+<div align="center">
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:-130.95pt;border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td width="301" rowspan="2" style="width:226.1pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Actividad</b></div>
+            </span></span></td>
+            <td width="289" colspan="5" valign="top" style="width:216.5pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Contaminantes (ton/a&ntilde;o)</b></div>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="57" valign="top" style="width:42.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>MP10</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.5pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>CO</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>HC</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.5pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>NOx</b></div>
+            </span></span></td>
+            <td width="62" valign="top" style="width:46.4pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>SOx</b></div>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="301" valign="top" style="width:226.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">A&ntilde;o 1</span></span></div>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">(Construcci&oacute;n   Etapa 1)</span></span></p>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,014</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,141</span></span></div>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,600</span></span></div>
+            </td>
+            <td width="62" style="width:46.4pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top" style="width:226.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">A&ntilde;o 2</span></span></div>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">(Operaci&oacute;n   Etapa 1+Construcci&oacute;n Etapa 2)</span></span></p>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">15,499</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,142</span></span></div>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,602</span></span></div>
+            </td>
+            <td width="62" style="width:46.4pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top" style="width:226.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">A&ntilde;o 3</span></span></div>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">(Operaci&oacute;n   Etapas 1 y 2+Construcci&oacute;n Etapa 3)</span></span></p>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">12,328</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,142</span></span></div>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">1,414</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">14,602</span></span></div>
+            </td>
+            <td width="62" style="width:46.4pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="301" valign="top" style="width:226.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">A&ntilde;o 4</span></span></div>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Operaci&oacute;n   de todas las etapas</span></span></p>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,745</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,0003</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,005</span></span></div>
+            </td>
+            <td width="62" style="width:46.4pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,0001</span></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Fase de operaci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las emisiones de gases y material particulado durante la fase de operaci&oacute;n estar&aacute;n asociadas a emisiones de fuentes m&oacute;viles, tales como traslado por mantenimiento e inspecciones, adem&aacute;s de combusti&oacute;n de veh&iacute;culos. Las emisiones de la fase de operaci&oacute;n se presentan en la tabla a continuaci&oacute;n.&nbsp;</span></span></p>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 3. Emisiones atmosf&eacute;ricas durante fase de construcci&oacute;n.</b></span></span></p>
+<div align="center">
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:-95.5pt;border-collapse:collapse;
+    border:none;">
+    <tbody>
+        <tr>
+            <td width="254" rowspan="2" style="width:190.65pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Actividad</b></div>
+            </span></span></td>
+            <td width="289" colspan="5" valign="top" style="width:216.5pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Contaminantes (ton/a&ntilde;o)</b></div>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="57" valign="top" style="width:42.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>MP10</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.5pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>CO</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>HC</b></div>
+            </span></span></td>
+            <td width="57" valign="top" style="width:42.5pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>NOx</b></div>
+            </span></span></td>
+            <td width="62" valign="top" style="width:46.4pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>SOx</b></div>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="254" valign="top" style="width:190.65pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Operaci&oacute;n   de todas las etapas</span></span></p>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,745</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+            <td width="57" style="width:42.55pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,0003</span></span></div>
+            </td>
+            <td width="57" style="width:42.5pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,005</span></span></div>
+            </td>
+            <td width="62" style="width:46.4pt;border-top:none;border-left:none;border-bottom:
+            solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,0001</span></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Se debe tener presente que algunas de las etapas de construcci&oacute;n del parque estar&aacute;n operativas de forma simult&aacute;nea a la construcci&oacute;n de otras etapas, tal como se indic&oacute; anteriormente. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) Fase de cierre</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las emisiones en la fase de cierre corresponder&aacute;n a gases y material particulado, por actividades asociadas al traslado de insumos, maquinaria y personal; retiro de equipos y combusti&oacute;n de veh&iacute;culos y maquinaria. La tabla siguiente resume las emisiones de la fase.&nbsp;</span></span></p>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 4. Emisiones atmosf&eacute;ricas durante la fase de cierre.</b></span></span></p>
+<div align="center">
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:5.4pt;border-collapse:collapse;
+    border:none;">
+    <tbody>
+        <tr>
+            <td width="342" colspan="5" valign="top" style="width:256.65pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Contaminantes (ton/a&ntilde;o)</b></span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="68" valign="top" style="width:51.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>MP10</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CO</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>HC</b></span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>NOx</b></span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>SOx</b></span></span></div>
+            </td>
+        </tr>
+        <tr>
+            <td width="68" valign="top" style="width:51.1pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">8,555</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,902</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.65pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,409</span></span></div>
+            </td>
+            <td width="76" valign="top" style="width:2.0cm;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">3,164</span></span></div>
+            </td>
+            <td width="66" valign="top" style="width:49.6pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">0,001</span></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes sobre las emisiones atmosf&eacute;ricas del proyecto se presentan en el Anexo 2 del Adenda 2 de la DIA. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.7.2. Residuos l&iacute;quidos</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Fase de construcci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">En la fase de construcci&oacute;n se generar&aacute;n aguas servidas dom&eacute;sticas, estimadas en 10,2 m<sup>3</sup>/d&iacute;a para la etapa 1, 8,6 m<sup>3</sup>/d&iacute;a para la etapa 2 y 8,6 m<sup>3</sup>/d&iacute;a para la etapa 3. Las aguas servidas ser&aacute;n manejadas en ba&ntilde;os qu&iacute;micos, mientras que el retiro y disposici&oacute;n final estar&aacute; a cargo de una empresa autorizada.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los camiones mixer ser&aacute;n lavados para eliminar los restos de hormig&oacute;n desde la canoa. Este proceso se realizar&aacute; de forma manual, utilizando una pala para los excesos y luego aplicando agua a presi&oacute;n (240 litros totales) para eliminar los residuos restantes. El agua de lavado se dispondr&aacute; directamente en un tambor estanco, donde luego se someter&aacute; a evaporaci&oacute;n solar el l&iacute;quido, raz&oacute;n por la que no se contempla evacuar las aguas de lavado. Sin perjuicio de lo anterior, en caso que una parte del agua permanezca en dichos tambores, &eacute;sta ser&aacute; retirada por la misma empresa que realizar&aacute; la limpieza de los ba&ntilde;os qu&iacute;micos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Durante la fase de construcci&oacute;n de las tres etapas del proyecto, s&oacute;lo se realizar&aacute; el curado de hormigones, &eacute;ste se ejecutar&aacute; manualmente con agua industrial mediante tambores para mantener hidratado el hormig&oacute;n, por lo que no se generar&aacute;n RILes (Residuos Industriales L&iacute;quidos) en esta operaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores detalles sobre la generaci&oacute;n de residuos l&iacute;quidos se presentan en el numeral 1.8.2 del Adenda 1 de la DIA y Anexo 6 del Adenda 2 de la DIA. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Fase de operaci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Durante la operaci&oacute;n del parque, se realizar&aacute;n labores de limpieza de paneles, para lo cual se requerir&aacute; de 0,3 litros de agua por panel. Dada las altas temperaturas de la zona, el agua se evaporar&aacute; por lo que no se generar&aacute;n RILes en esta operaci&oacute;n. &nbsp;&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Adicionalmente, se generar&aacute;n aguas servidas, estimadas en 0,4 m<sup>3</sup>/d&iacute;a, las cuales ser&aacute;n manejadas en ba&ntilde;os qu&iacute;micos. El retiro y disposici&oacute;n final de las aguas servidas estar&aacute; a cargo de una empresa autorizada. </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) Fase de cierre</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">En la fase de cierre, se generar&aacute;n aguas servidas dom&eacute;sticas, 0,16 m<sup>3</sup>/d&iacute;a, las cuales ser&aacute;n manejadas por medio de ba&ntilde;os qu&iacute;micos. El retiro y disposici&oacute;n final de las aguas servidas estar&aacute; a cargo de una empresa autorizada.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores detalles sobre la generaci&oacute;n de residuos l&iacute;quidos se presentan en el numeral 1.8.2 del Adenda 1 de la DIA.<br clear="all" style="page-break-before:always" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.7.3. Residuos s&oacute;lidos</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Fase de construcci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los residuos s&oacute;lidos que se generar&aacute;n durante la fase de construcci&oacute;n se describen a continuaci&oacute;n:&nbsp;</span></span></p>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 5. Residuos que se generar&aacute;n durante la fase de construcci&oacute;n.</b></span></span></p>
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:5.4pt;border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td width="95" valign="top" style="width:70.9pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Tipo de residuos</b></div>
+            </span></span></td>
+            <td width="114" valign="top" style="width:85.3pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Caracterizaci&oacute;n</b></div>
+            </span></span></td>
+            <td width="104" valign="top" style="width:77.7pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Cantidad</b></div>
+            </span></span></td>
+            <td width="132" valign="top" style="width:99.25pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma y lugar almacenamiento   temporal</b></p>
+            </span></span></td>
+            <td width="152" valign="top" style="width:114.15pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma de retiro y lugar de   disposici&oacute;n final</b></p>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="95" style="width:70.9pt;border:solid windowtext 1.0pt;border-top:
+            none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   asimilables a dom&eacute;sticos</span></span></p>
+            </td>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Papeles,   pl&aacute;sticos y residuos org&aacute;nicos.</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">172   kg/d&iacute;a</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Contenedores   estancos en zona de faenas.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por una empresa autorizada con frecuencia m&iacute;nima dos veces por semana.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="95" rowspan="3" style="width:70.9pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   no peligrosos</span></span></p>
+            </td>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Cartones,   embalajes, pl&aacute;sticos, maderas, zunchos met&aacute;licos, pallets, despuntes de   cables, etc.</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">86,2   ton/a&ntilde;o</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Almacenados   en contenedor en zona de acopio de residuos no peligrosos.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por empresa autorizada seg&uacute;n requerimiento.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Paneles</span></span></div>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Menos   de 100 paneles para todo el proyecto.</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Almacenados   en contenedor, en zona de acopio de residuos no peligrosos. </span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los   paneles ser&aacute;n retirados por empresas autorizadas y enviados de vuelta al   fabricante.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Hormig&oacute;n   lavado camiones mixer</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">24 kg</span></span></div>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Acumulaci&oacute;n   en recipientes estanco en zona de acumulaci&oacute;n de residuos no peligrosos. </span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por empresa autorizada seg&uacute;n requerimiento.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="95" rowspan="2" style="width:70.9pt;border:solid windowtext 1.0pt;
+            border-top:none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   peligrosos</span></span></p>
+            </td>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Tarros   vac&iacute;os de productos, aceite usado, pintura, huaipe, </span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Tarros   sika: 18 unidades.</span></span></p>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Tarros   pintura: 9 unidades.</span></span></p>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Gas SF6   3 galones.</span></span></p>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Huapes 15   kg.</span></span></p>
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Envases   vac&iacute;os lubricantes 0,5 (litros): 9 unidades.</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Bodega   de residuos peligrosos habilitada para el proyecto.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por empresa autorizada para transporte y disposici&oacute;n de residuos peligrosos.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Tambores   vac&iacute;os de aceite diel&eacute;ctrico.</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">255   unidades.</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los   tambores se trasladar&aacute;n inmediatamente a un sitio de disposici&oacute;n final, no   ser&aacute;n acopiados temporalmente.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Disposici&oacute;n   final autorizada. </span></span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El detalle de los residuos que se generar&aacute;n por etapas se presenta en el numeral 1.9 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los residuos peligrosos se almacenar&aacute;n temporalmente en una bodega para residuos peligrosos, en tanto, los residuos no peligrosos se almacenar&aacute;n en una zona de acopio de residuos no peligrosos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los m&oacute;dulos no cuentan con elementos que puedan ser consideradas como residuos peligrosos, ya que estar&aacute;n compuestos de vidrio (arena de s&iacute;lice, carbonato de sodio y caliza), silicio cristalino y metales (aluminio y cobre). </span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Fase de operaci&oacute;n</b><b>&nbsp;</b></span></span></div>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 6. Residuos que se generar&aacute;n durante la fase de operaci&oacute;n.</b></span></span></p>
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:5.4pt;border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td width="92" valign="top" style="width:68.8pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Tipo de residuos</b></div>
+            </span></span></td>
+            <td width="114" valign="top" style="width:85.3pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Caracterizaci&oacute;n</b></div>
+            </span></span></td>
+            <td width="123" valign="top" style="width:92.55pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Cantidad</b></div>
+            </span></span></td>
+            <td width="129" valign="top" style="width:97.05pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma y lugar almacenamiento   temporal</b></p>
+            </span></span></td>
+            <td width="138" valign="top" style="width:103.6pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma de retiro y lugar de   disposici&oacute;n final</b></p>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="92" style="width:68.8pt;border:solid windowtext 1.0pt;border-top:
+            none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   asimilables a dom&eacute;sticos</span></span></p>
+            </td>
+            <td width="114" style="width:85.3pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Papeles,   pl&aacute;sticos y residuos org&aacute;nicos.</span></span></p>
+            </td>
+            <td width="123" valign="top" style="width:92.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">2,5   kg/d&iacute;a</span></span></p>
+            </td>
+            <td width="129" valign="top" style="width:97.05pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Contenedores   port&aacute;tiles cerrados con tapa.</span></span></p>
+            </td>
+            <td width="138" valign="top" style="width:103.6pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La   empresa que realizar&aacute; la mantenci&oacute;n llevar&aacute; sus residuos diariamente a su   oficina central.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="92" style="width:68.8pt;border:solid windowtext 1.0pt;border-top:
+            none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   no peligrosos</span></span></p>
+            </td>
+            <td width="114" style="width:85.3pt;border-top:none;border-left:none;
+            border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Huaipes   usados </span></span></p>
+            </td>
+            <td width="123" valign="top" style="width:92.55pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">5   kg/d&iacute;a/mantenci&oacute;n</span></span></p>
+            </td>
+            <td width="129" valign="top" style="width:97.05pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Almacenados   en contenedor estanco ubicados zona de acopio de residuos no peligrosos. </span></span></p>
+            </td>
+            <td width="138" valign="top" style="width:103.6pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">La   empresa autorizada que realizar&aacute; la mantenci&oacute;n llevar&aacute; los residuos   diariamente a su oficina central. </span></span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">En la eventualidad que se generen residuos peligrosos, estos ser&aacute;n retirados por una empresa externa autorizada para el transporte de este tipo de residuos y enviados a un lugar autorizado para su disposici&oacute;n final, dando cumplimiento al D.S. 148/2003 del MINSAL, Reglamento de Residuos Peligrosos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para mayor detalle sobre la generaci&oacute;n de residuos, ver numerales 1.9, 3.3.1, y Anexo 5 del Adenda 2 de la DIA.<br clear="all" style="
+page-break-before:always" />
+</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) Fase de cierre</b><b>&nbsp;</b></span></span></div>
+<p align="center" style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Tabla N&deg; 7. Residuos que se generar&aacute;n durante la fase de cierre.</b></span></span></p>
+<table border="1" cellspacing="0" cellpadding="0" style="margin-left:5.4pt;border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td width="95" valign="top" style="width:70.9pt;border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Tipo de residuos</b></div>
+            </span></span></td>
+            <td width="114" valign="top" style="width:85.3pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Caracterizaci&oacute;n</b></div>
+            </span></span></td>
+            <td width="104" valign="top" style="width:77.7pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <div align="center" style="margin-bottom: 0.0001pt;">&nbsp;</div>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <div align="center" style="margin-bottom: 0.0001pt;"><b>Cantidad</b></div>
+            </span></span></td>
+            <td width="132" valign="top" style="width:99.25pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma y lugar almacenamiento   temporal</b></p>
+            </span></span></td>
+            <td width="152" valign="top" style="width:114.15pt;border:solid windowtext 1.0pt;
+            border-left:none;padding:0cm 5.4pt 0cm 5.4pt">
+            <p align="center" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+            <span style="font-size: 12px;"><span style="font-family: Arial;">
+            <p align="center" style="margin-bottom: 0.0001pt;"><b>Forma de retiro y lugar de   disposici&oacute;n final</b></p>
+            </span></span></td>
+        </tr>
+        <tr>
+            <td width="95" style="width:70.9pt;border:solid windowtext 1.0pt;border-top:
+            none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   asimilables a dom&eacute;sticos</span></span></p>
+            </td>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Papeles,   pl&aacute;sticos y residuos org&aacute;nicos.</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">10   kg/d&iacute;a</span></span></p>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Contenedores   estancos y cerrados con tapa, ubicados en zona de faenas.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por una empresa autorizada con frecuencia m&iacute;nima de dos veces por semana.</span></span></p>
+            </td>
+        </tr>
+        <tr>
+            <td width="95" style="width:70.9pt;border:solid windowtext 1.0pt;border-top:
+            none;
+            padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Residuos   no peligrosos</span></span></p>
+            </td>
+            <td width="114" valign="top" style="width:85.3pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Estructuras   met&aacute;licas y paneles que no puedan ser reutilizados.</span></span></p>
+            </td>
+            <td width="104" valign="top" style="width:77.7pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">30 ton.</span></span></div>
+            </td>
+            <td width="132" valign="top" style="width:99.25pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Almacenados   en contenedor estanco, ubicados zona de acopio de residuos no peligroso.</span></span></p>
+            </td>
+            <td width="152" valign="top" style="width:114.15pt;border-top:none;border-left:
+            none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt">
+            <p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Retiro   por empresa autorizada a lugar de disposici&oacute;n autorizado.</span></span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para mayor detalle sobre la generaci&oacute;n de residuos, ver el numeral 1.9 del Adenda 2 de la DIA.</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>1.7.4. Ruido</b><b>&nbsp;</b></span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Con la finalidad de evaluar los niveles de presi&oacute;n sonora, se realizaron mediciones en puntos cercanos al proyecto, denominados puntos receptores R1, R2, R3, R4 y R5. Posteriormente, se procedi&oacute; a proyectar los niveles de ruido esperados, en funci&oacute;n de las actividades que se realizar&aacute;n en cada una de las fases del proyecto, por medio del software CADNA/A.</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Fase de construcci&oacute;n</b>&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Con las actividades de la fase de construcci&oacute;n se estiman niveles sonoros de 113 Lw, dB (A) por movimiento de tierras y 115 Lw, dB (A) por las obras civiles.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">De acuerdo a la proyecci&oacute;n de niveles de ruido realizada (Tablas N&deg; 7, 8 y 9 del Anexo 7 de la DIA), en la fase de construcci&oacute;n se dar&aacute; cumplimiento a la normativa D.S. 38/11.</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) Fase de operaci&oacute;n </b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Con las actividades de la fase de operaci&oacute;n se estiman niveles sonoros de 108 Lw dB (A) por el uso de camiones para las mantenciones y 70 dB (A) en la LAT.&nbsp; </span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">De acuerdo a la proyecci&oacute;n de niveles de ruido realizada (Tabla N&deg; 10 del Anexo 7 de la DIA), en la fase de operaci&oacute;n se dar&aacute; cumplimiento a la normativa D.S. 38/11.&nbsp;</span></span></div>   </p>
+<p>
+<p><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO II. ANTECEDENTES DEL PROCESO DE EVALUACI&Oacute;N DE IMPACTO AMBIENTAL</b></span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>2.1. S&iacute;ntesis Cronol&oacute;gica de las etapas de la evaluaci&oacute;n de impacto ambiental</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Declaraci&oacute;n de impacto ambiental (DIA) S/N</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por SOLAIREDIRECT GENERACI&Oacute;N II SpA., con fecha 08/08/2013</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Test de admisi&oacute;n S/N</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 16/08/2013&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Oficio solicitud de evaluaci&oacute;n DIA N&ordm; 0957/2013</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 16/08/2013&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones a la DIA (ICSARA) N&ordm; 567</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 25/09/2013</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Adenda S/N</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por SOLAIREDIRECT GENERACI&Oacute;N II SpA., con fecha 13/12/2013&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Solicitud de evaluaci&oacute;n de adenda N&ordm; 1419/2013</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 16/12/2013&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones a la DIA (ICSARA) N&ordm; 0006</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 09/01/2014</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Adenda S/N</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por SOLAIREDIRECT GENERACI&Oacute;N II SpA., con fecha 16/04/2014&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Solicitud de evaluaci&oacute;n de adenda N&ordm; 0325/2014</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 16/04/2014&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Resoluci&oacute;n de ampliaci&oacute;n de plazo N&ordm; 0237/2014</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 24/04/2014</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Adenda S/N</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por SOLAIREDIRECT GENERACI&Oacute;N II SpA., con fecha 29/05/2014&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Solicitud de evaluaci&oacute;n de adenda N&ordm; 0460/2014</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, con fecha 29/05/2014</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>2.2. Referencia a los informes de los organismos de la administraci&oacute;n del Estado con competencia ambiental que participaron de la evaluaci&oacute;n ambiental del proyecto</b></span></span><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><em>Oficio N&ordm;653 sobre la DIA, por Direcci&oacute;n Regional DGA , Regi&oacute;n de Antofagasta, con fecha 26/08/2013; Oficio N&ordm;70-EA/2013 sobre la DIA, por Corporaci&oacute;n Nacional Forestal, Regi&oacute;n de Antofagasta, con fecha 01/09/2013; Oficio N&ordm;107 sobre la DIA, por SEREMI Energ&iacute;a Regi&oacute;n Antofagasta, con fecha 03/09/2013; Oficio N&ordm;335/2013 sobre la DIA, por Direcci&oacute;n Regional SERNATUR, Regi&oacute;n de Antofagasta, con fecha 04/09/2013; Oficio N&ordm;846 sobre la DIA, por SEREMI de Obras P&uacute;blicas, Regi&oacute;n de Antofagasta, con fecha 05/09/2013; Acta de Evaluaci&oacute;n N&deg; 51/2013 sobre la DIA, Reuni&oacute;n Comit&eacute; T&eacute;cnico de Evaluaci&oacute;n con fecha 05/09/2013Oficio N&ordm;373 sobre la DIA, por SEREMI de Agricultura, Regi&oacute;n de Antofagasta, con fecha 06/09/2013; Oficio N&ordm;538 sobre la DIA, por Direcci&oacute;n Regional SAG, Regi&oacute;n de Antofagasta, con fecha 06/09/2013; Oficio N&ordm;438 sobre la DIA, por Secretar&iacute;a Regional Ministerial de Desarrollo Social, Regi&oacute;n de Antofagasta, con fecha 09/09/2013; Oficio N&ordm;675 sobre la DIA, por Superintendencia de Servicios Sanitarios, con fecha 10/09/2013; Oficio N&ordm;1114/2013 sobre la DIA, por SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Antofagasta, con fecha 16/09/2013; Oficio N&ordm;0481 sobre la DIA, por Secretar&iacute;a Regional Ministerial del Medio Ambiente, Regi&oacute;n de Antofagasta, con fecha 16/09/2013; Oficio N&ordm;1585 sobre la DIA, por SEREMI de Salud, Regi&oacute;n de Antofagasta, con fecha 17/09/2013; Oficio N&ordm;3474 sobre la DIA, por Consejo de Monumentos Nacionales, con fecha 23/09/2013; Oficio N&ordm;542 sobre la Adenda 1, por SEREMI de Agricultura, Regi&oacute;n de Antofagasta, con fecha 16/12/2013; Oficio N&ordm;0732 sobre la Adenda 1, por Secretar&iacute;a Regional Ministerial del Medio Ambiente, Regi&oacute;n de Antofagasta, con fecha 19/12/2013; Oficio N&ordm;967 sobre la Adenda 1, por Superintendencia de Servicios Sanitarios, con fecha 23/12/2013; Oficio N&ordm;939 sobre la Adenda 1, por Direcci&oacute;n Regional DGA , Regi&oacute;n de Antofagasta, con fecha 30/12/2013; Oficio N&ordm;803 sobre la Adenda 1, por Direcci&oacute;n Regional SAG, Regi&oacute;n de Antofagasta, con fecha 31/12/2013; Oficio N&ordm;005 sobre la Adenda 1, por SEREMI de Obras P&uacute;blicas, Regi&oacute;n de Antofagasta, con fecha 02/01/2014; Oficio N&ordm;08/2014 sobre la Adenda 1, por SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Antofagasta, con fecha 03/01/2014; Oficio N&ordm;DT 018/2014 sobre la Adenda 1, por SEREMI de Transportes y Telecomunicaciones, Regi&oacute;n de Antofagasta, con fecha 07/01/2014; Oficio N&ordm;0047 sobre la Adenda 1, por SEREMI de Salud, Regi&oacute;n de Antofagasta, con fecha 08/01/2014; Oficio N&ordm;257/2014 sobre la Adenda 2, por SEREMI de Obras P&uacute;blicas, Regi&oacute;n de Antofagasta, con fecha 21/04/2014; Oficio N&ordm;304 sobre la Adenda 2, por Direcci&oacute;n Regional SAG, Regi&oacute;n de Antofagasta, con fecha 24/04/2014; Oficio N&ordm; 158 sobre la Adenda 2, por SEREMI de Agricultura, Regi&oacute;n de Antofagasta, con fecha 29/04/2014; Oficio N&ordm;0830 sobre la Adenda 2, por SEREMI de Salud, Regi&oacute;n de Antofagasta, con fecha 14/05/2014; Oficio N&ordm; 468/2014 sobre la Adenda 2, por SEREMI de Vivienda y Urbanismo, Regi&oacute;n de Antofagasta, con fecha 06/05/2014 Oficio N&ordm;0983 sobre la Adenda 3, por SEREMI de Salud, Regi&oacute;n de Antofagasta, con fecha 04/06/2014.</em></span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>2.3. Constituci&oacute;n y funcionamiento del Comit&eacute; Revisor.</b></span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;"><br type="_moz" />
+</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">En la Evaluaci&oacute;n de la Declaraci&oacute;n de Impacto Ambiental del proyecto &ldquo;Parque Fotovoltaico Capricornio&rdquo;, han sido invitados a participar, coordinados por la Servicio Evaluaci&oacute;n Ambiental, Regi&oacute;n de Antofagasta, los siguientes &oacute;rganos de la administraci&oacute;n del Estado, con competencia ambiental:<br />
+</span></span></div>
+<ul>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Corporaci&oacute;n Nacional Forestal</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Direcci&oacute;n Regional DGA </span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Direcci&oacute;n Regional SAG</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Direcci&oacute;n Regional SEC</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Direcci&oacute;n Regional SERNAGEOMIN</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Direcci&oacute;n Regional SERNATUR</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Gobierno Regional</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Ilustre Municipalidad de Antofagasta</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Oficina Regional CONADI</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI Energ&iacute;a </span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Agricultura</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Bienes Nacionales</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Obras P&uacute;blicas</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Salud</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Transportes y Telecomunicaciones</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Vivienda y Urbanismo</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Desarrollo Social</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI del Medio Ambiente</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Consejo de Monumentos Nacionales</span></span></li>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">Superintendencia de Servicios Sanitarios</span></span></li>
+</ul>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Se excluyeron de participar en la evaluaci&oacute;n del proyecto &ldquo;Parque Fotovoltaico Capricornio&rdquo; realizando un oficio de no participaci&oacute;n en la evaluaci&oacute;n, los siguientes servicios:</span></span></div>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm; 6634</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Direcci&oacute;n Regional SERNAGEOMIN, Regi&oacute;n de Antofagasta, con fecha 28/08/2013</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm; 669</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Direcci&oacute;n Regional SEC, Regi&oacute;n de Antofagasta, con fecha 05/09/2013</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Oficio no participaci&oacute;n en la evaluaci&oacute;n N&ordm; 0194</span></span></p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por Oficina Regional CONADI, Regi&oacute;n de Antofagasta, con fecha 03/09/2013</span></span></p>
+<div style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<ul>
+    <li><span style="font-size: 12px;"><span style="font-family: Arial;">No se pronunciaron durante el proceso de evaluaci&oacute;n&nbsp;</span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">SEREMI de Bienes Nacionales</span></span></p>
+<p>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">Ilustre Municipalidad de Antofagasta</span></span></p></p>
+   <p>
+      <p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO III. CONCLUSIONES RESPECTO DEL CUMPLIMIENTO DE LA NORMATIVA DE CAR&Aacute;CTER AMBIENTAL APLICABLE Y A LA PERTINENCIA DE REALIZAR UNA DECLARACI&Oacute;N DE IMPACTO AMBIENTAL DE ACUERDO A LO ESTABLECIDO EN EL ART&Iacute;CULO 11 DE LA LEY 19.300</b></span></span></p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.	Conclusiones respecto a la normativa ambiental aplicable al proyecto o actividad.</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">A continuaci&oacute;n se presentan los antecedentes para acreditar el cumplimiento de la normativa de car&aacute;cter ambiental aplicable de acuerdo a lo establecido en la letra c) del Art&iacute;culo N&ordm; 15 del Decreto Supremo N&ordm; 95/01 Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental, indic&aacute;ndose los antecedentes necesarios para acreditar que los impactos que generar&iacute;a o presentar&iacute;a el proyecto se ajustan a la normativa ambiental vigente.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1. Normativa de car&aacute;cter ambiental</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.1. Emisiones atmosf&eacute;ricas</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&ordm; 144/1961 del Ministerio de Salud. Norma para evitar emanaciones o contaminantes atmosf&eacute;ricos de cualquier naturaleza;</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>Durante las labores de construcci&oacute;n se generar&aacute;n emisiones de material particulado y gases. Las medidas de control consistir&aacute;n en la humectaci&oacute;n del terreno y caminos. Finalmente, en el &aacute;rea del proyecto no existen receptores cercanos que puedan verse afectados. Para mayor detalle, ver el numeral 1.7.1 del presente Informe Consolidado de Evaluaci&oacute;n.&nbsp;</span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&deg; 138/2005 del Ministerio de Salud. Establece Obligaci&oacute;n de declarar emisiones que indica.</b>&nbsp;</span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> El proyecto contempla la utilizaci&oacute;n de un grupo electr&oacute;geno de 50 KW, para la construcci&oacute;n de la primera etapa del proyecto, cuyas emisiones ser&aacute;n declaradas anualmente. </span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></div>
+<ul style="margin-top:0cm" type="disc">
+    <li style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto N&deg; 47/1992 del Ministerio      de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones. </b>&nbsp;</span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> Se dar&aacute; cumplimiento a las medidas de control de emisiones de polvo, tales como humectaci&oacute;n del terreno, transporte de materiales con carga cubierta y aseo de la obras.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.2. Ruido</b></span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&ordm; 38/2011 del Ministerio del Medio Ambiente. Establece norma de emisi&oacute;n de ruidos generados por fuentes emisoras que indica.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>De acuerdo a la evaluaci&oacute;n del agente f&iacute;sico ruido se presentan niveles de ruido conformes con los l&iacute;mites permisibles establecidos en la legislaci&oacute;n vigente. Para mayor detalle, ver el numeral 1.7.4 del presente Informe Consolidado de Evaluaci&oacute;n.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.3. Residuos l&iacute;quidos</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto con Fuerza de Ley N&ordm; 725/1967 del Ministerio de Salud. C&oacute;digo Sanitario;</b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&ordm; 594/1999 del Ministerio de Salud. Reglamento sobre condiciones sanitarias y ambientales b&aacute;sicas en los lugares de trabajo.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> El proyecto generar&aacute; aguas servidas dom&eacute;sticas, en todas sus fases, las cuales ser&aacute;n manejadas por medio de ba&ntilde;os qu&iacute;micos, con disposici&oacute;n final por parte de una empresa autorizada. Adem&aacute;s, se generar&aacute;n RILes del lavado de camiones mixer, los cuales ser&aacute;n manejados en recipientes estancos. Mayores antecedentes se presentan en el numeral 1.7.2 del presente Informe Consolidado de Evaluaci&oacute;n.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.4. Residuos s&oacute;lidos</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto con Fuerza de Ley N&ordm; 725/1967 del Ministerio de Salud. C&oacute;digo Sanitario; </b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&ordm; 594/1999 del Ministerio de Salud. Reglamento sobre condiciones sanitarias y ambientales b&aacute;sicas en los lugares de trabajo; </b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&ordm; 148/2003 del Ministerio de Salud. Reglamento Sanitario sobre Manejo de Residuos Peligrosos. </b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&deg; 4/2009 del Ministerio Secretar&iacute;a General de la Presidencia. Reglamento sobre el manejo de lodos generados en plantas de tratamiento de aguas servidas. </b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> Durante la ejecuci&oacute;n del proyecto se generar&aacute;n residuos s&oacute;lidos dom&eacute;sticos, peligrosos y no peligrosos. Su manejo, almacenamiento temporal y disposici&oacute;n final se realizar&aacute; de acuerdo a la normativa. Mayores antecedentes se presentan en el numeral 1.7.3 del presente Informe Consolidado de Evaluaci&oacute;n y numeral 2.2 del Adenda 1 de la DIA.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.5. Fauna</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Ley N&ordm; 19.473 del Ministerio de Agricultura. Ley de Caza y su Reglamento (D.S. N&deg; 05/1998). </b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>Durante la campa&ntilde;a de terreno se pudo determinar la presencia de 2 especies de aves. Sin perjuicio de lo anterior, el proyecto considera la prohibici&oacute;n de caza en todas sus fases.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.6. Contaminaci&oacute;n Lum&iacute;nica</b></span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<ul style="margin-top:0cm" type="disc">
+    <li style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto N&deg; 43/2012 del Ministerio      del Medio Ambiente. Establece norma de emisi&oacute;n para la regulaci&oacute;n de la      contaminaci&oacute;n lum&iacute;nica, elaborada a partir de la revisi&oacute;n del Decreto N&deg;      686 de 1998 del Ministerio de Econom&iacute;a, Fomento y Reconstrucci&oacute;n.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>No se sobrepasar&aacute; la cantidad m&aacute;xima permitida de emisi&oacute;n lum&iacute;nica hacia los cielos nocturnos. Esto ser&aacute; garantizado a trav&eacute;s de la certificaci&oacute;n previa de la instalaci&oacute;n de la iluminaci&oacute;n.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.7. Patrimonio cultural</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Ley N&ordm; 17.288/1970 del Ministerio de Educaci&oacute;n. Ley sobre Monumentos Nacionales Legisla sobre Monumentos Nacionales.</b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&deg; 484/1990 del Ministerio de Educaci&oacute;n. Reglamento de la Ley N&deg; 17.288 relativo a excavaciones y/o prospecciones arqueol&oacute;gicas, antropol&oacute;gicas y paleontol&oacute;gicas. </b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>En caso de hallarse ruinas u objetos de car&aacute;cter hist&oacute;rico, antropol&oacute;gico u arqueol&oacute;gico, con motivo de cualquier excavaci&oacute;n, estos hallazgos ser&aacute;n denunciados a las autoridades competentes, incluido al Consejo de Monumentos Nacionales. </span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.1.8. Otras normativas</b><b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Resoluci&oacute;n Exenta N&ordm; 133/2005 del SAG. Establece regulaciones cuarentenarias para ingreso de embalajes de madera.</b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Resoluci&oacute;n Exenta N&ordm; 2.859/2007 del SAG Establece la norma m&iacute;nima de aplicaci&oacute;n de bromuro de metilo.</b>&nbsp;</span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> Se utilizar&aacute;n embalajes de madera certificados para materiales y equipos que ser&aacute;n llevados al proyecto, dando cumplimiento a la normativa indicada.<b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Resoluci&oacute;n Exenta N&deg; 1001/1997 del Ministerio de Salud. Establece obligatoriedad de notificar al Servicio de Salud de Antofagasta, accidentes por derrames de productos qu&iacute;micos.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento:</b> Dado que solamente en la fase de construcci&oacute;n del proyecto se utilizar&aacute;n sustancias qu&iacute;micas (aceite diel&eacute;ctrico, aceite de maquinarias, pinturas, etc.), se establecer&aacute; en cada simulacro anual sobre evento no deseado, la obligaci&oacute;n de informar a la SEREMI de Salud Regi&oacute;n de Antofagasta en caso de derrame de sustancias qu&iacute;micas.<b>&nbsp;</b></span></span></p>
+<ul>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>D.F.L. MOP N&deg; 850/1997 del Ministerio de Obras P&uacute;blicas. </b></span></span></li>
+    <li style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Resoluci&oacute;n D.V. N&deg; 232/2002 del Ministerio de Obras P&uacute;blicas, art&iacute;culo N&deg; 1.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>En relaci&oacute;n a los art&iacute;culos 40 y 41 del Decreto con Fuerza de Ley ya citado y el art&iacute;culo 1 de la Resoluci&oacute;n N&deg; 232, se solicitar&aacute; la correspondiente autorizaci&oacute;n a la Direcci&oacute;n de Vialidad, la cual otorgar&aacute; las condiciones respectivas para la intervenci&oacute;n vial en el camino p&uacute;blico B-410 de la zona interurbana de la Comuna de Antofagasta. </span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<ul style="margin-top:0cm" type="disc">
+    <li style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&deg; 75/1987 del      Ministerio de Transporte y Telecomunicaciones. Establece condiciones para      el transporte de cargas que indica.</b><b>&nbsp;</b></span></span></li>
+</ul>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>En la fase de construcci&oacute;n se adoptar&aacute;n las medidas que dicen relaci&oacute;n con el transporte de material, tales como: encarpado de camiones (con lona) y la restricci&oacute;n de la velocidad a veh&iacute;culos en los caminos interiores a trav&eacute;s de la se&ntilde;al&eacute;tica que corresponda. </span></span></p>
+<div style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&nbsp;</b></span></span></div>
+<ul style="margin-top:0cm" type="disc">
+    <li style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Decreto Supremo N&deg; 298/1994 del      Ministerio de Transporte y Telecomunicaciones. Reglamento Transporte de      cargas peligrosas por calles y caminos. </b><b>&nbsp;</b></span></span></li>
+</ul>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">                                                                                                                                                                  </span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Forma de cumplimiento: </b>El proyecto si contempla el transporte de residuos peligrosos, por lo que el titular exigir&aacute; que sus contratistas cumplan con las condiciones de transporte de cargas que sean peligrosas o representen riesgos para la salud de las personas.&nbsp;</span></span></p>   </p>
+   <p>
+      <p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>3.2.	Conclusiones respecto a los efectos, caracter&iacute;sticas y circunstancias establecidos en el art&iacute;culo 11 de la ley 19.300.</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Seg&uacute;n el art&iacute;culo 4 del Reglamento del SEIA <i>&ldquo;El titular de un proyecto o actividad de los comprendidos en el art&iacute;culo 3 de este Reglamento, o aquel que se acoja voluntariamente al SEIA, deber&aacute; presentar una Declaraci&oacute;n de Impacto Ambiental, salvo que dicho proyecto o actividad genere o presente alguno de los efectos, caracter&iacute;sticas o circunstancias contemplados en el art&iacute;culo 11 de la Ley y en los art&iacute;culos siguientes de este T&iacute;tulo, en cuyo caso deber&aacute; presentar un Estudio de Impacto Ambiental&rdquo;</i>.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">A continuaci&oacute;n, se analiza el proyecto de acuerdo a los art&iacute;culos 5&ordm; al 11&ordm; del Reglamento (a excepci&oacute;n del art&iacute;culo 7&ordm;) que son los que permiten definir si el proyecto debe presentar una Declaraci&oacute;n de Impacto Ambiental o un Estudio de Impacto Ambiental.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 5: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA RIESGO PARA LA SALUD DE LA POBLACI&Oacute;N, DEBIDO A LA CANTIDAD Y CALIDAD DE LOS EFLUENTES, EMISIONES O RESIDUOS QUE GENERA O PRODUCE.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Lo establecido en las normas primarias de calidad ambiental y de emisi&oacute;n vigentes. A falta de tales normas, se utilizar&aacute;n como referencia las vigentes en los Estados que se se&ntilde;alan en el art&iacute;culo 7 del presente Reglamento.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no afectar&aacute; el cumplimiento de las normas de calidad ambiental ni de emisi&oacute;n vigentes. Las emisiones m&aacute;s relevantes se generar&aacute;n durante la fase de construcci&oacute;n, tal como se indica en el numeral 1.7.1 del presente Informe Consolidado de Evaluaci&oacute;n. Sin embargo, las emisiones atmosf&eacute;ricas no generar&aacute;n riesgo para la salud de la poblaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) La composici&oacute;n, peligrosidad, cantidad y concentraci&oacute;n de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) La frecuencia, duraci&oacute;n y lugar de las descargas de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los residuos l&iacute;quidos corresponder&aacute;n a aguas servidas, las cuales ser&aacute;n manejadas por medio de ba&ntilde;os qu&iacute;micos y posteriormente, retiradas y dispuestas finalmente por una empresa autorizada. Mayores antecedentes se presentan en el numeral 1.7.2 del presenta Informe Consolidado de Evaluaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) La composici&oacute;n, peligrosidad y cantidad de residuos s&oacute;lidos;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>e) La frecuencia, duraci&oacute;n y lugar del manejo de residuos s&oacute;lidos.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los residuos s&oacute;lidos que se generar&aacute;n en el proyecto y su disposici&oacute;n final, se describen en el numeral 1.7.3 del presente Informe Consolidado.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">En base a lo anterior, el proyecto no ocasionar&aacute; riesgo a la salud de la poblaci&oacute;n a causa de la composici&oacute;n, peligrosidad, cantidad de residuos s&oacute;lidos, ni tampoco por la frecuencia, duraci&oacute;n ni por el lugar de manejo de dichos residuos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>f) La diferencia entre los niveles estimados de ruido emitido por el proyecto o actividad y el nivel de ruido de fondo representativo y caracter&iacute;stico del entorno donde exista poblaci&oacute;n humana permanente.</b><b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">De acuerdo a la evaluaci&oacute;n f&iacute;sica del ruido, los niveles de emisi&oacute;n no superar&aacute;n los l&iacute;mites permisibles establecidos en la legislaci&oacute;n vigente.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>g) Las formas de energ&iacute;a, radiaci&oacute;n o vibraciones generadas por el proyecto o actividad.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no generar&aacute; energ&iacute;a, radiaci&oacute;n o vibraci&oacute;n que represente riesgo para la salud de la poblaci&oacute;n.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>h) Los efectos de la combinaci&oacute;n y/o interacci&oacute;n conocida de los contaminantes emitidos o generados por el proyecto o actividad.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no generar&aacute; residuos o efluentes dom&eacute;sticos, industriales o peligrosos, cuya combinaci&oacute;n o interacci&oacute;n con otras sustancias, o entre ellos, puedan constituir un riesgo para la salud de la poblaci&oacute;n y/o los recursos naturales renovables.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 6: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA EFECTOS ADVERSOS SIGNIFICATIVOS SOBRE LA CANTIDAD Y CALIDAD DE LOS RECURSOS NATURALES RENOVABLES, INCLUIDOS EL SUELO, AGUA Y AIRE.</b><b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) Lo establecido en las normas secundarias de calidad ambiental y de emisi&oacute;n vigentes. A falta de tales normas, se utilizar&aacute;n como referencia las vigentes en los Estados que se se&ntilde;alan en el art&iacute;culo 7 del Reglamento del SEIA;</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Ver numeral 3.2. de letras a) y b) del art&iacute;culo 5 del presente Informe Consolidado de Evaluaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">De acuerdo a los antecedentes presentados, el proyecto no generar&aacute; efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, ya que no se superar&aacute;n los l&iacute;mites establecidos en las normas secundarias de calidad ambiental y de emisi&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) La composici&oacute;n, peligrosidad, cantidad y concentraci&oacute;n de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) La frecuencia, duraci&oacute;n y lugar de las descargas de los efluentes l&iacute;quidos y de las emisiones a la atm&oacute;sfera.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Los efluentes l&iacute;quidos y las emisiones atmosf&eacute;ricas, dadas sus caracter&iacute;sticas, no generar&aacute;n efectos adversos significativos sobre los recursos naturales renovables. Ver numeral 3.2., letras b) y c) del art&iacute;culo 5 del presente Informe Consolidado de Evaluaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) La composici&oacute;n, peligrosidad y cantidad de residuos s&oacute;lidos;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>e) La frecuencia, duraci&oacute;n y lugar del manejo de residuos s&oacute;lidos</b>.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">En base a los antecedentes presentados, sobre las caracter&iacute;sticas de los residuos s&oacute;lidos a generarse es posible se&ntilde;alar que los residuos s&oacute;lidos no generar&aacute;n efectos adversos significativos sobre los recursos naturales renovables. Ver numeral 3.2., letras d) y e) del art&iacute;culo 5 del presente Informe Consolidado de Evaluaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>f) La diferencia entre los niveles estimados de inmisi&oacute;n de ruido con proyecto o actividad y el nivel de ruido de fondo representativo y caracter&iacute;stico del entorno donde se concentre fauna nativa asociada a h&aacute;bitat de relevancia para su nidificaci&oacute;n;</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no generar&aacute; niveles de ruido relevantes en ninguna de sus fases.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>g) Las formas de energ&iacute;a, radiaci&oacute;n o vibraciones generadas por el proyecto o actividad.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Si bien el proyecto generar&aacute; energ&iacute;a a partir de la radiaci&oacute;n solar, esta energ&iacute;a no generar&aacute; efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>h) Los efectos de la combinaci&oacute;n y/o interacci&oacute;n conocida de los contaminantes emitidos y/o generados por el proyecto o actividad.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no generar&aacute; residuos o efluentes cuya combinaci&oacute;n o interacci&oacute;n con otras sustancias, o entre ellos, puedan generar efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>i) La relaci&oacute;n entre las emisiones de los contaminantes generados por el proyecto o actividad y la calidad ambiental de los recursos naturales renovables.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Considerando que existir&aacute; una baja generaci&oacute;n de residuos, efluentes y emisiones, se puede establecer que el proyecto no afectar&aacute; la calidad ambiental de los recursos naturales renovables.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>j) La capacidad de diluci&oacute;n, dispersi&oacute;n, autodepuraci&oacute;n, asimilaci&oacute;n y regeneraci&oacute;n de los recursos naturales renovables presentes en el &aacute;rea de influencia del proyecto o actividad.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no afectar&aacute; la capacidad de diluci&oacute;n, dispersi&oacute;n, autodepuraci&oacute;n, asimilaci&oacute;n y regeneraci&oacute;n de los recursos naturales renovables.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>k) La cantidad y superficie de vegetaci&oacute;n nativa intervenida y/o explotada, as&iacute; como su forma de intervenci&oacute;n y/o explotaci&oacute;n;</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El &aacute;rea del proyecto presenta ausencia de especies vegetales, ya que la zona en donde se emplazar&aacute; corresponde a desierto absoluto. De acuerdo a lo anterior, el proyecto no intervendr&aacute; y/o explotar&aacute; vegetaci&oacute;n nativa.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>l) La cantidad de fauna silvestre intervenida y/o explotada, as&iacute; como su forma de intervenci&oacute;n y/o explotaci&oacute;n;</b><b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La caracterizaci&oacute;n de la fauna en el &aacute;rea de influencia del proyecto se presenta en el Anexo 2.1 de la DIA. En el &aacute;rea se constat&oacute; la presencia de Gaviota garuma (<i>Larus modestus</i>) y Jote de cabeza colorada (<i>Cathartes aura</i>). Para el caso de Gaviota garuma, especie en categor&iacute;a de conservaci&oacute;n vulnerable, se estima que su presencia fue ocasional, ya que no se registraron polluelos, nidos ni evidencias de nidificaci&oacute;n, adem&aacute;s de que el &aacute;rea no presenta caracter&iacute;sticas descritas, seg&uacute;n la literatura, como h&aacute;bitat de nidificaci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por lo anterior, el proyecto no considera la intervenci&oacute;n y/o explotaci&oacute;n de fauna silvestre. Sin embargo, en caso de una eventualidad, se realizar&aacute; el procedimiento de contingencia de fauna silvestre presentado en el numeral 1.6.2 del Adenda 2 de la DIA.<b>&nbsp;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>m) El estado de conservaci&oacute;n en que se encuentren especies de flora o de fauna a extraer, explotar, alterar o manejar, de acuerdo a lo indicado en los listados nacionales de especies en peligro de extinci&oacute;n, vulnerables, raras o insuficientemente conocidas.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Respecto de medidas de control y/o prevenci&oacute;n de potenciales efectos sobre la especie Gaviota garuma (<i>Larus modestus</i>), se implementar&aacute;n medidas para evitar la colisi&oacute;n de las aves en los cables y la electrocuci&oacute;n en las torres y postes del tendido el&eacute;ctrico.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Para evitar la colisi&oacute;n, se llevar&aacute; a cabo el marcaje de los cables del tendido el&eacute;ctrico para realzar la visibilidad, especialmente del cable de guardia, con alg&uacute;n tipo de dispositivo disuasivo del vuelo llamado &ldquo;salva p&aacute;jaros&rdquo; que funcione de d&iacute;a y noche, con una cercan&iacute;a entre dispositivos que asegure la visibilidad para la especie. Al respecto, el dispositivo debe funcionar en la oscuridad puesto que en per&iacute;odo de nidificaci&oacute;n, la especie transita de noche entre la costa y el interior, para alimentar a los polluelos. Por otro lado, en las estructuras de paso o postes de la LAT se instalar&aacute;n aisladores en todas las estructuras conductoras donde las aves podr&iacute;an posarse (percharse), y en las estructuras de anclaje o torres se instalar&aacute;n estructuras disuasivas de la percha de las aves (ej.: estructura antipercha tipo peineta de metal). </span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">En forma adicional y complementaria a esto, se implementar&aacute; una medida de seguimiento a las medidas reci&eacute;n mencionadas, la cual consistir&aacute; en un monitoreo de la efectividad de dichas medidas, durante los meses de noviembre, diciembre, enero y febrero, per&iacute;odo reproductivo de la Gaviota garuma. Durante este monitoreo se proceder&aacute; a observar y registrar hora, altura y direcci&oacute;n de vuelo de las gaviotas durante su tr&aacute;nsito en el &aacute;rea de la LAT y se revisar&aacute; toda el &aacute;rea en b&uacute;squeda de posibles evidencias de colisi&oacute;n y/o electrocuci&oacute;n, tales como restos corporales. Esto, con el prop&oacute;sito de comprobar la efectividad de la medida o en caso contrario, implementar la mejora adaptativa de las medidas propuestas. Para mayor detalle, ver numeral 4.1 del Adenda 1 de la DIA y numeral 1.6.1 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>n) El volumen, caudal y/o superficie, seg&uacute;n corresponda, de recursos h&iacute;dricos a intervenir y/o explotar. </b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no considera la intervenci&oacute;n y/o explotaci&oacute;n de recursos h&iacute;dricos. El agua requerida para el abastecimiento en construcci&oacute;n y operaci&oacute;n ser&aacute; comprada a una empresa autorizada.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>&ntilde;) Las alteraciones que pueda generar sobre otros elementos naturales y/o artificiales del medio ambiente la introducci&oacute;n al territorio nacional de alguna especie de flora o de fauna; as&iacute; como la introducci&oacute;n al territorio nacional, o uso, de organismos modificados gen&eacute;ticamente o mediante otras t&eacute;cnicas similares.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no generar&aacute; alteraciones a otros elementos naturales y/o artificiales del medio ambiente, ya que no introduce al territorio nacional ninguna especie de flora o fauna, ni de organismos modificados gen&eacute;ticamente o mediante t&eacute;cnicas similares.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>o) La superficie de suelo susceptible de perderse o degradarse por erosi&oacute;n, compactaci&oacute;n o contaminaci&oacute;n.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La intervenci&oacute;n sobre el predio se desarrollar&aacute; en forma puntual debido a la instalaci&oacute;n de los m&oacute;dulos fotovoltaicos, sin embargo, los suelos presentes en el &aacute;rea del proyecto se caracterizan por su carencia de horizontes bien desarrollados, con poca evoluci&oacute;n debido a la alta aridez de la zona y su alto contenido salino y pH elevado; por lo que se puede establecer que los suelos carecen de aptitudes agrol&oacute;gicas desde el punto de vista de la productividad agr&iacute;cola y forestal.&nbsp;&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>p) La diversidad biol&oacute;gica presente en el &aacute;rea de influencia del proyecto o actividad y su capacidad de regeneraci&oacute;n.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Dada las caracter&iacute;sticas de aridez y debido a la ausencia de especies vegetales y fauna silvestre en el &aacute;rea de influencia del proyecto, es posible determinar que no se generar&aacute;n efectos sobre la diversidad biol&oacute;gica y su capacidad de regeneraci&oacute;n.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>q) La superficie o volumen de un glaciar susceptible de modificarse.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">No se contempla la intervenci&oacute;n de glaciares.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 8: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA REASENTAMIENTO DE COMUNIDADES HUMANAS O ALTERACI&Oacute;N SIGNIFICATIVA DE LOS SISTEMAS DE VIDA Y COSTUMBRES DE GRUPOS HUMANOS.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) En cuanto a la dimensi&oacute;n geogr&aacute;fica, consistente en la distribuci&oacute;n de los grupos humanos en el territorio y la estructura espacial de sus relaciones, considerando la densidad y distribuci&oacute;n espacial de la poblaci&oacute;n; el tama&ntilde;o de los predios y tenencia de la tierra; y los flujos de comunicaci&oacute;n y transporte;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) En cuanto a la dimensi&oacute;n demogr&aacute;fica, consistente en la estructura de la poblaci&oacute;n local por edades, sexo, rama de actividad, categor&iacute;a ocupacional y status migratorio, considerando la estructura urbano rural; la estructura seg&uacute;n rama de actividad econ&oacute;mica y categor&iacute;a ocupacional; la poblaci&oacute;n econ&oacute;micamente activa; la estructura de edad y sexo; la escolaridad y nivel de instrucci&oacute;n; y las migraciones;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) En cuanto a la dimensi&oacute;n antropol&oacute;gica, considerando las caracter&iacute;sticas &eacute;tnicas; y las manifestaciones de la cultura, tales como ceremonias religiosas, peregrinaciones, procesiones, celebraciones, festivales, torneos, ferias y mercados;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) En cuanto a la dimensi&oacute;n socio-econ&oacute;mica, considerando el empleo y desempleo; y la presencia de actividades productivas dependientes de la extracci&oacute;n de recursos naturales por parte del grupo humano, en forma individual o asociativa; o</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>e) En cuanto a la dimensi&oacute;n de bienestar social b&aacute;sico, relativo al acceso del grupo humano a bienes, equipamiento y servicios, tales como vivienda, transporte, energ&iacute;a, salud, educaci&oacute;n y sanitarios.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no afectar&aacute; sistemas de vida o grupo humano alguno, considerando que en el &aacute;rea del proyecto no existe poblaci&oacute;n, comunidades o grupos humanos. Las actividades del proyecto no generar&aacute;n alteraciones significativas sobre la dimensi&oacute;n demogr&aacute;fica puesto que no se contempla la instalaci&oacute;n de campamentos en el &aacute;rea.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Por lo tanto, el proyecto no generar&aacute; reasentamiento de comunidades humanas o alteraci&oacute;n significativa de los sistemas de vida y costumbre de grupos humanos.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 9: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD SE LOCALIZA PR&Oacute;XIMO A POBLACI&Oacute;N, RECURSOS Y &Aacute;REAS PROTEGIDAS SUSCEPTIBLES DE SER AFECTADOS, AS&Iacute; COMO EL VALOR AMBIENTAL DEL TERRITORIO EN QUE SE PRETENDE EMPLAZAR.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) La magnitud o duraci&oacute;n de la intervenci&oacute;n o emplazamiento del proyecto en o alrededor de &aacute;reas donde habite poblaci&oacute;n protegida por leyes especiales;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) La magnitud o duraci&oacute;n de la intervenci&oacute;n o emplazamiento del proyecto en o alrededor de &aacute;reas donde existen recursos protegidos en forma oficial;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) La magnitud o duraci&oacute;n de la intervenci&oacute;n o emplazamiento del proyecto en o alrededor de &aacute;reas protegidas o colocadas bajo protecci&oacute;n oficial.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto no se localiza en o pr&oacute;ximo a poblaciones, recursos y &aacute;reas protegidas, sitios prioritarios para la conservaci&oacute;n, humedales protegidos y glaciares, susceptibles de ser afectados, as&iacute; como no afectar&aacute; el valor ambiental del territorio en que se pretende emplazar.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 10: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA ALTERACI&Oacute;N SIGNIFICATIVA, EN T&Eacute;RMINOS DE MAGNITUD O DURACI&Oacute;N, DEL VALOR PAISAJ&Iacute;STICO O TUR&Iacute;STICO DE UNA ZONA.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) La intervenci&oacute;n o emplazamiento del Proyecto o actividad en zonas con valor paisaj&iacute;stico y/o tur&iacute;stico;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) La duraci&oacute;n o la magnitud en que se alteren recursos o elementos del medio ambiente de las zonas con valor paisaj&iacute;stico o tur&iacute;stico;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) La duraci&oacute;n o la magnitud en que se obstruye la visibilidad a zonas con valor paisaj&iacute;stico;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) La intervenci&oacute;n o emplazamiento del proyecto o actividad en un &aacute;rea declarada zona o centro de inter&eacute;s tur&iacute;stico nacional, seg&uacute;n lo dispuesto en el Decreto Ley N&ordm; 1.224 de 1975.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Teniendo en consideraci&oacute;n las caracter&iacute;sticas intr&iacute;nsecas del paisaje y las caracter&iacute;sticas constructivas de las estructuras requeridas por el proyecto, se puede decir que el proyecto no tendr&aacute; accesibilidad visual desde la ruta B-14 (Anexo 2.3 de la DIA, L&iacute;nea Base Paisaje). Por otra parte, el proyecto no se encuentra en ni pr&oacute;ximo a alg&uacute;n &aacute;rea declarada zona o centro de inter&eacute;s tur&iacute;stico nacional.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">De acuerdo a los antecedentes presentados, se puede se&ntilde;alar que el proyecto no generar&aacute; o presentar&aacute; alteraci&oacute;n significativa, en t&eacute;rminos de magnitud o duraci&oacute;n, del valor paisaj&iacute;stico o tur&iacute;stico de la zona.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>ART&Iacute;CULO 11: EL TITULAR DEBER&Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA ALTERACI&Oacute;N DE MONUMENTOS, SITIOS CON VALOR ANTROPOL&Oacute;GICO, ARQUEOL&Oacute;GICO, HIST&Oacute;RICO Y, EN GENERAL, LOS PERTENECIENTES AL PATRIMONIO CULTURAL.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>a) La proximidad a alg&uacute;n Monumento Nacional de aquellos definidos por la Ley 17.288;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>b) La magnitud en que se remueva, destruya, excave, traslade, deteriore o se modifique en forma permanente alg&uacute;n Monumento Nacional de aquellos definidos por la Ley 17.288;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>c) La magnitud en que se modifique o deteriore en forma permanente construcciones, lugares o sitios que por sus caracter&iacute;sticas constructivas, por su antig&uuml;edad, por su valor cient&iacute;fico, por su contexto hist&oacute;rico o por su singularidad, pertenecen al patrimonio cultural;</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>d) La proximidad a lugares o sitios en que se lleven a cabo manifestaciones propias de la cultura o folclore de alg&uacute;n pueblo, comunidad o grupo humano.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Las evidencias patrimoniales registradas, corresponder&aacute;n a ocupaciones hist&oacute;ricas del tipo lineal. Por otra parte, se registraron elementos hist&oacute;ricos denominados hallazgos aislados (Anexo 2.4 de la DIA). Las medidas de manejo propuestas para el manejo de estos elementos ser&aacute;n:&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">a) Elementos patrimoniales aislados: Topograf&iacute;a de los materiales, aislaci&oacute;n del elemento por medio de cercado de protecci&oacute;n perimetral (cerco met&aacute;lico tipo ACMAFOR, de 60 metros por lado aproximado, de 2 m de altura, con protecci&oacute;n anti trepado de alambre de p&uacute;a galvanizado y se&ntilde;al&eacute;tica) y registro exhaustivo de cada uno. En caso de que no sea posible realizar la actividad descrita, se realizar&aacute; una recolecci&oacute;n, por un arque&oacute;logo, previa autorizaci&oacute;n del Consejo de Monumentos Nacionales.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">b) Rasgos lineales: Registro exhaustivo por espacio de 1 km a cada lado (levantamiento topogr&aacute;fico, dibujos de planta, registro fotogr&aacute;fico en detalles, contextualizaci&oacute;n hist&oacute;rica).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">c) Implementaci&oacute;n de monitoreo arqueol&oacute;gico permanente en las obras y actividades que consideren remoci&oacute;n de la superficie.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">d) Inducci&oacute;n arqueol&oacute;gica al personal que ejecutar&aacute; las obras, con informes remitidos al Consejo de Monumentos Nacionales.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Mayores antecedentes se presentan en el numeral 4.2 del Adenda 1 de la DIA.&nbsp;</span></span></p>
+<p class="texto" style="text-align: justify;">&nbsp;</p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">En base a lo anterior, el proyecto no generar&aacute; o presentar&aacute; alteraciones de monumentos, sitios con valor antropol&oacute;gico, arqueol&oacute;gico, hist&oacute;rico y en general, los pertenecientes al patrimonio cultural.&nbsp;</span></span></p>   </p>
+<p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO IV. INDICACI&Oacute;N DE LOS PERMISOS AMBIENTALES SECTORIALES ASOCIADOS AL PROYECTO</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El proyecto requiere contar con los siguientes Permisos Ambientales Sectorial de acuerdo a lo indicado en el T&iacute;tulo VII del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental (SEIA).&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Art&iacute;culo 90. En el permiso para la construcci&oacute;n, modificaci&oacute;n y ampliaci&oacute;n de cualquier obra p&uacute;blica o particular destinada a la evacuaci&oacute;n, tratamiento o disposici&oacute;n final de residuos industriales o mineros, a que se refiere el art&iacute;culo 71 letra b) del DFL N&deg; 725/67, C&oacute;digo Sanitario. </b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El permiso aplica para el tratamiento de RILes provenientes del lavado de camiones mixer durante la fase de construcci&oacute;n. Los requisitos para su otorgamiento y contenidos t&eacute;cnicos y formales necesarios para acreditar su cumplimiento se detallan en el Anexo 6 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La SEREMI de Salud de la Regi&oacute;n de Antofagasta, mediante ORD. N&ordm; 983 de fecha 04 de junio del 2014, se pronunci&oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&ordm; 90 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Art&iacute;culo 93. En los permisos para la construcci&oacute;n, modificaci&oacute;n y ampliaci&oacute;n de cualquier planta de tratamiento de basuras y desperdicios de cualquier clase; o para la instalaci&oacute;n de todo lugar destinado a la acumulaci&oacute;n, selecci&oacute;n, industrializaci&oacute;n, comercio o disposici&oacute;n final de basuras y desperdicios de cualquier clase, a que se refieren los art&iacute;culos 79 y 80 del D.F.L. N&deg; 725/67, C&oacute;digo Sanitario.</b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El permiso aplica para una bodega de almacenamiento de residuos peligrosos adem&aacute;s de una zona de acopio temporal de residuos s&oacute;lidos no peligrosos, ambas instalaciones para la fase de construcci&oacute;n. Los requisitos para su otorgamiento y contenidos t&eacute;cnicos y formales necesarios para acreditar su cumplimiento se detallan en el Anexo 5 del Adenda 2 de la DIA.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La SEREMI de Salud de la Regi&oacute;n de Antofagasta, mediante ORD. N&ordm; 983 de fecha 04 de junio del 2014, se pronunci&oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&ordm; 93 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>Art&iacute;culo 96. En el permiso para subdividir y urbanizar terrenos rurales para complementar alguna actividad industrial con viviendas, dotar de equipamiento a alg&uacute;n sector rural, o habilitar un balneario o campamento tur&iacute;stico; o para las construcciones industriales, de equipamiento, turismo y poblaciones, fuera de los l&iacute;mites urbanos, a que se refieren los incisos 3&deg; y 4&deg; del art&iacute;culo 55 del D.F.L. N&deg; 458/75 del Ministerio de Vivienda y Urbanismo. </b>&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El permiso aplica para las instalaciones permanentes y temporales del proyecto, con una superficie total de 125,08 ha. Entre las instalaciones permanentes se incluye paneles fotovoltaicos (125,06 ha) y salas de equipos (0,00338 ha); entre las instalaciones temporales se incluyen oficinas (0,009 ha), bodega (0,0027 ha), bodega de residuos peligrosos (0,0009 ha) y comedor (0,0036 ha). Los requisitos para su otorgamiento y contenidos t&eacute;cnicos y formales necesarios para acreditar su cumplimiento se detallan en el numeral 4.2 de la DIA, numeral 3.5 del Adenda 1 de la DIA y los Anexos 8 y 9 del Adenda 2 de la DIA.&nbsp;</span></span>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La SEREMI de Agricultura de la Regi&oacute;n de Antofagasta, mediante ORD. N&ordm; 158 de fecha 25 de abril del 2014, se pronunci&oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&ordm; 96 del Reglamento del Sistema de Evaluaci&oacute;n de Impacto Ambiental.</span></span></p></p>
+<p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO V. COMPROMISOS AMBIENTALES VOLUNTARIOS</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">5.1. Se mantendr&aacute; un registro y control sobre el punto de abastecimiento de agua industrial a emplear por los camiones aljibes que la suministrar&aacute;n al proyecto. Adem&aacute;s, se remitir&aacute; a la Superintendencia del Medio Ambiente, con copia a la Direcci&oacute;n Regional de la DGA, un primer informe al inicio de la fase de construcci&oacute;n, y luego en forma trimestral una copia del citado registro, durante la fase de construcci&oacute;n del proyecto. </span></span><span style="font-size: 12px;"><span style="font-family: Arial;">&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">5.2. El proyecto contar&aacute; con cierre perimetral en todo su contorno, lo que impedir&aacute; el acceso de fauna silvestre. Por otra parte, todo el personal ser&aacute; instruido acerca de los problemas asociados al acostumbramiento de animales, para asegurar que no se produzcan situaciones de esa &iacute;ndole. </span></span>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">5.3. Se mantendr&aacute; un registro, disponible para la autoridad sanitaria, del retiro (por empresas autorizadas) y disposici&oacute;n final (en sitios autorizados), de todos los residuos s&oacute;lidos generados (dom&eacute;sticos, peligrosos y no peligrosos) durante todas las fases del proyecto (construcci&oacute;n y puesta en marcha, operaci&oacute;n y cierre).&nbsp;</span></span></p></p>
+   <p>
+      <p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO VI. OTRAS CONSIDERACIONES RELACIONADAS CON EL PROCESO DE EVALUACION DE IMPACTO AMBIENTAL DEL PROYECTO</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">6.1. Durante las fases de construcci&oacute;n y abandono, el agua potable ser&aacute; comprada a empresas autorizadas por la Seremi de Salud de Antofagasta y se solicitar&aacute; certificado de cumplimiento de la Norma Chilena de Agua Potable (NCh409). Adem&aacute;s, se contar&aacute; con un control de calidad de dicha agua y en particular con un programa de control del cloro libre.&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">Durante la fase de operaci&oacute;n, considerando que solo se contara con personal en las actividades de mantenci&oacute;n las que nos duran m&aacute;s de una semana, resultar&aacute; adecuado el uso de agua purificada en bidones. </span></span></p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">        <span style="line-height: 115%;">6.2. Ante cualquier eventualidad, se informar&aacute; por escrito a la Superintendencia del Medio Ambiente (SMA), en un plazo no superior a 24 horas de ocurrido el evento, especificando la raz&oacute;n por la cual se realiz&oacute; dicha descarga, el tiempo de duraci&oacute;n de la misma y el plazo en que se estima se dar&aacute; soluci&oacute;n definitiva al problema.</span></span></span></p>   </p>
+<p>
+<p class="texto"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO VII. RELACION ENTRE EL PROYECTO Y POLITICAS, PLANES Y PROGRAMAS DE DESARROLLO REGIONAL</b></span></span>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 12px;"><span style="font-family: Arial;">El Gobierno Regional a trav&eacute;s del ORD N&deg; 001767 de fecha 06 de septiembre de 2013, se&ntilde;al&oacute; que el proyecto cumple con las pol&iacute;ticas, planes y programas de desarrollo regional.&nbsp;</span></span></p></p>
+
+<p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO VIII. RELACION ENTRE EL PROYECTO Y PLANES DE DESARROLLO COMUNAL</b></span></span>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La Ilustre Municipalidad de Antofagasta no se pronunci&oacute; durante el proceso de evaluaci&oacute;n sobre la relaci&oacute;n del proyecto y los planes de desarrollo comunal.</span></span></p></p>
+
+<p>
+<p class="texto" style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;"><b>CAP&Iacute;TULO IX. COMPATIBILIDAD TERRITORIAL DEL PROYECTO</b></span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">El Gobierno Regional a trav&eacute;s del ORD N&deg; 001767 de fecha 06 de septiembre de 2013, indic&oacute; que existe compatibilidad territorial entre el proyecto y la planificaci&oacute;n urbana del &aacute;rea de emplazamiento. &nbsp;&nbsp;</span></span>&nbsp;</p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">La Ilustre Municipalidad de Antofagasta no se pronunci&oacute; durante el proceso de evaluaci&oacute;n sobre la compatibilidad territorial del proyecto.&nbsp;</span></span></p></p>
+<p class='texto'><b>CAPITULO X. RECOMENDACIÓN DE CALIFICACIÓN AMBIENTAL</b></p>        El Servicio de Evaluación Ambiental de la Región de Antofagasta,  recomienda Aprobar la Declaración de Impacto Ambiental, basándose en que:
+       <br /><p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">En base a la opini&oacute;n de los &Oacute;rganos de la Administraci&oacute;n del Estado con Competencia Ambiental que participaron del proceso de evaluaci&oacute;n del proyecto, y que a partir de sus informes se puede concluir que el proyecto:&nbsp;&nbsp;&nbsp;</span></span></p>
+<p style="margin-bottom: 0.0001pt; text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">a) Cumple con la normativa de car&aacute;cter ambiental vigente aplicable.&nbsp;</span></span></p>
+<p style="text-align: justify;"><span style="font-size: 12px;"><span style="font-family: Arial;">    b) Ha identificado los permisos ambientales sectoriales aplicables al proyecto, y ha proporcionado satisfactoriamente los requisitos y contenidos t&eacute;cnicos de dichos permisos, y no genera ni presenta ninguno de los efectos, caracter&iacute;sticas o circunstancias establecidas en el art&iacute;culo 11 de la Ley N&ordm; 19.300, sobre Bases Generales del Medio Ambiente.&nbsp;</span></span></p>
+</p>]]></Documento></Content><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" ID="FIRMA_SEA"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>Kbe/8MC40WnPXj1veINsFP3YVvA=</DigestValue></Reference></SignedInfo><SignatureValue>Dr5CZAk8QwM/GkLHbgWV463X/mu/hCxy5aOC/BXW+hjeqwLQpFJQt//sF6QUYwtdNuLCaymcFpF/
+TBPBBa5ojbfXJmIfkjy8Yr3jJ1uSBqf7IMRl5jVnttRkJHy2V0co5PoZfqEs1wGal7/aeM6VhvLs
+bwd3AaPat7jrsryS4AIh1ECxxgt4rP8cNFjrJ2KY49DmF4OR/veFpZ1N2yDL5flYGdlfPtFrCekE
+iFEwdTlOXQlmiv12N8/c1dqfv3kajrABOVDVVWSITVAsMjDjP1u1GLQXEX/bDc8dUtq2m+QxGSbp
+bXr6ZAisozU8sT9fJPoPU8OAh7vB6BXwAqEqPQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIGWTCCBUGgAwIBAgIQAVt65cJBwacOfcWcniz5SDANBgkqhkiG9w0BAQUFADCBqDELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZTeW1hbnRlYyBUcnVzdCBOZXR3
+b3JrMUEwPwYDVQQDEzhFLVNpZ24gU0MgQ2xhc3MgMiBDb25zdW1lciBJbmRpdmlkdWFsIFN1YnNj
+cmliZXIgQ0EgLSBHMjEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAeFw0xNDAzMjAw
+MDAwMDBaFw0xNTAzMjAyMzU5NTlaMIIBIjEUMBIGA1UEChMLRS1TaWduIFMuQS4xLTArBgNVBAsT
+JFRlcm1pbm9zIGRlIHVzbyBlbiB3d3cuZS1zaWduLmNsL3JwYTElMCMGA1UECxMcQXV0aGVudGlj
+YXRlZCBieSBFLVNpZ24gUy5BLjEnMCUGA1UECxMeTWVtYmVyLCBTeW1hbnRlYyBUcnVzdCBOZXR3
+b3JrMRswGQYDVQQLExJEaWdpdGFsIElEIENsYXNzIDIxGDAWBgNVBAsUD1JVVCAtIDkyNTA1NDIt
+MTEqMCgGA1UEAwwhSm9yZ2UgR2lsYmVydG8gVHJvbmNvc28gQ29udHJlcmFzMSgwJgYJKoZIhvcN
+AQkBFhlqb3JnZS50cm9uY29zb0BzZWEuZ29iLmNsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEAiPL0TMExrFYoeayQ13hSxLmxQVXoJpCxoSJRxu3AXk6F1PoWwYcUWZ4af+z2nPwiT9ft
+Sle7HHje0GCCnCHMZ1qscW9k2fZVAxPd8GQhT929I+GSPmXbOwxHboviqBkxspsgYhIcxC60t1J+
+Zdp3LbHlM8i1qOgvkehpEwkFAewRLNjF+SgjqmKq/qANlf7jYmPNs9WdFXIYiC2Vm2sWyD9Bkue4
+LHw/rwN44L1StEDepEQKe1HVIXTdfgz2FYd+K6qWC8yrk+LlhuxFCONUF5U7PzBHUqvaPdEVHkG/
+2JW4oZMrglAx1KTdu1NR5TyrkrhyhO2uvAOrUgxHNHSGrwIDAQABo4ICADCCAfwwIgYDVR0RBBsw
+GaAXBggrBgEEAcEBAaALFgk5MjUwNTQyLTEwCQYDVR0TBAIwADALBgNVHQ8EBAMCBaAwTwYDVR0f
+BEgwRjBEoEKgQIY+aHR0cDovL29uc2l0ZWNybC52ZXJpc2lnbi5jb20vRVNpZ25TQUNTQ0NsYXNz
+MkcyL0xhdGVzdENSTC5jcmwwHwYDVR0jBBgwFoAU2893YlgLODYlLRrSasRUAbJuTA4wHQYDVR0O
+BBYEFMZMDPKZj17JIWLSGePRLnz9yrxMMDsGCCsGAQUFBwEBBC8wLTArBggrBgEFBQcwAYYfaHR0
+cDovL29uc2l0ZS1vY3NwLnZlcmlzaWduLmNvbTCBmAYDVR0gBIGQMIGNMIGKBgtghkgBhvhFAQcX
+AjB7MDEGCCsGAQUFBwIBFiVodHRwczovL3d3dy5lLXNpZ24uY2wvcmVwb3NpdG9yaW8uaHRtMEYG
+CCsGAQUFBwICMDoaOENlcnRpZmljYWRvIHBhcmEgdXNvIFRyaWJ1dGFyaW8sIENvbWVyY2lvLCBQ
+YWdvcyB5IE90cm9zMBEGCWCGSAGG+EIBAQQEAwIHgDAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYB
+BQUHAwQwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5OTU1MTc0MC1LMA0GCSqGSIb3DQEBBQUA
+A4IBAQA8UW0JjcyWpOFcH1IISozMUYKCZcSt93eDRVhQeoUKUGNqESOLXtrKtVDi2EMGblYrbzLm
+48wjCckLsB8okIXVBXq8MFW5oKEHrxXqljSjMQ+2Qxi6aMcHXFmErVx6j/q3ODvxDQlFUeLGz6lw
+c7IqMFEZMs+yqXxxb9eQpiLyxV2ULGGVpgF9V0GBnKiefDdoZAybtRM3hQEmaGZQKL+NcF8YLW5T
+F24WY2xlAqohdvmBvNewwXHXyWKZwZLKgPe2fAWdoZ6m2TEZUowt4ga2kmipaXZ6CQTve9RFdtaV
+m5txOhY+nQIKPsI1rrOj5vdR9i2w5eAGaolaSsJnl3Rg</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>iPL0TMExrFYoeayQ13hSxLmxQVXoJpCxoSJRxu3AXk6F1PoWwYcUWZ4af+z2nPwiT9ftSle7HHje
+0GCCnCHMZ1qscW9k2fZVAxPd8GQhT929I+GSPmXbOwxHboviqBkxspsgYhIcxC60t1J+Zdp3LbHl
+M8i1qOgvkehpEwkFAewRLNjF+SgjqmKq/qANlf7jYmPNs9WdFXIYiC2Vm2sWyD9Bkue4LHw/rwN4
+4L1StEDepEQKe1HVIXTdfgz2FYd+K6qWC8yrk+LlhuxFCONUF5U7PzBHUqvaPdEVHkG/2JW4oZMr
+glAx1KTdu1NR5TyrkrhyhO2uvAOrUgxHNHSGrw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>Kbe/8MC40WnPXj1veINsFP3YVvA=</DigestValue></Reference><Reference URI="#FIRMA_SEA"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>O+50bADs4yFKrs5Ac5cAFBM/stk=</DigestValue></Reference></SignedInfo><SignatureValue>NWIijXLNIjlaH5wmft+j2n11kcjCs1eARZsY3/xL83xqfsW9FewN7bN368i9Pnk2hNgunfFzTBE+
+jhYjwYDU/Vtpxg+RarbwrSxVSgSLXuKfd25M96kchdAIkmnVPBdK+BF3RaXOviSlI+miGdJCqulw
+uWidsCPQFRX4i70CGL3btbj/R6lNzyOlUNCEV2p6N6vWVF2e+ZzRhxiaOiTl8vQernkRwr70+AuA
+KZ+hXhnAfnN1I3F73540UKMH+VSASpseRjTU6KMwUJEmhYT8O35YfErgmzHottSDaN/1hkmGyIaZ
+PeT4P9XmAqOWVar7PHUA5iI1ZAU0ujRWOnYztQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHQDCCBiigAwIBAgIQGygUeQibSWxsq+GZm/qlcjANBgkqhkiG9w0BAQUFADCBrjELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZTeW1hbnRlYyBUcnVzdCBOZXR3
+b3JrMUcwRQYDVQQDEz5FLVNpZ24gQzIgRmlybWEgRWxlY3Ryb25pY2EgQXZhbnphZGEgQ29uc3Vt
+ZXIgSW5kaXZpZHVhbCBDQSBHMjEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAeFw0x
+NDAxMTAwMDAwMDBaFw0xNTAxMTAyMzU5NTlaMIIBcTELMAkGA1UEBhMCQ0wxHzAdBgNVBAgMFlJl
+Z2nDs24gZGUgQW50b2ZhZ2FzdGExFDASBgNVBAcMC0FudG9mYWdhc3RhMRQwEgYDVQQKEwtFLVNp
+Z24gUy5BLjEtMCsGA1UECxMkVGVybWlub3MgZGUgdXNvIGVuIHd3dy5lLXNpZ24uY2wvcnBhMSUw
+IwYDVQQLExxBdXRoZW50aWNhdGVkIGJ5IEUtU2lnbiBTLkEuMScwJQYDVQQLEx5NZW1iZXIsIFN5
+bWFudGVjIFRydXN0IE5ldHdvcmsxIzAhBgNVBAsTGkZpcm1hIEVsZWN0cm9uaWNhIEF2YW56YWRh
+MRkwFwYDVQQLFBBSVVQgLSAxMjM0ODQ4OS00MS4wLAYDVQQDDCVDcmlzdGlhbiBBbmRyZXMgR3V0
+acOpcnJleiBWaWxsYWxvYm9zMSYwJAYJKoZIhvcNAQkBFhdjZ3V0aWVycmV6LjJAc2VhLmdvYi5j
+bDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAIWtz7reDgv7bgW1sXjWuyzXREEzvLSV
+gpbcz9TUlZhhF153PgNuMMenLcYeznbIF8ggBkhU+mbfo98BwoUh0VeakphNvEkCMy8OpmZBmwWb
+Wj0grpcJupqEYbyBKhKZwpfwj4UIt9AigkNDHoHPT3emegyR0rWUEQhZyTK3d4yk3XYu7lxn4RVh
+iYW1mbEDLImw0ZFqRQBGEzZX0IG0y+lkYMswsJqO9oe1wVg+04MIM9iTD4IVzktwRJqRFDbhsFRI
+uRbzP88GleBf+kGfJzq6tS8ZMKFa+Onb1n2cxNvcE9/qTWb0F12872omAzxS/SJtpohinUz18PIy
+gYoPuNkCAwEAAaOCApIwggKOMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTIzNDg0ODktNDAJ
+BgNVHRMEAjAAMAsGA1UdDwQEAwIFoDBhBgNVHR8EWjBYMFagVKBShlBodHRwOi8vb25zaXRlY3Js
+LnZlcmlzaWduLmNvbS9FU2lnblNBRkVBRmlybWFFbGVjdHJvbmljYUF2YW56YWRhRzIvTGF0ZXN0
+Q1JMLmNybDAfBgNVHSMEGDAWgBQMOErgQEDT0PQH5fm9zbgsmdoWvTAdBgNVHQ4EFgQUELBDlDPA
+7kBSMjuqReBT2LR5rjcwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5OTU1MTc0MC1LMDsGCCsG
+AQUFBwEBBC8wLTArBggrBgEFBQcwAYYfaHR0cDovL29uc2l0ZS1vY3NwLnZlcmlzaWduLmNvbTCC
+ARYGA1UdIASCAQ0wggEJMIIBBQYLYIZIAYb4RQEHFwIwgfUwMQYIKwYBBQUHAgEWJWh0dHBzOi8v
+d3d3LmUtc2lnbi5jbC9yZXBvc2l0b3Jpby5odG0wgb8GCCsGAQUFBwICMIGyGoGvQ2VydGlmaWNh
+ZG8gcGFyYSBmaXJtYSBlbGVjdHJvbmljYSBhdmFuemFkYS4gUFNDIGFjcmVkaXRhZG8gcG9yIFJl
+c29sdWNpb24gRXhlbnRhIGRlIGxhIFN1YnNlY3JldGFyaWEgZGUgRWNvbm9taWEgZGlzcG9uaWJs
+ZSBlbiBodHRwczovL3d3dy5lLXNpZ24uY2wvcmVwb3NpdG9yaW8vYWNyZWRpdGFjaW9uLzARBglg
+hkgBhvhCAQEEBAMCB4AwHQYDVR0lBBYwFAYIKwYBBQUHAwIGCCsGAQUFBwMEMA0GCSqGSIb3DQEB
+BQUAA4IBAQBQt+CwRn7x5SjDLhWQLIkPbe0FNi7pJZe/Dgx8lnOVdTE5enK4autv8/e1ga9/7Ij0
+Jmjev6q1zURLbwzJvKEIctPbHMLItLyQ1ohJzrMsLzqmouQHNcQmzoIjMi6EpVdashvgwbZADsJB
+h0/sYyY9jj/GCWAnh812VmQhzv/vy64Mke27oDq4KT6Y6ZJmrM+G2E1XztURE97rPTrPovWMNNk9
+5LkFSxoouv4b8qlbeuyhwLpG9ADuemmRP/qTvmyj05DO497KCTwjapB2VlfhRjej/X4g6f3yHaR7
+vQhxLsTsuCKG/fanrgvPRy25MvfJ796u1fhWCL30W+iELG4D</X509Certificate></X509Data><KeyValue><RSAKeyValue><Modulus>ha3Put4OC/tuBbWxeNa7LNdEQTO8tJWCltzP1NSVmGEXXnc+A24wx6ctxh7OdsgXyCAGSFT6Zt+j
+3wHChSHRV5qSmE28SQIzLw6mZkGbBZtaPSCulwm6moRhvIEqEpnCl/CPhQi30CKCQ0Megc9Pd6Z6
+DJHStZQRCFnJMrd3jKTddi7uXGfhFWGJhbWZsQMsibDRkWpFAEYTNlfQgbTL6WRgyzCwmo72h7XB
+WD7Tgwgz2JMPghXOS3BEmpEUNuGwVEi5FvM/zwaV4F/6QZ8nOrq1LxkwoVr46dvWfZzE29wT3+pN
+ZvQXXbzvaiYDPFL9Im2miGKdTPXw8jKBig+42Q==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue></KeyInfo></Signature></Document>

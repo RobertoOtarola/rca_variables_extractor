@@ -1,0 +1,1271 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xml" href="http://seia.sea.gob.cl/externos/generaXsl.php?idDocumento=7234450"?>
+<Document xmlns="http://www.e-seia.cl/seia/" Domain="Conama" Type="DIA">
+ <Signers><Signer><PI Type="Rut">10276033-6</PI></Signer></Signers><Issuer><PI Type="Rut">77009110-1</PI></Issuer><Attributes><Attribute Type="NOMBREFIRMANTE">José Adolfo Moreno Correa</Attribute><Attribute Type="RUTFIRMANTE">10276033-6</Attribute></Attributes><Date>201208160902</Date><Content>
+  <Documento tipo="xml" ID="dia">
+&lt;p&gt;
+&lt;center&gt;
+&lt;h2&gt;Informe Consolidado de la Evaluación de Impacto Ambiental
+   de la Declaración de Impacto Ambiental del Proyecto 
+   &quot;Proyecto Fotovoltaico Laberinto Este&quot;
+   &lt;/h2&gt;
+&lt;/center&gt;
+&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO I. ANTECEDENTES GENERALES DEL PROYECTO&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.1. Antecedentes del titular&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Titular&lt;/b&gt; Helio Atacama Tres SpA&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Rut:&lt;/b&gt; 76.175.608-7&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Domicilio: &lt;/b&gt;Av. Nueva Tajamar N&amp;deg; 481, Torre Sur, Oficina 2004, Las Condes, Santiago&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Representante legal: &lt;/b&gt;Jos&amp;eacute; Domingo Mart&amp;iacute;nez Guirado&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Rut: &lt;/b&gt;23.777.972-K&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Domicilio: &lt;/b&gt;Av. Nueva Tajamar N&amp;deg; 481, Torre Sur, Oficina 2004, Las Condes, Santiago&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.2. Ubicaci&amp;oacute;n y superficie del proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto se emplazar&amp;aacute; en la comuna de Sierra Gorda, Provincia de Antofagasta, Regi&amp;oacute;n de Antofagasta, espec&amp;iacute;ficamente a 47 km al sureste de Baquedano. Para mayor detalle, ver figuras N&amp;deg; 3 y N&amp;deg; 4 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Las coordenadas UTM (Datum WGS 84, Huso 19) de los v&amp;eacute;rtices del &amp;aacute;rea del proyecto, se detallan en la tabla N&amp;deg; 1 de la DIA. Por otra parte, las coordenadas de la l&amp;iacute;nea de transmisi&amp;oacute;n se detallan en la tabla N&amp;deg; 1 de la Adenda N&amp;deg; 1 de la DIA. Al respecto, se corrige la coordenada norte N&amp;deg; 9, que debe decir 7.406.563,9, de acuerdo al documento de apoyo de aclaraci&amp;oacute;n de error, enviado por el titular y recepcionado con fecha 30 de Julio de 2012.&lt;br /&gt;
+&lt;br /&gt;
+Las instalaciones del proyecto se desarrollar&amp;aacute;n en una superficie aproximada de 531 ha.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.3. Monto de inversi&amp;oacute;n&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El monto total estimado de la inversi&amp;oacute;n ser&amp;aacute; de US $ 215.000.000.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.4. Vida &amp;uacute;til&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+La vida &amp;uacute;til del proyecto ser&amp;aacute; de 25 a&amp;ntilde;os.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.5. Mano de obra&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+La mano de obra requerida en la etapa de construcci&amp;oacute;n ser&amp;aacute; de aproximadamente 272 personas, 8 personas en la etapa de operaci&amp;oacute;n y 15 personas en la etapa de cierre.&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Tipolog&amp;iacute;a Primaria&lt;/b&gt;&lt;b&gt;: &lt;/b&gt;c: Centrale&lt;span style=&quot;color: black;&quot;&gt;s generadoras mayores a 3 MW.&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;&lt;span style=&quot;color: black;&quot;&gt;Tipolog&amp;iacute;a Secundaria:&lt;/span&gt;&lt;/b&gt;&lt;span style=&quot;color: black;&quot;&gt; b1: L&amp;iacute;neas de transmisi&amp;oacute;n el&amp;eacute;ctrica de alto voltaje.&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;
+&lt;p&gt;
+&lt;p style=&quot;text-align: justify;&quot; class=&quot;MsoNormal&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;1.6. Descripci&amp;oacute;n del proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto consistir&amp;aacute; en la construcci&amp;oacute;n y operaci&amp;oacute;n de una planta solar fotovoltaica con una potencia de 76,7232 MW, que se conectar&amp;aacute; al Sistema Interconectado del Norte Grande (SING) mediante la barra de 220 KV de la Subestaci&amp;oacute;n Laberinto, a trav&amp;eacute;s de una l&amp;iacute;nea el&amp;eacute;ctrica a&amp;eacute;rea de 220 KV y de 2 km de longitud. Adicionalmente, se instalar&amp;aacute; una subestaci&amp;oacute;n el&amp;eacute;ctrica con niveles de tensi&amp;oacute;n 23/220KV para evacuar la energ&amp;iacute;a solar que se genere.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.6.1. Definici&amp;oacute;n de partes, acciones y obras f&amp;iacute;sicas del proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El parque fotovoltaico estar&amp;aacute; compuesto por 319.680 paneles solares de 240 Wp, sobre seguidores a un eje inclinado y agrupados en 180 paneles por cada seguidor, con un total de 1.776 seguidores.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver figura N&amp;deg; 5 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Los principales componentes del proyecto ser&amp;aacute;n los siguientes:&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Caminos de acceso e internos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Consistir&amp;aacute; en un camino permanente de acceso al &amp;aacute;rea del proyecto, de 100 m de longitud y de caminos perimetrales e internos para acceder al proyecto en sus etapas de construcci&amp;oacute;n y operaci&amp;oacute;n. Para mayor detalle, ver numeral 1.4 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) Vallado perimetral&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Se instalar&amp;aacute; una valla de seguridad con mallado de simple torsi&amp;oacute;n para evitar el paso de fauna oportunista, estar&amp;aacute; a ras de suelo y con una altura m&amp;iacute;nima de 2 m. Para mayor detalle, ver numeral 1.8 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) M&amp;oacute;dulos fotovoltaicos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Corresponde a un conjunto de c&amp;eacute;lulas el&amp;eacute;ctricas dispuestas geom&amp;eacute;tricamente y conectadas en serie y paralelo unas con otras, mediante circuitos el&amp;eacute;ctricos, formadas principalmente por un marco de aluminio, junta, vidrio, encapsulado y aislamiento el&amp;eacute;ctrico y sellado. Para mayor detalle, ver literal b) del literal &amp;ldquo;C) Etapa de Operaci&amp;oacute;n&amp;rdquo; de la DIA (p&amp;aacute;gina 44 de la DIA).&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) Sistema de seguimiento&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Los paneles fotovoltaicos se colocar&amp;aacute;n sobre estructuras de soporte con seguidor a un eje, cuyo &amp;aacute;ngulo de inclinaci&amp;oacute;n ser&amp;aacute; entre 0 &amp;deg; y 20 &amp;deg;. Para mayor detalle, ver p&amp;aacute;ginas 27 a 31 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;e) Inversores&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Son los dispositivos que transformar&amp;aacute;n la corriente continua generada por los paneles fotovoltaicos, en corriente alterna de las mismas caracter&amp;iacute;sticas (tensi&amp;oacute;n y frecuencia) que la de la red. Para mayor detalle, ver literal f) del literal &amp;ldquo;C) Etapa de Operaci&amp;oacute;n&amp;rdquo; de la DIA (p&amp;aacute;ginas 46 a 49 de la DIA).&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;f) Transformador elevaci&amp;oacute;n de potencia&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Este equipo adaptar&amp;aacute; la energ&amp;iacute;a el&amp;eacute;ctrica de salida de los equipos inversores a los niveles de tensi&amp;oacute;n de la red a la que se conectar&amp;aacute; la central. Para mayor detalle, ver p&amp;aacute;gina 31 de la DIA, literal g) del literal &amp;ldquo;C) Etapa de Operaci&amp;oacute;n&amp;rdquo; de la DIA (p&amp;aacute;ginas 49 y 50 de la DIA).&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;g) Instalaciones de enlace y cableado&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Corresponder&amp;aacute;n a todos los elementos de la instalaci&amp;oacute;n de baja y media tensi&amp;oacute;n, que permitir&amp;aacute;n la conexi&amp;oacute;n de las instalaciones de generaci&amp;oacute;n con la red de distribuci&amp;oacute;n. Para mayor detalle, ver literales h) e i) del literal &amp;ldquo;C) Etapa de Operaci&amp;oacute;n&amp;rdquo; de la DIA (p&amp;aacute;ginas 50 a 52 de la DIA).&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;h) Sala de control y Subestaci&amp;oacute;n el&amp;eacute;ctrica&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver p&amp;aacute;ginas 32 a 37 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;i) Centro de control (monitorizaci&amp;oacute;n)&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver p&amp;aacute;ginas 25 y 26 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;j) L&amp;iacute;nea el&amp;eacute;ctrica&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Estar&amp;aacute; constituida por 9 torres con una longitud de 2 km hasta la Subestaci&amp;oacute;n Laberinto. Para mayor detalle, ver p&amp;aacute;gina 32 de la DIA y numeral 1.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.6.2. Etapa de construcci&amp;oacute;n&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El parque fotovoltaico se construir&amp;aacute; en 4 fases, cuya duraci&amp;oacute;n ser&amp;aacute; de aproximadamente 24 meses (para mayor detalle, ver cronograma de la p&amp;aacute;gina 14 de la DIA), incluyendo la puesta en marcha de los m&amp;oacute;dulos fotovoltaicos, equipos el&amp;eacute;ctricos, Subestaci&amp;oacute;n y la l&amp;iacute;nea el&amp;eacute;ctrica, y contemplar&amp;aacute; las siguientes actividades:&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Construcci&amp;oacute;n de caminos de acceso e internos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Se habilitar&amp;aacute;n el camino de acceso, caminos internos y perimetrales, que conectar&amp;aacute;n entre s&amp;iacute; las distintas zonas de la instalaci&amp;oacute;n. Para mayor detalle, ver p&amp;aacute;gina 23 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) Instalaci&amp;oacute;n de faena&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Tendr&amp;aacute; una superficie m&amp;aacute;xima de 1 ha y consistir&amp;aacute; en instalaciones modulares m&amp;oacute;viles para oficinas, bodegas y talleres. Para mayor detalle, ver p&amp;aacute;ginas 38 y 39 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) Campamento provisional&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Se ubicar&amp;aacute; cercano a las instalaciones de trabajo, en una superficie de 1,5 ha y consistir&amp;aacute; en m&amp;oacute;dulos est&amp;aacute;ndar tipo campamento, t&amp;eacute;rmicamente aislados. Para mayor detalle, ver p&amp;aacute;ginas 40 y 41 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) Construcci&amp;oacute;n de obras civiles&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Consistir&amp;aacute; en cimentar las estructuras de los m&amp;oacute;dulos fotovoltaicos y la construcci&amp;oacute;n y montaje de las obras civiles para los centros de transformaci&amp;oacute;n, caseta de inversores, monolitos para contadores, cajas de protecci&amp;oacute;n, iluminaci&amp;oacute;n, bodegas, campamento, Subestaci&amp;oacute;n el&amp;eacute;ctrica, etc. Adem&amp;aacute;s, consistir&amp;aacute; en el montaje de los m&amp;oacute;dulos fotovoltaicos, la construcci&amp;oacute;n de la l&amp;iacute;nea a&amp;eacute;rea el&amp;eacute;ctrica y el cableado.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver literal &amp;ldquo;C) Etapa de Construcci&amp;oacute;n&amp;rdquo; &amp;nbsp;de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle de los insumos que se utilizar&amp;aacute;n en esta etapa, ver numerales 1.5 y 1.10 de la Adenda N&amp;deg; 1 de la DIA y para mayor detalle de las hojas de seguridad, ver Anexo N&amp;deg; 2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Por otra parte, en esta etapa se utilizar&amp;aacute;n estanques para el almacenamiento de combustible y agua, lo que se detalla en el literal d) del numeral 1.5 de la Adenda N&amp;deg; 1 de la DIA. Para mayor detalle del plan de emergencia y/o contingencias asociado a los estanques, ver numeral 1.9 de la Adenda N&amp;deg; 1 de la DIA y Anexo N&amp;deg; 4 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.6.3. Etapa de operaci&amp;oacute;n&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Esta etapa contemplar&amp;aacute; las siguientes actividades:&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Proceso de generaci&amp;oacute;n de energ&amp;iacute;a y su entrega&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+La radiaci&amp;oacute;n solar directa y difusa incidir&amp;aacute; sobre la c&amp;eacute;lula fotovoltaica, cuya fotodetecci&amp;oacute;n permitir&amp;aacute; que el m&amp;oacute;dulo genere energ&amp;iacute;a a bajas tensiones y en corriente continua, la cual ser&amp;aacute; transformada en corriente alterna mediante un inversor, el cual se conectar&amp;aacute; directamente a un transformador para elevar la energ&amp;iacute;a. Finalmente, la electricidad se transmitir&amp;aacute; desde la Subestaci&amp;oacute;n el&amp;eacute;ctrica del proyecto hasta la Subestaci&amp;oacute;n Laberinto, a trav&amp;eacute;s de una l&amp;iacute;nea el&amp;eacute;ctrica a&amp;eacute;rea de 220 KV y de 2 km de longitud.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) Mantenci&amp;oacute;n de equipos y equipamiento el&amp;eacute;ctrico&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Para asegurar el funcionamiento de los paneles solares, se realizar&amp;aacute; una limpieza semanal en seco y una limpieza de los paneles empleando agua sin ning&amp;uacute;n tipo de aditivo, adem&amp;aacute;s de mantenciones preventivas y correctivas.&lt;br /&gt;
+&lt;br /&gt;
+Para la limpieza de los paneles solares se utilizar&amp;aacute; agua &amp;nbsp;en un volumen aproximado de 40 m&lt;sup&gt;3&lt;/sup&gt;/mes.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle de esta etapa, ver literal &amp;ldquo;C) Etapa de Operaci&amp;oacute;n&amp;rdquo; de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle de los insumos que se utilizar&amp;aacute;n en esta etapa, ver numeral 1.5 de la Adenda N&amp;deg; 1 de la DIA y para mayor detalle de las hojas de seguridad, ver Anexo N&amp;deg; 2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Por otra parte, en esta etapa se utilizar&amp;aacute;n estanques para el almacenamiento de combustible y agua, lo que se detalla en el literal d) del numeral 1.5 de la Adenda N&amp;deg; 1 de la DIA. Para mayor detalle del plan de emergencia y/o contingencias asociado a los estanques, ver numeral 1.9 de la Adenda N&amp;deg; 1 de la DIA y Anexo N&amp;deg; 4 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.6.4. Etapa de abandono&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Debido a las caracter&amp;iacute;sticas de este tipo de instalaciones, se espera que el per&amp;iacute;odo de funcionamiento se extienda en el tiempo, mediante la continua renovaci&amp;oacute;n de los equipos de acuerdo a los programas de inspecci&amp;oacute;n y mantenimiento. Por lo tanto, no se prev&amp;eacute; abandono, sino recambio o actualizaci&amp;oacute;n de tecnolog&amp;iacute;as y materiales.&lt;br /&gt;
+&lt;br /&gt;
+Sin embargo, en caso de abandono, se implementar&amp;aacute;n las acciones que se detallan en el literal &amp;ldquo;D) Etapa de Abandono&amp;rdquo; de la DIA (p&amp;aacute;ginas 55 y 56 de la DIA).&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.7. Emisiones, descargas y residuos del proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.7.1. Emisiones a la atm&amp;oacute;sfera&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Las emisiones de MP10 y MP2,5 se generar&amp;aacute;n solamente en la etapa de construcci&amp;oacute;n del proyecto, principalmente por movimientos de tierra para la construcci&amp;oacute;n de las obras, transferencias y movimientos de material y el tr&amp;aacute;nsito de veh&amp;iacute;culos por caminos no pavimentados.&lt;br /&gt;
+&lt;br /&gt;
+Para cuantificar las emisiones asociadas al proyecto, se utilizaron los factores de emisi&amp;oacute;n desarrollados por U.S. Agencia de Protecci&amp;oacute;n Ambiental (EPA) Factores de Emisi&amp;oacute;n &amp;amp; AP 42, Quinta Edici&amp;oacute;n, 1995, gener&amp;aacute;ndose un m&amp;aacute;ximo de 17,4 ton/a&amp;ntilde;o de MP10 y 4,65 ton/a&amp;ntilde;o de MP2,5 en la etapa de construcci&amp;oacute;n. Para mayor detalle de los resultados, ver numeral 4.1 de la Adenda N&amp;deg; 1 de la DIA y Anexo N&amp;deg; 6 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+Por otro lado, para el c&amp;aacute;lculo del aporte a la calidad del aire por MP10, se utiliz&amp;oacute; el modelo de dispersi&amp;oacute;n de contaminantes AERMOD. Estos resultados se adjuntan en el Anexo N&amp;deg; 6 de la Adenda N&amp;deg; 1 de la DIA, que corresponder&amp;aacute; a un aporte anual total m&amp;aacute;ximo menor a 1 &amp;mu;g/m&lt;sup&gt;3&lt;/sup&gt;N a una distancia de 14 km en la etapa de construcci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+Para el control de las emisiones, el proyecto contemplar&amp;aacute; las siguientes medidas:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Estabilizaci&amp;oacute;n mediante la aplicaci&amp;oacute;n de bischofita de los caminos de acceso, caminos perimetrales e interiores, totalizando una longitud de 16 km y un ancho de 3 m.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Humectaci&amp;oacute;n de los frentes de trabajo con una frecuencia de 3 veces al d&amp;iacute;a con un consumo de 120 m&lt;sup&gt;3&lt;/sup&gt;/d&amp;iacute;a de agua.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Filtros colectores de polvo en los silos de la planta de hormig&amp;oacute;n (para mayor detalle, ver Anexo N&amp;deg; 8 de la Adenda N&amp;deg; 1 de la DIA).&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Restringir velocidad de circulaci&amp;oacute;n de veh&amp;iacute;culos y/o maquinaria a 20 km/h.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Transporte en camiones de materiales de construcci&amp;oacute;n humedecidos y cubiertos por lona.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Instalar mallas en el entorno de las faenas.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;1.7.2. Residuos l&amp;iacute;quidos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Los residuos l&amp;iacute;quidos de car&amp;aacute;cter dom&amp;eacute;stico en las etapas de construcci&amp;oacute;n y operaci&amp;oacute;n, corresponder&amp;aacute;n a las aguas servidas que se generar&amp;aacute;n por el uso de ba&amp;ntilde;os, totalizando 462 m&lt;sup&gt;3&lt;/sup&gt;/mes en la etapa de construcci&amp;oacute;n y 24 m&lt;sup&gt;3&lt;/sup&gt;/mes en la etapa de operaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+Para su tratamiento, en la etapa de construcci&amp;oacute;n se instalar&amp;aacute;n ba&amp;ntilde;os qu&amp;iacute;micos en los frentes de trabajo y se instalar&amp;aacute; una planta de tratamiento de aguas servidas modular en el campamento provisional.&lt;br /&gt;
+&lt;br /&gt;
+Los ba&amp;ntilde;os qu&amp;iacute;micos port&amp;aacute;tiles ser&amp;aacute;n operados por una empresa autorizada, la cual deber&amp;aacute; contar con las autorizaciones pertinentes y deber&amp;aacute; disponer los residuos l&amp;iacute;quidos generados en un lugar autorizado.&lt;br /&gt;
+&lt;br /&gt;
+En la etapa de operaci&amp;oacute;n, para el manejo de las aguas servidas se utilizar&amp;aacute; una fosa s&amp;eacute;ptica, que ser&amp;aacute; operada por una empresa autorizada para disponer los residuos l&amp;iacute;quidos en un lugar autorizado.&lt;br /&gt;
+&lt;br /&gt;
+Adicionalmente, en la etapa de operaci&amp;oacute;n y como parte de la mantenci&amp;oacute;n de los paneles solares, estos se lavar&amp;aacute;n para eliminar el polvo, gener&amp;aacute;ndose 40 m&lt;sup&gt;3&lt;/sup&gt;/mes, que dada sus caracter&amp;iacute;sticas (agua y polvo) de no peligrosidad, se dispondr&amp;aacute;n en los suelos del mismo terreno.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.7.3. Residuos s&amp;oacute;lidos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Movimientos de tierra&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Durante la construcci&amp;oacute;n de las obras se generar&amp;aacute;n movimientos de tierra, que se reutilizar&amp;aacute;n como relleno y se esparcir&amp;aacute;n por la superficie del proyecto, gener&amp;aacute;ndose un excedente de 98.708 m&lt;sup&gt;3&lt;/sup&gt;, que ser&amp;aacute; retirado y transportado por una empresa autorizada para su disposici&amp;oacute;n final en un sitio autorizado.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver tabla N&amp;deg; 11 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) Residuos s&amp;oacute;lidos asimilables a dom&amp;eacute;sticos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Los residuos corresponder&amp;aacute;n a desechos por el consumo de alimentos, envoltorios, papeles y envases de pl&amp;aacute;stico, cart&amp;oacute;n, vidrio, aluminio, etc., estim&amp;aacute;ndose una generaci&amp;oacute;n aproximada de 5,7 ton/mes en la etapa de construcci&amp;oacute;n y de 0,24 ton/mes en la etapa de operaci&amp;oacute;n. Los residuos ser&amp;aacute;n dispuestos temporalmente en tambores y/o contenedores cerrados herm&amp;eacute;ticamente y trasladados dos veces por semana para ser depositados finalmente en un sitio autorizado.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) Residuos s&amp;oacute;lidos industriales&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Los residuos s&amp;oacute;lidos industriales generados corresponder&amp;aacute;n a restos de materiales de la construcci&amp;oacute;n y montaje de equipos. Estos residuos se clasificar&amp;aacute;n en:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Residuos industriales s&amp;oacute;lidos no peligrosos:&lt;/b&gt; corresponder&amp;aacute;n a maderas, pl&amp;aacute;sticos, metales de construcci&amp;oacute;n, etc. &lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Residuos industriales s&amp;oacute;lidos peligrosos:&lt;/b&gt; corresponder&amp;aacute;n a aceites usados, lubricantes, pa&amp;ntilde;os de limpieza, etc.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Respecto de los residuos s&amp;oacute;lidos industriales no peligrosos, se estima que se generar&amp;aacute; una cantidad de 10 ton/mes en la &lt;span style=&quot;color: black;&quot;&gt;etapa de construcci&amp;oacute;n y de 0,1 ton/mes en la etapa de operaci&amp;oacute;n &lt;/span&gt;y ser&amp;aacute;n dispuestos temporalmente en contenedores en el patio de salvataje y posteriormente ser&amp;aacute;n reutilizados y/o reciclados o trasladados por una empresa autorizada para ser depositados finalmente en un sitio autorizado.&lt;br /&gt;
+&lt;br /&gt;
+La cantidad de residuos s&amp;oacute;lidos industriales peligrosos que se generar&amp;aacute;, ser&amp;aacute; de 0,5 ton/mes en la etapa de construcci&amp;oacute;n y 0,03 ton/mes en la etapa de operaci&amp;oacute;n y ser&amp;aacute;n dispuestos temporalmente en bidones met&amp;aacute;licos sellados y trasladados por una empresa autorizada por la SEREMI de Salud de la Regi&amp;oacute;n de Antofagasta, para ser depositados finalmente en sitios autorizados.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver numeral 1.6 de la Adenda N&amp;deg; 1 de la DIA y Anexos N&amp;deg; 3, N&amp;deg; 5 y N&amp;deg; 7 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.7.4. Generaci&amp;oacute;n de ruido&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Se generar&amp;aacute; ruido en la etapa de construcci&amp;oacute;n debido a las faenas de construcci&amp;oacute;n y al funcionamiento de maquinaria y equipos.&lt;br /&gt;
+&lt;br /&gt;
+Como las fuentes de emisi&amp;oacute;n se encontrar&amp;aacute;n en una zona en la cual no existe presencia de centros poblados o eventuales receptores, no se exceder&amp;aacute;n los niveles de emisi&amp;oacute;n de ruido permitidos por el Decreto Supremo N&amp;ordm; 146/97 del Ministerio Secretar&amp;iacute;a General de la Presidencia.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;1.7.5. Campos electromagn&amp;eacute;ticos&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+S&amp;oacute;lo se generar&amp;aacute;n campos electromagn&amp;eacute;ticos durante la etapa de operaci&amp;oacute;n, por la operaci&amp;oacute;n normal de la l&amp;iacute;nea y equipos el&amp;eacute;ctricos, valores inferiores a los 5 kV/m de exposici&amp;oacute;n para la poblaci&amp;oacute;n (10 kV/m para exposici&amp;oacute;n ocupacional) para campos el&amp;eacute;ctricos y de 100 &amp;micro;T para campos magn&amp;eacute;ticos, establecidos por la norma ICNIRP (International Commission on Non-Ionizing Radiation Protection, Comisi&amp;oacute;n internacional de protecci&amp;oacute;n de radiaci&amp;oacute;n no ionizante).&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle, ver numeral 1.7 de la Adenda N&amp;deg; 1 de la DIA.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;!--    [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif]    --&gt;&lt;!--    [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif]    --&gt;&lt;!--    [if gte mso 9]&gt;&lt;![endif]    --&gt;&lt;!--    [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif]    --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO II. ANTECEDENTES DEL PROCESO DE EVALUACI&amp;Oacute;N DE IMPACTO AMBIENTAL&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;2.1. S&amp;iacute;ntesis Cronol&amp;oacute;gica de las Etapas de la Evaluaci&amp;oacute;n de Impacto Ambiental&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Declaraci&amp;oacute;n de Impacto Ambiental (DIA) S/N, por Helio Atacama Tres SpA, con fecha 02/04/2012&lt;br /&gt;
+&lt;br /&gt;
+Test de Admisi&amp;oacute;n S/N, por Servicio Evaluaci&amp;oacute;n Ambiental, Regi&amp;oacute;n de Antofagasta, con fecha 05/04/2012&lt;br /&gt;
+&lt;br /&gt;
+Oficio Solicitud de Evaluaci&amp;oacute;n DIA N&amp;ordm; 0655/2012, por Servicio Evaluaci&amp;oacute;n Ambiental, Regi&amp;oacute;n de Antofagasta, con fecha 05/04/2012&lt;br /&gt;
+&lt;br /&gt;
+Informe Consolidado de Solicitud de Aclaraciones, Rectificaciones y/o Ampliaciones a la DIA (ICSARA) N&amp;ordm; 0283/2012, por Servicio Evaluaci&amp;oacute;n Ambiental, Regi&amp;oacute;n de Antofagasta, con fecha 14/05/2012&lt;br /&gt;
+&lt;br /&gt;
+Adenda S/N, por Helio Atacama Tres SpA, con fecha 23/07/2012&lt;br /&gt;
+&lt;br /&gt;
+Solicitud de Evaluaci&amp;oacute;n de Adenda N&amp;ordm; 1301/2012, por Servicio Evaluaci&amp;oacute;n Ambiental, Regi&amp;oacute;n de Antofagasta, con fecha 23/07/2012&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;2.2. Referencia a los Informes de los Organismos de la Administraci&amp;oacute;n del Estado con competencia ambiental que participaron de la Evaluaci&amp;oacute;n Ambiental del Proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Oficio N&amp;ordm; 41-EA/2012 sobre la DIA, por Corporaci&amp;oacute;n Nacional Forestal, Regi&amp;oacute;n de Antofagasta, con fecha 20/04/2012; Oficio N&amp;ordm; 89 sobre la DIA, por SEREMI Energ&amp;iacute;a Regi&amp;oacute;n Antofagasta, con fecha 23/04/2012; Oficio N&amp;ordm; 335 sobre la DIA, por Direcci&amp;oacute;n Regional DGA, Regi&amp;oacute;n de Antofagasta, con fecha 25/04/2012; Oficio N&amp;ordm; 344 sobre la DIA, por Superintendencia de Servicios Sanitarios, con fecha 26/04/2012; Oficio N&amp;ordm; 380 sobre la DIA, por SEREMI de Obras P&amp;uacute;blicas, Regi&amp;oacute;n de Antofagasta, con fecha 26/04/2012; Oficio N&amp;ordm; 156/2012 sobre la DIA, por Direcci&amp;oacute;n Regional SERNATUR, Regi&amp;oacute;n de Antofagasta, con fecha 27/04/2012; Oficio N&amp;ordm; 525 sobre la DIA, por SEREMI de Vivienda y Urbanismo, Regi&amp;oacute;n de Antofagasta, con fecha 27/04/2012; Oficio N&amp;ordm; 239 sobre la DIA, por Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Antofagasta, con fecha 27/04/2012; Acta de Evaluaci&amp;oacute;n N&amp;ordm; 32/2012 sobre la DIA, Reuni&amp;oacute;n Comit&amp;eacute; T&amp;eacute;cnico de Evaluaci&amp;oacute;n, con fecha 27/04/2012; Oficio N&amp;ordm; 918 sobre la DIA, por SEREMI de Transportes y Telecomunicaciones, Regi&amp;oacute;n de Antofagasta, con fecha 01/05/2012; Oficio N&amp;ordm; 108 sobre la DIA, por SEREMI de Agricultura, Regi&amp;oacute;n de Antofagasta, con fecha 02/05/2012; Oficio N&amp;ordm; 1540 sobre la DIA, por SEREMI de Salud, Regi&amp;oacute;n de Antofagasta, con fecha 03/05/2012; Oficio N&amp;ordm; 0861 sobre la DIA, por Gobierno Regional, Regi&amp;oacute;n de Antofagasta, con fecha 07/05/2012; Oficio N&amp;ordm; 0269 sobre la DIA, por Secretar&amp;iacute;a Regional Ministerial del Medio Ambiente, Regi&amp;oacute;n de Antofagasta, con fecha 07/05/2012; Oficio N&amp;ordm; 1683/2012 sobre la DIA, por SEREMI de Bienes Nacionales, Regi&amp;oacute;n de Antofagasta, con fecha 09/05/2012; Oficio N&amp;ordm; 271 sobre la DIA, por Secretar&amp;iacute;a Regional Ministerial de Desarrollo Social, Regi&amp;oacute;n de Antofagasta, con fecha 09/05/2012; Oficio N&amp;ordm; 1506/2012 sobre la Adenda 1, por SEREMI de Transportes y Telecomunicaciones, Regi&amp;oacute;n de Antofagasta, con fecha 01/08/2012; Oficio N&amp;ordm; 663 sobre la Adenda 1, por Direcci&amp;oacute;n Regional DGA, Regi&amp;oacute;n de Antofagasta, con fecha 01/08/2012; Oficio N&amp;ordm; 446 sobre la Adenda 1, por Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Antofagasta, con fecha 01/08/2012; Oficio N&amp;ordm; 624 sobre la Adenda 1, por Superintendencia de Servicios Sanitarios, con fecha 02/08/2012; Oficio N&amp;ordm; 803 sobre la Adenda 1, por SEREMI de Obras P&amp;uacute;blicas, Regi&amp;oacute;n de Antofagasta, con fecha 06/08/2012; Oficio N&amp;ordm; 3011 sobre la Adenda 1, por SEREMI de Salud, Regi&amp;oacute;n de Antofagasta, con fecha 08/08/2012; Oficio N&amp;ordm; 994 sobre la Adenda 1, por SEREMI de Vivienda y Urbanismo, Regi&amp;oacute;n de Antofagasta, con fecha 09/08/2012; Oficio N&amp;ordm; 503 sobre la Adenda 1, por Secretar&amp;iacute;a Regional Ministerial del Medio Ambiente, Regi&amp;oacute;n de Antofagasta, con fecha 09/08/2012; &lt;/span&gt;&lt;/span&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;span style=&quot;color: black;&quot;&gt;Oficio N&amp;ordm; 249 sobre la Adenda 1, por SEREMI de Agricultura, Regi&amp;oacute;n de Antofagasta, con fecha 13/08/2012&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;.&lt;br /&gt;
+&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt; &lt;br /&gt;
+&lt;b&gt;2.3. Constituci&amp;oacute;n y funcionamiento del Comit&amp;eacute; Revisor&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+En la Evaluaci&amp;oacute;n de la Declaraci&amp;oacute;n de Impacto Ambiental del proyecto &lt;b&gt;&amp;ldquo;Proyecto Fotovoltaico Laberinto Este&amp;rdquo;&lt;/b&gt;, han sido invitados a participar, coordinados por el Servicio Evaluaci&amp;oacute;n Ambiental, Regi&amp;oacute;n de Antofagasta, los siguientes &amp;oacute;rganos de la administraci&amp;oacute;n del Estado, con competencia ambiental:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Corporaci&amp;oacute;n Nacional Forestal, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional DGA, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional DOH, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional SAG, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional SEC, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional SERNAGEOMIN, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional SERNATUR, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Gobierno Regional, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Ilustre Municipalidad de Sierra Gorda&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Oficina Regional CONADI, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI Energ&amp;iacute;a Regi&amp;oacute;n Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Agricultura, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Bienes Nacionales, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Obras P&amp;uacute;blicas, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Salud, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Transportes y Telecomunicaciones, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;SEREMI de Vivienda y Urbanismo, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Secretar&amp;iacute;a Regional Ministerial de Desarrollo Social, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Secretar&amp;iacute;a Regional Ministerial del Medio Ambiente, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Consejo de Monumentos Nacionales&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Superintendencia de Servicios Sanitarios&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;margin:0cm;margin-bottom:.0001pt;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Se excluyeron de participar en la evaluaci&amp;oacute;n del proyecto &lt;b&gt;&amp;ldquo;Proyecto Fotovoltaico Laberinto Este&amp;rdquo; &lt;/b&gt;realizando un oficio de no participaci&amp;oacute;n en la evaluaci&amp;oacute;n, los siguientes servicios:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Oficio No Participaci&amp;oacute;n en la Evaluaci&amp;oacute;n N&amp;ordm; 1944, por Direcci&amp;oacute;n Regional SERNAGEOMIN, Regi&amp;oacute;n de Antofagasta, con fecha 25/04/2012&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Oficio No Participaci&amp;oacute;n en la Evaluaci&amp;oacute;n N&amp;ordm; 110, por Oficina Regional CONADI, Regi&amp;oacute;n de Antofagasta, con fecha 27/04/2012&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;Oficio No Participaci&amp;oacute;n en la Evaluaci&amp;oacute;n N&amp;ordm; 322, por Direcci&amp;oacute;n Regional SEC, Regi&amp;oacute;n de Antofagasta, con fecha 02/05/201&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;  &lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;No se pronunciaron en la evaluaci&amp;oacute;n de la Declaraci&amp;oacute;n de Impacto Ambiental del proyecto &lt;b&gt;&lt;span style=&quot;color: black;&quot;&gt;&amp;ldquo;Proyecto Fotovoltaico Laberinto Este&amp;rdquo;&lt;/span&gt;&lt;/b&gt;, los siguientes servicios:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Direcci&amp;oacute;n Regional DOH, Regi&amp;oacute;n de Antofagasta&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Ilustre Municipalidad de Sierra Gorda&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;span style=&quot;color: black;&quot;&gt;Consejo de Monumentos Nacionales&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO III. CONCLUSIONES RESPECTO DEL CUMPLIMIENTO DE LA NORMATIVA DE CAR&amp;Aacute;CTER AMBIENTAL APLICABLE Y A LA PERTINENCIA DE REALIZAR UNA DECLARACI&amp;Oacute;N DE IMPACTO AMBIENTAL DE ACUERDO A LO ESTABLECIDO EN EL ART&amp;Iacute;CULO 11 DE LA LEY 19.300&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1. Conclusiones respecto a la normativa ambiental aplicable al proyecto o actividad&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+A continuaci&amp;oacute;n se presentan los antecedentes para acreditar el cumplimiento de la normativa de car&amp;aacute;cter ambiental aplicable de acuerdo a lo establecido en la letra c) del Art&amp;iacute;culo N&amp;ordm; 15 del Decreto Supremo N&amp;ordm; 95/01 Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental, indic&amp;aacute;ndose los antecedentes necesarios para acreditar que los impactos que generar&amp;iacute;a o presentar&amp;iacute;a el proyecto se ajustan a la normativa ambiental vigente.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1. Normativa ambiental de car&amp;aacute;cter espec&amp;iacute;fico aplicable al proyecto&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.1. Emisiones a la atm&amp;oacute;sfera&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 144/1961 del Ministerio de Salud. Norma para evitar emanaciones o contaminantes atmosf&amp;eacute;ricos de cualquier naturaleza.&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 55/1994 del Ministerio de Transportes y Telecomunicaciones. Establece norma de emisi&amp;oacute;n aplicable a veh&amp;iacute;culos motorizados pesados.&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 47/1992 y sus modificaciones, del Ministerio de Vivienda y Urbanismo. Ordenanza general de urbanismo y construcciones.&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 75/1987 del Ministerio de Transportes y Telecomunicaciones. Regula el transporte de escombros u otro material que pudiera producir polvo&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; para el control de las emisiones, el proyecto contemplar&amp;aacute; las medidas de manejo detalladas en el numeral 1.7.1 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;
+    &lt;p&gt;&lt;b&gt;Decreto Supremo 138/05 del Ministerio de Salud. Establece Obligaci&amp;oacute;n de declarar emisiones de fuentes fijas. &lt;/b&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; se pondr&amp;aacute; a disposici&amp;oacute;n de la SEREMI de Salud de la Regi&amp;oacute;n de Antofagasta, los antecedentes para estimar las emisiones de las fuentes fijas, de acuerdo a lo establecido en este Decreto.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.2. Ruido&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;
+    &lt;p&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 146/98 del Ministerio Secretar&amp;iacute;a General de la Presidencia. Norma de emisi&amp;oacute;n de ruidos molestos generados por fuentes fijas. &lt;/b&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; los niveles de ruido asociados a la maquinaria y equipos que ser&amp;aacute;n utilizados, no superar&amp;aacute;n los niveles m&amp;aacute;ximos establecidos por este Decreto.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.3. Residuos l&amp;iacute;quidos&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 594/99 del Ministerio de Salud. Reglamento sobre condiciones sanitarias y ambientales b&amp;aacute;sicas en los lugares de trabajo;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Decreto con Fuerza de Ley N&amp;ordm; 725/68 del Ministerio de Salud. C&amp;oacute;digo sanitario.&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; los residuos l&amp;iacute;quidos corresponder&amp;aacute;n a las aguas servidas por el uso de ba&amp;ntilde;os. Para mayor detalle de la forma de cumplimiento de la normativa, ver numeral 1.7.2 del presente Informe Consolidado de Evaluaci&amp;oacute;n&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.4. Residuos s&amp;oacute;lidos&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 594/99 del Ministerio de Salud. Reglamento sobre condiciones sanitarias y ambientales b&amp;aacute;sicas en los lugares de trabajo;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto con Fuerza de Ley N&amp;ordm; 725/68 del Ministerio de Salud. C&amp;oacute;digo sanitario;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 148/03 del Ministerio de Salud. Reglamento sanitario sobre manejo de residuos peligrosos.&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 4/2009 del Ministerio Secretar&amp;iacute;a General de la Presidencia de la Rep&amp;uacute;blica. Reglamento sobre el Manejo de Lodos generados en Planta de Tratamiento de Aguas Servidas.&lt;/b&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;  &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; la cantidad y tipo de residuos s&amp;oacute;lidos que generar&amp;aacute; el proyecto, adem&amp;aacute;s de la forma de cumplimiento de la normativa, se detalla en el numeral 1.7.3 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.5. Monumentos Nacionales&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;
+    &lt;p&gt;&lt;b&gt;Ley N&amp;ordm; 17.288/70 del Ministerio de Educaci&amp;oacute;n. Legisla sobre monumentos nacionales &lt;/b&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; si durante la ejecuci&amp;oacute;n de las obras que impliquen excavaci&amp;oacute;n y/o remoci&amp;oacute;n de suelo se produjera alg&amp;uacute;n hallazgo arqueol&amp;oacute;gico o paleontol&amp;oacute;gico no previsto, se proceder&amp;aacute; seg&amp;uacute;n lo establecido en los art&amp;iacute;culos 26&amp;deg; y 27&amp;deg; y los art&amp;iacute;culos 20&amp;deg; y 23&amp;deg; del Reglamento sobre Excavaciones y Prospecciones Arqueol&amp;oacute;gicas, Antropol&amp;oacute;gicas y Paleontol&amp;oacute;gicas, se paralizar&amp;aacute;n las obras en el frente de trabajo de los hallazgos y se notificar&amp;aacute; de inmediato al Consejo de Monumentos Nacionales para que este &amp;uacute;ltimo organismo, disponga los pasos a seguir.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.6. Flora y fauna&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;
+    &lt;p&gt;&lt;b&gt;Ley N&amp;ordm; 19.473 del Ministerio de Agricultura. Ley de caza y su Reglamento (D.S. N&amp;ordm; 05/98).&lt;/b&gt;&lt;/p&gt;
+    &lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; el proyecto no contemplar&amp;aacute; la caza o captura de animales de la fauna silvestre. Adem&amp;aacute;s, se &lt;span style=&quot;color: black;&quot;&gt;prohibir&amp;aacute; a los empleados as&amp;iacute; como a los contratistas, toda forma de caza y/o captura de fauna silvestre&lt;/span&gt;.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.7. &lt;/b&gt;&lt;b&gt;Combustibles&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 160/08 del Ministerio de Econom&amp;iacute;a, Fomento y Reconstrucci&amp;oacute;n. Reglamento de seguridad para las instalaciones y operaciones de producci&amp;oacute;n y refinaci&amp;oacute;n, transporte, almacenamiento, distribuci&amp;oacute;n y abastecimiento de combustibles l&amp;iacute;quidos, que deroga al Decreto Supremo N&amp;ordm; 379/85 y al Decreto Supremo N&amp;ordm; 90/96, ambas del Ministerio de Econom&amp;iacute;a, Fomento y Reconstrucci&amp;oacute;n.&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; el abastecimiento de combustibles contemplar&amp;aacute; todos los requisitos m&amp;iacute;nimos y recomendaciones de seguridad pertinentes, dispuestos por el presente Decreto.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.8. Contaminaci&amp;oacute;n lum&amp;iacute;nica&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Decreto Supremo N&amp;ordm; 686/99 del Ministerio de Econom&amp;iacute;a, Fomento y Reconstrucci&amp;oacute;n. Norma de emisi&amp;oacute;n para la regulaci&amp;oacute;n de la contaminaci&amp;oacute;n Lum&amp;iacute;nica.&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;Forma de cumplimiento:&lt;/b&gt; la instalaci&amp;oacute;n de luminarias cumplir&amp;aacute; con las disposiciones que establece este cuerpo legal aplicando los est&amp;aacute;ndares que se indican en la secci&amp;oacute;n III de la norma referida a l&amp;iacute;mites m&amp;aacute;ximos permitidos de emisi&amp;oacute;n lum&amp;iacute;nica.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;3.1.1.9. Derrame de sustancias qu&amp;iacute;micas&lt;/b&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;Resoluci&amp;oacute;n Exenta N&amp;ordm; 1.001/1997 del Servicio de Salud de la Regi&amp;oacute;n de Antofagasta. Establece obligaci&amp;oacute;n de informar cualquier derrame de sustancias qu&amp;iacute;micas.&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;  &lt;b&gt;Forma de cumplimiento:&lt;/b&gt; en caso de ocurrir alguna contingencia que signifique derrame de sustancias qu&amp;iacute;micas durante la operaci&amp;oacute;n del proyecto, el titular informar&amp;aacute; en forma oportuna a la SEREMI de Salud de Antofagasta.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;3.2. Conclusiones respecto a los efectos, caracter&amp;iacute;sticas y circunstancias establecidos en el art&amp;iacute;culo 11 de la Ley 19.300&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Seg&amp;uacute;n el art&amp;iacute;culo 4 del Reglamento del SEIA &amp;quot;El titular de un proyecto o actividad de los comprendidos en el art&amp;iacute;culo 3 de este Reglamento, o aquel que se acoja voluntariamente al SEIA, deber&amp;aacute; presentar una Declaraci&amp;oacute;n de Impacto Ambiental, salvo que dicho proyecto o actividad genere o presente alguno de los efectos, caracter&amp;iacute;sticas o circunstancias contemplados en el art&amp;iacute;culo 11 de la Ley y en los art&amp;iacute;culos siguientes de este T&amp;iacute;tulo, en cuyo caso deber&amp;aacute; presentar un Estudio de Impacto Ambiental&amp;quot;.&lt;br /&gt;
+&lt;br /&gt;
+A continuaci&amp;oacute;n, se analiza el proyecto de acuerdo a los art&amp;iacute;culos 5&amp;ordm; al 11&amp;ordm; del Reglamento (a excepci&amp;oacute;n del art&amp;iacute;culo 7&amp;ordm;) que son los que permiten definir si el proyecto debe presentar una Declaraci&amp;oacute;n de Impacto Ambiental o un Estudio de Impacto Ambiental.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 5: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA RIESGO PARA LA SALUD DE LA POBLACI&amp;Oacute;N, DEBIDO A LA CANTIDAD Y CALIDAD DE LOS EFLUENTES, EMISIONES O RESIDUOS QUE GENERA O PRODUCE.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Lo establecido en las normas primarias de calidad ambiental y de emisi&amp;oacute;n vigentes. A falta de tales normas, se utilizar&amp;aacute;n como referencia las vigentes en los Estados que se se&amp;ntilde;alan en el art&amp;iacute;culo 7 del presente Reglamento.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El c&amp;aacute;lculo de las emisiones de material particulado se adjunta en el Anexo N&amp;deg; 6 de la Adenda N&amp;deg; 1 de la DIA, que corresponder&amp;aacute; a una emisi&amp;oacute;n de 17,4 ton/a&amp;ntilde;o de MP10 y 4,65 ton/a&amp;ntilde;o de MP2,5 en la etapa de construcci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+Por lo tanto, el proyecto, por su magnitud y emplazamiento, no generar&amp;aacute; emisiones que presenten riesgos para la salud de la poblaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) La composici&amp;oacute;n, peligrosidad, cantidad y concentraci&amp;oacute;n de los efluentes l&amp;iacute;quidos y de las emisiones a la atm&amp;oacute;sfera;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) La frecuencia, duraci&amp;oacute;n y lugar de las descargas de los efluentes l&amp;iacute;quidos y de las emisiones a la atm&amp;oacute;sfera.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Residuos l&amp;iacute;quidos:&lt;/b&gt; el proyecto generar&amp;aacute; efluentes de aguas servidas, que en la etapa de construcci&amp;oacute;n ser&amp;aacute;n tratadas en la planta de tratamiento modular en el campamento provisorio y se instalar&amp;aacute;n ba&amp;ntilde;os qu&amp;iacute;micos port&amp;aacute;tiles en los frentes de trabajo y ser&amp;aacute;n operados por una empresa autorizada, la cual deber&amp;aacute; contar con las autorizaciones pertinentes y deber&amp;aacute; disponer los residuos l&amp;iacute;quidos generados en un lugar autorizado. Mientras que en la etapa de operaci&amp;oacute;n ser&amp;aacute;n dispuestas en una fosa s&amp;eacute;ptica, que ser&amp;aacute; operada por una empresa autorizada para disponer los residuos l&amp;iacute;quidos en un lugar autorizado. Para mayor detalle, ver el numeral 1.7.2 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;Emisiones a la atm&amp;oacute;sfera:&lt;/b&gt; se producir&amp;aacute;n principalmente por movimientos de tierra para la construcci&amp;oacute;n de las obras y el tr&amp;aacute;nsito de veh&amp;iacute;culos y maquinaria por caminos no pavimentados. Para mayor detalle, ver el numeral 1.7.1 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) La composici&amp;oacute;n, peligrosidad y cantidad de residuos s&amp;oacute;lidos;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;e) La frecuencia, duraci&amp;oacute;n y lugar del manejo de residuos s&amp;oacute;lidos.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+En las etapas de construcci&amp;oacute;n y operaci&amp;oacute;n se generar&amp;aacute;n residuos s&amp;oacute;lidos dom&amp;eacute;sticos, industriales no peligrosos e industriales peligrosos.&lt;br /&gt;
+&lt;br /&gt;
+Para mayor detalle de la forma de cumplimiento, ver numeral 1.7.3 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;f) La diferencia entre los niveles estimados de ruido emitido por el proyecto o actividad y el nivel de ruido de fondo representativo y caracter&amp;iacute;stico del entorno donde exista poblaci&amp;oacute;n humana permanente.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+La emisi&amp;oacute;n de ruido estar&amp;aacute; asociada al funcionamiento de la maquinaria y equipos que ser&amp;aacute;n utilizados para las actividades de construcci&amp;oacute;n del proyecto. Para mayor detalle de la forma de cumplimiento, ver numeral 1.7.4 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;g) Las formas de energ&amp;iacute;a, radiaci&amp;oacute;n o vibraciones generadas por el proyecto o actividad.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Durante la etapa de operaci&amp;oacute;n del proyecto se generar&amp;aacute; energ&amp;iacute;a y radiaciones producto de la operaci&amp;oacute;n de la l&amp;iacute;nea de transmisi&amp;oacute;n el&amp;eacute;ctrica iguales a las existentes en la zona. Estas l&amp;iacute;neas se encontrar&amp;aacute;n fuera del l&amp;iacute;mite urbano y a su alrededor no se encuentran asentamientos humanos de ning&amp;uacute;n tipo. Para mayor detalle de la forma de cumplimiento, ver numeral 1.7.5 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;h) Los efectos de la combinaci&amp;oacute;n y/o interacci&amp;oacute;n conocida de los contaminantes emitidos o generados por el proyecto o actividad.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+No se prev&amp;eacute; efectos ambientales producto de la combinaci&amp;oacute;n y/o interacci&amp;oacute;n de cualquiera de los efluentes o emisiones generados en el desarrollo del proyecto.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 6: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA EFECTOS ADVERSOS SIGNIFICATIVOS SOBRE LA CANTIDAD Y CALIDAD DE LOS RECURSOS NATURALES RENOVABLES, INCLUIDOS EL SUELO, AGUA Y AIRE.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Lo establecido en las normas secundarias de calidad ambiental y de emisi&amp;oacute;n vigentes. A falta de tales normas, se utilizar&amp;aacute;n como referencia las vigentes en los Estados que se se&amp;ntilde;alan en el art&amp;iacute;culo 7 del Reglamento del SEIA;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) La composici&amp;oacute;n, peligrosidad, cantidad y concentraci&amp;oacute;n de los efluentes l&amp;iacute;quidos y de las emisiones a la atm&amp;oacute;sfera.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Ver numeral 3.2 letras a) y b) del art&amp;iacute;culo 5 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+Por lo tanto, el proyecto, por su magnitud y emplazamiento, no generar&amp;aacute; emisiones que presenten efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) La frecuencia, duraci&amp;oacute;n y lugar de las descargas de los efluentes l&amp;iacute;quidos y de las emisiones a la atm&amp;oacute;sfera;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) La composici&amp;oacute;n, peligrosidad y cantidad de residuos s&amp;oacute;lidos;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;e) La frecuencia, duraci&amp;oacute;n y lugar del manejo de residuos s&amp;oacute;lidos.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Ver numeral 3.2 letras c), d) y e) del art&amp;iacute;culo 5 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+Por lo tanto, el proyecto, por su magnitud y emplazamiento, no generar&amp;aacute; residuos, efluentes ni emisiones que presenten efectos adversos significativos sobre la cantidad y calidad de los recursos naturales renovables, incluidos el suelo, agua y aire.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;f) La diferencia entre los niveles estimados de inmisi&amp;oacute;n de ruido con proyecto o actividad y el nivel de ruido de fondo representativo y caracter&amp;iacute;stico del entorno donde se concentre fauna nativa asociada a h&amp;aacute;bitat de relevancia para su nidificaci&amp;oacute;n.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+No existe fauna nativa asociada a h&amp;aacute;bitat de relevancia en el entorno del sitio del proyecto. Adem&amp;aacute;s, la situaci&amp;oacute;n con proyecto no sobrepasar&amp;aacute; el nivel de ruido fondo.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;g) Las formas de energ&amp;iacute;a, radiaci&amp;oacute;n o vibraciones generadas por el proyecto o actividad.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no generar&amp;aacute; formas de energ&amp;iacute;a, radiaci&amp;oacute;n o vibraciones que pudieran afectar de manera adversa y significativa la cantidad y calidad de recursos naturales renovables. Para mayor detalle, ver numeral 1.7.5 del presente Informe Consolidado de Evaluaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;h) Los efectos de la combinaci&amp;oacute;n y/o interacci&amp;oacute;n conocida de los contaminantes emitidos y/o generados por el proyecto o actividad.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no emitir&amp;aacute; ni generar&amp;aacute; en ninguna de sus etapas, efluentes, emisiones ni residuos contaminantes que combinados o interactuando entre ellos puedan afectar de manera adversa y significativa la cantidad y calidad de los recursos naturales renovables.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;i) La relaci&amp;oacute;n entre las emisiones de los contaminantes generados por el proyecto o actividad y la calidad ambiental de los recursos naturales renovables.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no generar&amp;aacute; emisiones ni concentraciones atmosf&amp;eacute;ricas significativas ni generar&amp;aacute; residuos s&amp;oacute;lidos que pudieran alterar la calidad ambiental de los recursos naturales presentes en el &amp;aacute;rea.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;j) La capacidad de diluci&amp;oacute;n, dispersi&amp;oacute;n, autodepuraci&amp;oacute;n, asimilaci&amp;oacute;n y regeneraci&amp;oacute;n de los recursos naturales renovables presentes en el &amp;aacute;rea de influencia del proyecto o actividad.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no alterar&amp;aacute; la capacidad de diluci&amp;oacute;n, dispersi&amp;oacute;n, autodepuraci&amp;oacute;n, asimilaci&amp;oacute;n y regeneraci&amp;oacute;n de los recursos naturales renovables presentes en el &amp;aacute;rea, debido a que no implicar&amp;aacute; ning&amp;uacute;n tipo de explotaci&amp;oacute;n ni intervenci&amp;oacute;n en &amp;eacute;stos.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;k) La cantidad y superficie de vegetaci&amp;oacute;n nativa intervenida y/o explotada, as&amp;iacute; como su forma de intervenci&amp;oacute;n y/o explotaci&amp;oacute;n.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no considerar&amp;aacute; intervenir ni explotar vegetaci&amp;oacute;n nativa. Para mayor detalle, ver Anexo N&amp;deg; 2 de la DIA y numeral 4.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;l) La cantidad de fauna silvestre intervenida y/o explotada, as&amp;iacute; como su forma de intervenci&amp;oacute;n y/o explotaci&amp;oacute;n.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no considerar&amp;aacute; intervenir o explotar fauna. Para mayor detalle, ver Anexo N&amp;deg; 2 de la DIA y numeral 4.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;m) El estado de conservaci&amp;oacute;n en que se encuentren especies de flora o de fauna a extraer, explotar, alterar o manejar, de acuerdo a lo indicado en los listados nacionales de especies en peligro de extinci&amp;oacute;n, vulnerables, raras o insuficientemente conocidas.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no considerar&amp;aacute; extracci&amp;oacute;n, alteraci&amp;oacute;n o manejo de especies de flora y fauna que se encuentren en categor&amp;iacute;as de conservaci&amp;oacute;n. Para mayor detalle, ver Anexo N&amp;deg; 2 de la DIA y numeral 4.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;n) El volumen, caudal y/o superficie, seg&amp;uacute;n corresponda, de recursos h&amp;iacute;dricos a intervenir y/o explotar.&lt;br /&gt;
+&lt;br /&gt;
+&lt;/b&gt;El proyecto no contemplar&amp;aacute; intervenir este tipo de recursos. Para mayor detalle, ver Anexo N&amp;deg; 2 de la DIA y numeral 4.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;&amp;ntilde;) Las alteraciones que pueda generar sobre otros elementos naturales y/o artificiales del medio ambiente la introducci&amp;oacute;n al territorio nacional de alguna especie de flora o de fauna; as&amp;iacute; como la introducci&amp;oacute;n al territorio nacional, o uso, de organismos modificados gen&amp;eacute;ticamente o mediante otras t&amp;eacute;cnicas similares.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no introducir&amp;aacute; especies de ning&amp;uacute;n tipo.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;o) La superficie de suelo susceptible de perderse o degradarse por erosi&amp;oacute;n, compactaci&amp;oacute;n o contaminaci&amp;oacute;n.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no generar&amp;aacute; p&amp;eacute;rdida o degradaci&amp;oacute;n de suelo por erosi&amp;oacute;n, compactaci&amp;oacute;n o contaminaci&amp;oacute;n.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;p) La diversidad biol&amp;oacute;gica presente en el &amp;aacute;rea de influencia del proyecto o actividad y su capacidad de regeneraci&amp;oacute;n.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no afectar&amp;aacute; la diversidad biol&amp;oacute;gica. Para mayor detalle, ver Anexo N&amp;deg; 2 de la DIA y numeral 4.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;q) La superficie o volumen de un glaciar susceptible de modificarse.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no afectar&amp;aacute; este tipo de recursos.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 8: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA REASENTAMIENTO DE COMUNIDADES HUMANAS O ALTERACI&amp;Oacute;N SIGNIFICATIVA DE LOS SISTEMAS DE VIDA Y COSTUMBRES DE GRUPOS HUMANOS.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) Dimensi&amp;oacute;n geogr&amp;aacute;fica, consistente en la distribuci&amp;oacute;n de los grupos humanos en el territorio y la estructura espacial de sus relaciones, considerando la densidad y distribuci&amp;oacute;n espacial de la poblaci&amp;oacute;n; el tama&amp;ntilde;o de los predios y tenencia de la tierra; y los flujos de comunicaci&amp;oacute;n y transporte;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) Dimensi&amp;oacute;n demogr&amp;aacute;fica, consistente en la estructura de la poblaci&amp;oacute;n local por edades, sexo, rama de actividad, categor&amp;iacute;a ocupacional y status migratorio, considerando la estructura urbano rural; la estructura seg&amp;uacute;n rama de actividad econ&amp;oacute;mica y categor&amp;iacute;a ocupacional; la poblaci&amp;oacute;n econ&amp;oacute;micamente activa; la estructura de edad y sexo; la escolaridad y nivel de instrucci&amp;oacute;n; y las migraciones;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) Dimensi&amp;oacute;n antropol&amp;oacute;gica, considerando las caracter&amp;iacute;sticas &amp;eacute;tnicas; y las manifestaciones de la cultura, tales como ceremonias religiosas, peregrinaciones, procesiones, celebraciones, festivales, torneos, ferias y mercados;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) Dimensi&amp;oacute;n socio-econ&amp;oacute;mica, considerando el empleo y desempleo; y la presencia de actividades productivas dependientes de la extracci&amp;oacute;n de recursos naturales por parte del grupo humano, en forma individual o asociativa; o&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;e) Dimensi&amp;oacute;n de bienestar social b&amp;aacute;sico, relativo al acceso del grupo humano a bienes, equipamiento y servicios, tales como vivienda, transporte, energ&amp;iacute;a, salud, educaci&amp;oacute;n y sanitarios.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El desarrollo del proyecto no generar&amp;aacute; reasentamiento de comunidades humanas o alteraci&amp;oacute;n significativa de los sistemas de vida y costumbres de grupos humanos.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 9: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD SE LOCALIZA PR&amp;Oacute;XIMO A POBLACI&amp;Oacute;N, RECURSOS Y &amp;Aacute;REAS PROTEGIDAS SUSCEPTIBLES DE SER AFECTADOS, AS&amp;Iacute; COMO EL VALOR AMBIENTAL DEL TERRITORIO EN QUE SE PRETENDE EMPLAZAR.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) La magnitud o duraci&amp;oacute;n de la intervenci&amp;oacute;n o emplazamiento del proyecto o actividad en o alrededor de &amp;aacute;reas donde habite poblaci&amp;oacute;n protegida por leyes especiales;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) La magnitud o duraci&amp;oacute;n de la intervenci&amp;oacute;n o emplazamiento del proyecto o actividad en o alrededor de &amp;aacute;reas donde existen recursos protegidos en forma oficial; o&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) La magnitud o duraci&amp;oacute;n de la intervenci&amp;oacute;n o emplazamiento del proyecto o actividad en o alrededor de &amp;aacute;reas protegidas o colocadas bajo protecci&amp;oacute;n oficial.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+No existe en el &amp;aacute;rea de influencia directa recursos o &amp;aacute;reas protegidas susceptibles de ser afectadas por dicha actividad en ninguna de sus etapas.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 10: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA ALTERACI&amp;Oacute;N SIGNIFICATIVA, EN T&amp;Eacute;RMINOS DE MAGNITUD O DURACI&amp;Oacute;N, DEL VALOR PAISAJ&amp;Iacute;STICO O TUR&amp;Iacute;STICO DE UNA ZONA.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) La duraci&amp;oacute;n o la magnitud en que se obstruye la visibilidad a zonas con valor paisaj&amp;iacute;stico;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) La duraci&amp;oacute;n o la magnitud en que se alteren recursos o elementos del medio ambiente de zonas con valor paisaj&amp;iacute;stico o tur&amp;iacute;stico;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) La duraci&amp;oacute;n o la magnitud en que se obstruye el acceso a los recursos o elementos del medio ambiente de zonas con valor paisaj&amp;iacute;stico o tur&amp;iacute;stico; o&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) La intervenci&amp;oacute;n o emplazamiento del proyecto o actividad en un &amp;aacute;rea declarada zona o centro de inter&amp;eacute;s tur&amp;iacute;stico nacional, seg&amp;uacute;n lo dispuesto en el Decreto Ley N&amp;ordm; 1.224 de 1975.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no generar&amp;aacute; alteraci&amp;oacute;n significativa, en t&amp;eacute;rminos de magnitud y duraci&amp;oacute;n, del valor paisaj&amp;iacute;stico o tur&amp;iacute;stico de la zona. Para mayor detalle, ver numeral 4.3 de la Adenda N&amp;deg; 1 de la DIA y Anexo N&amp;deg; 10 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO 11: EL TITULAR DEBER&amp;Aacute; PRESENTAR UN ESTUDIO DE IMPACTO AMBIENTAL SI SU PROYECTO O ACTIVIDAD GENERA O PRESENTA ALTERACI&amp;Oacute;N DE MONUMENTOS, SITIOS CON VALOR ANTROPOL&amp;Oacute;GICO, ARQUEOL&amp;Oacute;GICO, HIST&amp;Oacute;RICO Y, EN GENERAL, LOS PERTENECIENTES AL PATRIMONIO CULTURAL.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;a) La proximidad a alg&amp;uacute;n Monumento Nacional de aquellos definidos por la Ley 17.288;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;b) La magnitud en que se remueva, destruya, excave, traslade, deteriore o se modifique en forma permanente alg&amp;uacute;n Monumento Nacional de aquellos definidos por la Ley 17.288;&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;c) La magnitud en que se modifique o deteriore en forma permanente construcciones, lugares o sitios que por sus caracter&amp;iacute;sticas constructivas, por su antig&amp;uuml;edad, por su valor cient&amp;iacute;fico, por su contexto hist&amp;oacute;rico o por su singularidad, pertenecen al patrimonio cultural; o&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;d) La proximidad a lugares o sitios en que se lleven a cabo manifestaciones propias de la cultura o folclore de alg&amp;uacute;n pueblo, comunidad o grupo humano.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+No se considerar&amp;aacute; remoci&amp;oacute;n, destrucci&amp;oacute;n, excavaci&amp;oacute;n, traslado, deterioro o modificaci&amp;oacute;n de alg&amp;uacute;n Monumento Nacional de aquellos definidos por la Ley 17.288, ni generar&amp;aacute; la modificaci&amp;oacute;n o deterioro en construcciones, lugares o sitios que por sus caracter&amp;iacute;sticas constructivas, por su antig&amp;uuml;edad, por su valor cient&amp;iacute;fico, por su contexto hist&amp;oacute;rico o por su singularidad, pertenecen al patrimonio cultural.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot;&gt;&lt;!--  [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif]  --&gt;&lt;!--  [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif]  --&gt;&lt;!--  [if gte mso 9]&gt;&lt;![endif]  --&gt;&lt;!--  [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif]  --&gt;&lt;/p&gt;
+&lt;div style=&quot;text-align:justify&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO IV. INDICACI&amp;Oacute;N DE LOS PERMISOS AMBIENTALES SECTORIALES ASOCIADOS AL PROYECTO&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto requerir&amp;aacute; contar con los siguientes Permisos Ambientales Sectoriales de acuerdo a lo indicado en el T&amp;iacute;tulo VII del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental:&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO N&amp;ordm; 91: PERMISO PARA LA CONSTRUCCI&amp;Oacute;N, MODIFICACI&amp;Oacute;N Y AMPLIACI&amp;Oacute;N DE CUALQUIER OBRA P&amp;Uacute;BLICA O PARTICULAR DESTINADA A LA EVACUACI&amp;Oacute;N, TRATAMIENTO O DISPOSICI&amp;Oacute;N FINAL DE DESAG&amp;Uuml;ES Y AGUAS SERVIDAS DE CUALQUIER NATURALEZA, A QUE SE REFIERE EL ART&amp;Iacute;CULO 71 LETRA B) DEL DFL N&amp;ordm; 725/67, C&amp;Oacute;DIGO SANITARIO.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Este permiso se requerir&amp;aacute; para &lt;span style=&quot;color: black;&quot;&gt;la planta de tratamiento de&lt;/span&gt; aguas servidas modular&lt;span style=&quot;color: black;&quot;&gt;. &lt;/span&gt;Para mayor detalle, ver p&amp;aacute;ginas 111 a 113 de la DIA y numeral 3.1 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+La Secretar&amp;iacute;a Regional Ministerial de Salud mediante ORD N&amp;ordm; 3011 de fecha 6 de Agosto de 2012, se pronunci&amp;oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&amp;ordm; 91 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO N&amp;ordm; 93: PERMISO PARA LA CONSTRUCCI&amp;Oacute;N, MODIFICACI&amp;Oacute;N Y AMPLIACI&amp;Oacute;N DE CUALQUIER PLANTA DE TRATAMIENTO DE BASURAS Y DESPERDICIOS DE CUALQUIER CLASE; O PARA LA INSTALACI&amp;Oacute;N DE TODO LUGAR DESTINADO A LA ACUMULACI&amp;Oacute;N, SELECCI&amp;Oacute;N, INDUSTRIALIZACI&amp;Oacute;N, COMERCIO O DISPOSICI&amp;Oacute;N FINAL DE BASURAS Y DESPERDICIOS DE CUALQUIER CLASE A QUE SE REFIEREN LOS ART&amp;Iacute;CULOS 79 Y 80 DEL DECRETO FUERZA DE LEY N&amp;ordm; 725/67, C&amp;Oacute;DIGO SANITARIO.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Este permiso se requerir&amp;aacute; para &lt;span style=&quot;color: black;&quot;&gt;el almacenamiento temporal de residuos s&amp;oacute;lidos. &lt;/span&gt;Para mayor detalle, ver p&amp;aacute;ginas 114 a 118 de la DIA y numeral 3.2 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+La Secretar&amp;iacute;a Regional Ministerial de Salud mediante Ordinario N&amp;ordm; 3011 de fecha 6 de Agosto de 2012, se pronunci&amp;oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&amp;ordm; 93 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ARTICULO N&amp;ordm; 94:&lt;/b&gt;&lt;b&gt; CALIFICACI&amp;Oacute;N DE LOS ESTABLECIMIENTOS INDUSTRIALES O DE BODEGAJE &lt;/b&gt;&lt;b&gt;A QUE SE REFIERE EL ART&amp;Iacute;CULO 4.14.2. DEL DECRETO SUPREMO N&amp;ordm; 47/92, DEL MINISTERIO DE VIVIENDA Y URBANISMO, ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Este permiso se requerir&amp;aacute; para las nuevas instalaciones industriales del proyecto. Para mayor detalle, ver p&amp;aacute;ginas 118 a 121 de la DIA y numeral 3.3 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+La Secretar&amp;iacute;a Regional Ministerial de Salud mediante ORD N&amp;ordm; 3011 de fecha 6 de Agosto de 2012, se pronunci&amp;oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&amp;ordm; 94 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental, calificando la actividad como Molesta.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;ART&amp;Iacute;CULO N&amp;ordm; 96: PERMISO PARA SUBDIVIDIR Y URBANIZAR TERRENOS RURALES PARA COMPLEMENTAR ALGUNA ACTIVIDAD INDUSTRIAL CON VIVIENDAS, DOTAR DE EQUIPAMIENTO A ALG&amp;Uacute;N SECTOR RURAL, O HABILITAR UN BALNEARIO O CAMPAMENTO TUR&amp;Iacute;STICO; O PARA LAS CONSTRUCCIONES INDUSTRIALES, DE EQUIPAMIENTO, TURISMO Y POBLACIONES, FUERA DE LOS L&amp;Iacute;MITES URBANOS, A QUE SE REFIEREN LOS INCISOS 3&amp;ordm; Y 4&amp;ordm; DEL ART&amp;Iacute;CULO 55 DEL D.F.L. N&amp;ordm; 458/75 DEL MINISTERIO DE VIVIENDA Y URBANISMO.&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+Este permiso se requerir&amp;aacute; para aquellas superficies de suelo que quedar&amp;aacute;n cubiertas por las instalaciones del proyecto, correspondiente a 531 ha. Para mayor detalle, ver p&amp;aacute;ginas 121 y 122 de la DIA y numeral 3.4 de la Adenda N&amp;deg; 1 de la DIA.&lt;br /&gt;
+&lt;br /&gt;
+La Secretar&amp;iacute;a Regional Ministerial de Agricultura mediante Ordinario N&amp;ordm; 249 de fecha 13 de Agosto de 2012, se pronunci&amp;oacute; conforme respecto de los requisitos entregados por el titular al Permiso Ambiental Sectorial N&amp;ordm; 96 del Reglamento del Sistema de Evaluaci&amp;oacute;n de Impacto Ambiental.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO V. COMPROMISOS VOLUNTARIOS&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+1. Se ingresar&amp;aacute;n las exigencias ambientales que se establezcan en la Resoluci&amp;oacute;n Exenta que califique favorablemente el proyecto, al Sistema de Carga de Compromisos Ambientales de la Superintendencia de Medio Ambiente (www.compromisos-ambientales.cl). Dicho ingreso se materializar&amp;aacute; en un plazo no superior a los seis meses contados desde la fecha de notificaci&amp;oacute;n de la Resoluci&amp;oacute;n Exenta que califique favorablemente el proyecto, de notificaci&amp;oacute;n de la Resoluci&amp;oacute;n que resuelva la reclamaci&amp;oacute;n administrativa o en su caso, desde que quede firme y ejecutoriada la sentencia judicial, seg&amp;uacute;n correspondiere. Sin perjuicio de que la propia Superintendencia pueda definir un plazo mayor distinto.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO VI. &lt;/b&gt;&lt;b&gt;OTRAS CONSIDERACIONES RELACIONADAS CON EL PROCESO DE EVALUACION DE IMPACTO AMBIENTAL DEL PROYECTO&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El proyecto no contemplar&amp;aacute; otras consideraciones.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO VII. RELACION ENTRE EL PROYECTO Y POLITICAS, PLANES Y PROGRAMAS DE DESARROLLO REGIONAL&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El Gobierno Regional de Antofagasta se pronunci&amp;oacute; conforme a trav&amp;eacute;s del ORD. N&amp;ordm; 0861 de fecha 7 de Mayo de 2012.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO VIII. RELACION ENTRE EL PROYECTO Y PLANES DE DESARROLLO COMUNAL&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+La Ilustre Municipalidad de Sierra Gorda no se pronunci&amp;oacute; durante el proceso de evaluaci&amp;oacute;n del proyecto.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+&lt;p&gt;
+&lt;p class=&quot;texto&quot; style=&quot;text-align: justify;&quot;&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;b&gt;CAP&amp;Iacute;TULO IX. COMPATIBILIDAD TERRITORIAL DEL PROYECTO&lt;/b&gt;&lt;br /&gt;
+&lt;br /&gt;
+El Gobierno Regional de Antofagasta se pronunci&amp;oacute; conforme a trav&amp;eacute;s del ORD. N&amp;ordm; 0861 de fecha 7 de Mayo de 2012.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;
+
+
+
+
+&lt;p class=&apos;texto&apos;&gt;&lt;b&gt;CAPITULO X. RECOMENDACIÓN DE CALIFICACIÓN AMBIENTAL&lt;/b&gt;&lt;/p&gt;
+        El Servicio de Evaluación Ambiental de la Región de Antofagasta,  recomienda Aprobar la Declaración de Impacto Ambiental, basándose en que:
+       &lt;br /&gt;&lt;p&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  800x600
+ 
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;xml&gt;
+ 
+  Normal
+  0
+  
+  
+  21
+  
+  
+  false
+  false
+  false
+  
+  ES-CL
+  X-NONE
+  X-NONE
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+  MicrosoftInternetExplorer4
+  
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+  
+&lt;/xml&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 9]&gt;&lt;![endif] --&gt;&lt;!-- [if gte mso 10]&gt;
+&lt;style&gt;
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:&quot;Tabla normal&quot;;
+	mso-style-parent:&quot;&quot;;
+	font-size:10.0pt;&quot;Times New Roman&quot;,&quot;serif&quot;;}
+&lt;/style&gt;
+&lt;![endif] --&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;En base a la opini&amp;oacute;n de los &amp;Oacute;rganos de la Administraci&amp;oacute;n del Estado con Competencia Ambiental que participaron del proceso de evaluaci&amp;oacute;n del proyecto, y que a partir de sus informes se puede concluir que el proyecto:&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;Cumple con la normativa de car&amp;aacute;cter ambiental vigente aplicable. &lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+    &lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;font-size: small;&quot;&gt;&lt;span style=&quot;font-family: Arial;&quot;&gt;&lt;span&gt;Ha identificado los permisos ambientales sectoriales aplicables al proyecto, y ha proporcionado satisfactoriamente los requisitos y contenidos t&amp;eacute;cnicos de dichos permisos, y no genera ni presenta ninguno de los efectos, caracter&amp;iacute;sticas o circunstancias establecidas en el art&amp;iacute;culo 11 de la Ley N&amp;ordm; 19.300, sobre Bases Generales del Medio Ambiente.&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+</Documento>
+ <Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#dia"><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>ilytMJlGL8etB+D1imsnBsG0GwY=</DigestValue></Reference></SignedInfo><SignatureValue>O47sJy5RRsOXkmADrQ+Ov8zRX28LnYlSpRsTGNvH6mv/tY+v1krE3HUx5xtxBpfVlYFJUOgMp409
+itlkyjuI/uDWPz2TmEtLfMX5FvxMoR9Sj3mrs/KE6jySALt6QZG7/SArhJmWBfqQpNAqsU8dompp
+4tZxOZODflHLGwvEnN9XgflFLHGAoR8jz7iGDjOxliQHL9jH4U1fSu1a9O7D/U6BPkc/8duWbOps
+N17xz8o6IFxQpPFpSeQdbTDS+h77nF6JPzhps0Zv6CzbyLz6hTlAIZWESyIyPAc+u8020/NUgT7n
+BElv/N2QryxznSkoBZdU7u+gnkY8/n9bY0wI5A==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>nsopgkX6aj9zUsmbkNSaVUojrvoBW5ouarEMvVY/V9cKj/kBFZVvoPLESbHp6mywea+TQaPDYKmp
+HOq/Et/yF4tKKggS4gydqjDcOQNLN5BBf9GElIa1ijmVssMx1+W9Rl7UTtLxutNqLT0v4teWSiQw
+RSTtLdXuJ9w4ac4rM60Bt1SU6PQDZMt5Wxu9jPeiNlevbAxC5n3fD0eIaZqZCk4Wr19Mwa8uWuKd
+C34BNqUXkp/A49p9XrTjCoATPp/UCPQvRW6EjZv2lBD4DM5a+20QxJzli2pc1rJKyiHueqidroq+
+Hn1OOGBtctpoDxbCgBuHnV2euzKbKGd/joXKiQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIHFjCCBf6gAwIBAgIQV5DjkLrCQ3B4BOCpemma2DANBgkqhkiG9w0BAQUFADCB6jELMAkGA1UE
+BhMCQ0wxFDASBgNVBAoTC0UtU2lnbiBTLkEuMR8wHQYDVQQLExZWZXJpU2lnbiBUcnVzdCBOZXR3
+b3JrMTgwNgYDVQQLEy9UZXJtcyBvZiB1c2UgYXQgaHR0cHM6Ly93d3cuZS1zaWduLmNsL3JwYSAo
+YykwNTFJMEcGA1UEAxNARS1TaWduIENsYXNzIDIgRmlybWEgRWxlY3Ryb25pY2EgQXZhbnphZGEg
+Q29uc3VtZXIgSW5kaXZpZHVhbCBDQTEfMB0GCSqGSIb3DQEJARYQZS1zaWduQGUtc2lnbi5jbDAe
+Fw0xMTA4MzAwMDAwMDBaFw0xMjA4MjkyMzU5NTlaMIIBOjELMAkGA1UEBhMCQ0wxCjAIBgNVBAgU
+ATIxFDASBgNVBAcUC0FOVE9GQUdBU1RBMTAwLgYDVQQLEydUZXJtcyBvZiB1c2UgYXQgd3d3LmUt
+c2lnbi5jbC9ycGEgQygwNSkxJTAjBgNVBAsTHEF1dGhlbnRpY2F0ZWQgYnkgRS1TaWduIFMuQS4x
+JzAlBgNVBAsTHk1lbWJlciwgVmVyaVNpZ24gVHJ1c3QgTmV0d29yazEjMCEGA1UECxMaRmlybWEg
+RWxlY3Ryb25pY2EgQXZhbnphZGExGTAXBgNVBAsUEFJVVCAtIDEwMjc2MDMzLTYxIjAgBgNVBAMT
+GUpvc2UgQWRvbGZvIE1vcmVubyBDb3JyZWExIzAhBgkqhkiG9w0BCQEWFGptb3Jlbm8uMkBzZWEu
+Z29iLmNsMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnsopgkX6aj9zUsmbkNSaVUoj
+rvoBW5ouarEMvVY/V9cKj/kBFZVvoPLESbHp6mywea+TQaPDYKmpHOq/Et/yF4tKKggS4gydqjDc
+OQNLN5BBf9GElIa1ijmVssMx1+W9Rl7UTtLxutNqLT0v4teWSiQwRSTtLdXuJ9w4ac4rM60Bt1SU
+6PQDZMt5Wxu9jPeiNlevbAxC5n3fD0eIaZqZCk4Wr19Mwa8uWuKdC34BNqUXkp/A49p9XrTjCoAT
+Pp/UCPQvRW6EjZv2lBD4DM5a+20QxJzli2pc1rJKyiHueqidroq+Hn1OOGBtctpoDxbCgBuHnV2e
+uzKbKGd/joXKiQIDAQABo4ICYzCCAl8wIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAMFgoxMDI3NjAz
+My02MAkGA1UdEwQCMAAwCwYDVR0PBAQDAgWgMF8GA1UdHwRYMFYwVKBSoFCGTmh0dHA6Ly9vbnNp
+dGVjcmwudmVyaXNpZ24uY29tL0VTaWduU0FGRUFGaXJtYUVsZWN0cm9uaWNhQXZhbnphZGEvTGF0
+ZXN0Q1JMLmNybDAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk5NTUxNzQwLUswOwYIKwYBBQUH
+AQEELzAtMCsGCCsGAQUFBzABhh9odHRwOi8vb25zaXRlLW9jc3AudmVyaXNpZ24uY29tMIIBFgYD
+VR0gBIIBDTCCAQkwggEFBgtghkgBhvhFAQcXAjCB9TAxBggrBgEFBQcCARYlaHR0cHM6Ly93d3cu
+ZS1zaWduLmNsL3JlcG9zaXRvcmlvLmh0bTCBvwYIKwYBBQUHAgIwgbIaga9DZXJ0aWZpY2FkbyBw
+YXJhIGZpcm1hIGVsZWN0cm9uaWNhIGF2YW56YWRhLiBQU0MgYWNyZWRpdGFkbyBwb3IgUmVzb2x1
+Y2lvbiBFeGVudGEgZGUgbGEgU3Vic2VjcmV0YXJpYSBkZSBFY29ub21pYSBkaXNwb25pYmxlIGVu
+IGh0dHBzOi8vd3d3LmUtc2lnbi5jbC9yZXBvc2l0b3Jpby9hY3JlZGl0YWNpb24vMBEGCWCGSAGG
++EIBAQQEAwIHgDARBgpghkgBhvhFAQYJBAMBAf8wHQYDVR0lBBYwFAYIKwYBBQUHAwIGCCsGAQUF
+BwMEMA0GCSqGSIb3DQEBBQUAA4IBAQBUvlNQJTZwXmEF3gK45sA2nCU+pgcvhRZl8LElffqcXsVb
+K5iEfLoZ1UWuxsJFPaHvuvs6eTMtdXDtgWDDYLIIoUJthnmOFGZORl0hWheZZ8uBPOi89vXXkfRx
+yPVbSfWz699+wQdmdHQ2oJYdZEs9kBR/sNQyEFPddPWhiRHfUuhgQXyeQ040jQ84j+dqv/hef+aW
+bBL49ATkmyPS+lGXyVdTuZq+DTzwtpNKrwe1/hDXqPfHWGGGMel4Evn4cmroIrm9fKmYDbeNuuo2
+z9OrLwy7Ism5On0Be8vZGtBXGfa3k0s5Ihl9lc1poKF1P1DMPOTRP2Dd63Jv7PUdvEvo</X509Certificate></X509Data></KeyInfo></Signature></Content>
+</Document>

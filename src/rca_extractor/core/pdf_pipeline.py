@@ -86,7 +86,7 @@ class RCAExtractor:
         
         # Metadata de versionado
         tech_key = tech.lower().replace(" ", "_").replace("+", "y")
-        data["prompt_version"] = f"v2_{tech_key}" if tech != "Desconocido" else "v1_generic"
+        data["prompt_version"] = f"v3_{tech_key}" if tech != "Desconocido" else "v1_generic"
         
         return data
 
