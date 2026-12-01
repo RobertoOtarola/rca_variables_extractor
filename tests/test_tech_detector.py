@@ -58,3 +58,13 @@ def test_tech_values_completeness():
     assert "Fotovoltaica" in TECH_VALUES
     assert "Eólica" in TECH_VALUES
     assert "CSP" in TECH_VALUES
+
+
+def test_detect_technology_text(mock_client):
+    mock_client.generate_from_text.return_value = "Fotovoltaica"
+    long_text = "Proyecto Solar " + ("x" * 25_000)
+    result = detect_technology(mock_client, "163.xml", text=long_text)
+    assert result == "Fotovoltaica"
+    mock_client.generate_from_text.assert_called_once()
+    sent_text = mock_client.generate_from_text.call_args.args[1]
+    assert len(sent_text) == 20_000

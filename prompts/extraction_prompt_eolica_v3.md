@@ -12,7 +12,7 @@ Tienes dominio experto en:
 
 # Tarea
 
-Extrae variables estructuradas desde el documento PDF de RCA de **central eólica** adjunto.
+Extrae variables estructuradas desde el documento adjunto (RCA o ICE del SEIA) de **central eólica**.
 
 ---
 

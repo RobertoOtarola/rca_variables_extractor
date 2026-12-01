@@ -37,12 +37,28 @@ CIRCUIT_BREAK_WAIT = 300      # esperar 5 min antes de reintentar
 # ── CLI ───────────────────────────────────────────────────────────────────────
 
 
+SUPPORTED_EXTENSIONS = frozenset({".pdf", ".xml"})
+
+
+def discover_documents(folder: Path) -> list[Path]:
+    """Retorna la lista ordenada de documentos soportados (.pdf, .xml) en folder."""
+    if not folder.is_dir():
+        return []
+    return sorted(
+        p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in SUPPORTED_EXTENSIONS
+    )
+
+
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Extractor automático de variables RCA usando Gemini.")
+    p = argparse.ArgumentParser(
+        description="Extractor automático de variables RCA/ICE (PDF y XML) usando Gemini."
+    )
     p.add_argument(
         "--pdf-folder",
+        "--input-folder",
+        dest="pdf_folder",
         default=str(config.PDF_FOLDER),
-        help="Carpeta con los PDFs de RCA (default: %(default)s)",
+        help="Carpeta con los documentos RCA/ICE (.pdf, .xml) (default: %(default)s)",
     )
     p.add_argument(
         "--variables",
@@ -136,11 +152,11 @@ def _make_bar(pending: list[Path], total: int) -> tqdm:
     return tqdm(
         total=total,
         initial=already_done,
-        unit="PDF",
+        unit="doc",
         desc="Extrayendo variables",
         bar_format=(
             "{desc}: {percentage:3.0f}%|{bar}| "
-            "PDF {n_fmt}/{total_fmt} "
+            "Doc {n_fmt}/{total_fmt} "
             "[{elapsed}<{remaining}, {rate_fmt}]"
         ),
         dynamic_ncols=True,
@@ -169,13 +185,19 @@ def main() -> int:
             log.error("Error cargando variables: %s", exc)
             return 1
 
-    # 2. Enumerar PDFs
-    pdfs = sorted(pdf_folder.glob("*.pdf"))
-    if not pdfs:
-        log.warning("No se encontraron PDFs en '%s'", pdf_folder)
+    # 2. Enumerar documentos (.pdf y .xml)
+    if not pdf_folder.is_dir():
+        log.warning("Carpeta no encontrada: '%s'", pdf_folder)
         return 0
 
-    log.info("PDFs encontrados: %d", len(pdfs))
+    pdfs = discover_documents(pdf_folder)
+    if not pdfs:
+        log.warning("No se encontraron documentos PDF o XML en '%s'", pdf_folder)
+        return 0
+
+    n_pdf = sum(1 for p in pdfs if p.suffix.lower() == ".pdf")
+    n_xml = len(pdfs) - n_pdf
+    log.info("Documentos encontrados: %d (%d PDF, %d XML)", len(pdfs), n_pdf, n_xml)
 
     # 3. Checkpoint
     checkpoint = Checkpoint(Path(args.checkpoint))
@@ -255,7 +277,7 @@ def main() -> int:
             # Modo secuencial con barra de progreso
             with _make_bar(pending, len(pdfs)) as bar:
                 for idx, pdf in enumerate(pending):
-                    bar.set_description(f"Extrayendo RCA {bar.n + 1}/{len(pdfs)} — {pdf.name}")
+                    bar.set_description(f"Extrayendo doc {bar.n + 1}/{len(pdfs)} — {pdf.name}")
                     name, data, err = _process_one(extractor, pdf, variables)
 
                     if data:

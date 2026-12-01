@@ -100,3 +100,19 @@ class TestGeminiClient:
         # Should fail immediately without retries
         assert mock_client.models.generate_content.call_count == 1
         mock_sleep.assert_not_called()
+
+    @patch("rca_extractor.core.gemini_client.genai.Client")
+    def test_generate_from_text_success(self, mock_client_cls):
+        mock_client = Mock()
+        mock_client_cls.return_value = mock_client
+        mock_response = Mock()
+        mock_response.text = '{"tipo_de_generacion": "Fotovoltaica"}'
+        mock_client.models.generate_content.return_value = mock_response
+
+        client = GeminiClient(api_key="fake", model="gemini-fake")
+        result = client.generate_from_text("prompt", "Contenido ICE del proyecto")
+
+        assert result == '{"tipo_de_generacion": "Fotovoltaica"}'
+        mock_client.models.generate_content.assert_called_once()
+        call_kwargs = mock_client.models.generate_content.call_args.kwargs
+        assert call_kwargs["contents"] == ["Contenido ICE del proyecto", "prompt"]

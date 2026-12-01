@@ -1,4 +1,4 @@
-Analiza únicamente las primeras 3 páginas de este documento PDF de RCA del SEIA de Chile.
+Analiza únicamente el inicio (primeras páginas o encabezado) de este documento del SEIA de Chile (RCA o ICE).
 Determina el tipo de tecnología de generación eléctrica del proyecto.
 
 Responde ÚNICAMENTE con uno de estos valores exactos (sin explicaciones, sin markdown):

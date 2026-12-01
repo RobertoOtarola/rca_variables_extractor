@@ -188,12 +188,87 @@ class GeminiClient:
         except Exception as exc:
             log.warning("No se pudo eliminar %s: %s", file_ref.name, exc)
 
-    # ── Generación (PDFs con texto) ───────────────────────────────────────────
+    # ── Generación (helper compartido con reintentos) ─────────────────────────
 
-    def generate(self, prompt: str, file_ref: types.File, retries: int = 8, base_delay: float = 65.0) -> str:
-        """Envía el prompt + archivo a Gemini con captura de timeouts de red."""
+    def _generate_with_retries(
+        self, contents_list: list[types.Part | str], retries: int = 8, base_delay: float = 65.0
+    ) -> str:
+        """Envía contents_list a Gemini manejando cuotas, timeouts y errores transitorios."""
         gen_config = self._gen_config()
 
+        last_err_msg = ""
+        for attempt in range(retries):
+            try:
+                response = self.client.models.generate_content(
+                    model=self.model_name,
+                    contents=contents_list,  # type: ignore
+                    config=gen_config,
+                )
+                try:
+                    text = response.text or ""
+                    log.debug("Respuesta recibida (%d chars)", len(text))
+                    return text
+                except ValueError:
+                    log.warning("Respuesta bloqueada por políticas de seguridad de Gemini.")
+                    return "{}"
+
+            except KeyboardInterrupt:
+                raise
+            except (httpx.TimeoutException, httpx.NetworkError) as exc:
+                last_err_msg = str(exc)
+                wait = _compute_wait(
+                    "network_timeout", attempt, str(exc), max_backoff=self.max_backoff
+                )
+                log.warning(
+                    "Intento %d/%d fallido [network_timeout]: %s. Reintentando en %.1fs…",
+                    attempt + 1,
+                    retries,
+                    exc,
+                    wait,
+                )
+                if attempt < retries - 1:
+                    try:
+                        time.sleep(wait)
+                    except KeyboardInterrupt:
+                        raise
+
+            except Exception as exc:
+                exc_str = str(exc)
+                last_err_msg = exc_str
+                kind = _classify_error(exc_str)
+                err = _short_err(exc_str)
+
+                if kind == "fatal":
+                    log.error("Error fatal (sin reintentos): %s", err)
+                    raise RuntimeError(f"Error fatal de Gemini: {err}")
+
+                wait = _compute_wait(
+                    kind, attempt, exc_str, base_delay=base_delay, max_backoff=self.max_backoff
+                )
+                log.warning(
+                    "Intento %d/%d fallido [%s]: %s. Reintentando en %.1fs…",
+                    attempt + 1,
+                    retries,
+                    kind,
+                    err,
+                    wait,
+                )
+                if attempt < retries - 1:
+                    try:
+                        time.sleep(wait)
+                    except KeyboardInterrupt:
+                        raise
+
+        raise RuntimeError(
+            f"Gemini no respondió después de {retries} intentos. Último error: {last_err_msg}"
+        )
+
+    # ── Generación (PDFs con texto) ───────────────────────────────────────────
+
+    def generate(
+        self, prompt: str, file_ref: types.File, retries: int = 8, base_delay: float = 65.0
+    ) -> str:
+        """Envía el prompt + archivo a Gemini con captura de timeouts de red."""
         if not file_ref.uri:
             raise RuntimeError("Gemini no devolvió un URI válido.")
 
@@ -201,61 +276,7 @@ class GeminiClient:
             file_uri=file_ref.uri,  # type: ignore
             mime_type="application/pdf",  # type: ignore
         )
-        contents_list: list[types.Part | str] = [pdf_part, prompt]
-
-        last_err_msg = ""
-        for attempt in range(retries):
-            try:
-                response = self.client.models.generate_content(
-                    model=self.model_name,
-                    contents=contents_list,  # type: ignore
-                    config=gen_config,
-                )
-                try:
-                    text = response.text or ""
-                    log.debug("Respuesta recibida (%d chars)", len(text))
-                    return text
-                except ValueError:
-                    log.warning("Respuesta bloqueada por políticas de seguridad de Gemini.")
-                    return "{}"
-
-            except KeyboardInterrupt:
-                raise
-            except (httpx.TimeoutException, httpx.NetworkError) as exc:
-                last_err_msg = str(exc)
-                wait = _compute_wait("network_timeout", attempt, str(exc), max_backoff=self.max_backoff)
-                log.warning(
-                    "Intento %d/%d fallido [network_timeout]: %s. Reintentando en %.1fs…",
-                    attempt + 1, retries, exc, wait
-                )
-                if attempt < retries - 1:
-                    try:
-                        time.sleep(wait)
-                    except KeyboardInterrupt:
-                        raise
-
-            except Exception as exc:
-                exc_str = str(exc)
-                last_err_msg = exc_str
-                kind = _classify_error(exc_str)
-                err = _short_err(exc_str)
-
-                if kind == "fatal":
-                    log.error("Error fatal (sin reintentos): %s", err)
-                    raise RuntimeError(f"Error fatal de Gemini: {err}")
-
-                wait = _compute_wait(kind, attempt, exc_str, base_delay=base_delay, max_backoff=self.max_backoff)
-                log.warning(
-                    "Intento %d/%d fallido [%s]: %s. Reintentando en %.1fs…",
-                    attempt + 1, retries, kind, err, wait
-                )
-                if attempt < retries - 1:
-                    try:
-                        time.sleep(wait)
-                    except KeyboardInterrupt:
-                        raise
-
-        raise RuntimeError(f"Gemini no respondió después de {retries} intentos. Último error: {last_err_msg}")
+        return self._generate_with_retries([pdf_part, prompt], retries=retries, base_delay=base_delay)
 
     # ── Generación (PDFs escaneados → imágenes) ───────────────────────────────
 
@@ -263,62 +284,17 @@ class GeminiClient:
         self, prompt: str, images: list[bytes], retries: int = 8, base_delay: float = 65.0
     ) -> str:
         """Envía las imágenes a Gemini con captura de timeouts de red."""
-        image_parts = [
+        image_parts: list[types.Part | str] = [
             types.Part.from_bytes(data=img, mime_type="image/png") for img in images
         ]
-        gen_config = self._gen_config()
-        contents_list: list[types.Part | str] = [*image_parts, prompt]
+        return self._generate_with_retries(
+            [*image_parts, prompt], retries=retries, base_delay=base_delay
+        )
 
-        last_err_msg = ""
-        for attempt in range(retries):
-            try:
-                response = self.client.models.generate_content(
-                    model=self.model_name,
-                    contents=contents_list,  # type: ignore
-                    config=gen_config,
-                )
-                try:
-                    text = response.text or ""
-                    log.debug("Respuesta recibida (%d chars)", len(text))
-                    return text
-                except ValueError:
-                    log.warning("Respuesta bloqueada por políticas de seguridad de Gemini.")
-                    return "{}"
+    # ── Generación (documentos de texto, p. ej. XML) ──────────────────────────
 
-            except KeyboardInterrupt:
-                raise
-            except (httpx.TimeoutException, httpx.NetworkError) as exc:
-                last_err_msg = str(exc)
-                wait = _compute_wait("transient", attempt, str(exc), max_backoff=self.max_backoff)
-                log.warning(
-                    "Intento %d/%d fallido [network_timeout]: %s. Reintentando en %.1fs…",
-                    attempt + 1, retries, exc, wait
-                )
-                if attempt < retries - 1:
-                    try:
-                        time.sleep(wait)
-                    except KeyboardInterrupt:
-                        raise
-
-            except Exception as exc:
-                exc_str = str(exc)
-                last_err_msg = exc_str
-                kind = _classify_error(exc_str)
-                err = _short_err(exc_str)
-
-                if kind == "fatal":
-                    log.error("Error fatal (sin reintentos): %s", err)
-                    raise RuntimeError(f"Error fatal de Gemini: {err}")
-
-                wait = _compute_wait(kind, attempt, exc_str, base_delay=base_delay, max_backoff=self.max_backoff)
-                log.warning(
-                    "Intento %d/%d fallido [%s]: %s. Reintentando en %.1fs…",
-                    attempt + 1, retries, kind, err, wait
-                )
-                if attempt < retries - 1:
-                    try:
-                        time.sleep(wait)
-                    except KeyboardInterrupt:
-                        raise
-
-        raise RuntimeError(f"Gemini no respondió después de {retries} intentos. Último error: {last_err_msg}")
+    def generate_from_text(
+        self, prompt: str, text: str, retries: int = 8, base_delay: float = 65.0
+    ) -> str:
+        """Envía texto extraído de un documento (p. ej. XML) + prompt a Gemini."""
+        return self._generate_with_retries([text, prompt], retries=retries, base_delay=base_delay)

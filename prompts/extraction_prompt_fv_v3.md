@@ -12,7 +12,7 @@ Tienes dominio experto en:
 
 # Tarea
 
-Extrae variables estructuradas desde el documento PDF de RCA de **central fotovoltaica (FV) o CSP** adjunto.
+Extrae variables estructuradas desde el documento adjunto (RCA o ICE del SEIA) de **central fotovoltaica (FV) o CSP**.
 
 ---
 
